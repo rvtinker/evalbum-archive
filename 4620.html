@@ -1,0 +1,288 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>Steve&#x27;s Giant ATX 860 eBike Conversion</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/4619.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/4621.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>Giant ATX 860 eBike Conversion (v1.0)</h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/4620/4620a.jpg" alt="Giant ATX 860 eBike Conversion" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption">Giant ATX 860 eBike Conversion</div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 08-28-2013</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/4620/4620a.jpg" alt="Giant ATX 860 eBike Conversion" title="Giant ATX 860 eBike Conversion" onclick="selectPhoto(0)" />
+<img src="/img/4620/4620b.jpg" alt="Handlebars" title="Handlebars" onclick="selectPhoto(1)" />
+<img src="/img/4620/4620c.jpg" alt="Rear wheel with motor" title="Rear wheel with motor" onclick="selectPhoto(2)" />
+<img src="/img/4620/4620d.jpg" alt="Battery pack and controller" title="Battery pack and controller" onclick="selectPhoto(3)" />
+<img src="/img/4620/4620e.jpg" alt="Cable Management" title="Cable Management" onclick="selectPhoto(4)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>Steve Erisman</td></tr>
+<tr><th>Owner's Other EV</th><td><a href="/4742.html">Giant ATX 860 eBike Conversion (v2.0)</a></td></tr>
+<tr><th>Location</th><td>Libertyville, Illinois United States <sup><a href="https://www.openstreetmap.org/#map=8/42.2842/-87.9607" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Vehicle</th><td>GIANT ATX 860</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td> 48V 1000W Brushless Hub Motor Brushless DC<br />Part of this kit:<br />
+<a href="http://www.ebay.com/itm/230906858514" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+This appears to be the same moter:<br />
+<a href="http://www.conhismotor.com/ProductShow.asp" target="_blank" rel="noopener">WebPage</a> ?id=97</td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td> 48V 1000W 20A<br />Part of this kit:<br />
+<a href="http://www.ebay.com/itm/230906858514" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Batteries</th><td>4 CSB UB12180, 12.0 Volt,  Lead-Acid, AGM<br />Note: These batteries have been sitting around for a while, but tested to 11 Ah with a 10 Amp load.</td></tr>
+<tr><th>System Voltage</th><td>48 Volts</td></tr>
+<tr><th>Charger</th><td> 48V 2.5A<br />Part of this kit:<br />
+<a href="http://www.ebay.com/itm/230906858514" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Heater</th><td>wear a jacket</td></tr>
+<tr><th>Instrumentation</th><td>standard bike computer</td></tr>
+<tr><th>Top Speed</th><td>29 MPH <em>(46 KPH)</em><br />Note: This was achieved with electric power only.  At this speed the pedals no longer help with my current gearing.</td></tr>
+<tr><th>Range</th><td>15 Miles <em>(24 Kilometers)</em><br />Note: Largely depends on speed and how much pedal assist</td></tr>
+<tr><th>Watt Hours/Mile</th><td>20 Wh/Mile <br />Note: Largely depends on speed and how much pedal assist</td></tr>
+<tr><th>EV Miles</th><td><table><tbody id="odo"><tr><th>Start:</th><td>570 Miles <em>(917 Kilometers)</em></td></tr><tr><th>Current:</th><td>1,300 Miles <em>(2,091 Kilometers)</em></td></tr><tr><th>Total:</th><td>730 Miles <em>(1,174 Kilometers)</em></td></tr></tbody></table></td></tr>
+<tr><th>Seating Capacity</th><td>1 adult</td></tr>
+<tr><th>Curb Weight</th><td>100 Pounds <em>(45 Kilograms)</em><br />Note: The batteries add 60 lbs.  The motor probably adds 10 lbs.</td></tr>
+<tr><th>Tires</th><td>road tires</td></tr>
+<tr><th>Conversion Time</th><td>6 hours<br />
+Note: most of this time was me fixing a leaky tube and then trying to figure out the best arrangement of items on the handlebar.  Otherwise, the actual conversion could have easily been done in<br />
+1-2 hours.</td></tr>
+<tr><th>Conversion Cost</th><td>$275 for the conversion kit:<br />
+<a href="http://www.ebay.com/itm/230906858514" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+I already had the bike and batteries.<br />
+<br />
+New, the batteries would cost around $35 each or $140.</td></tr>
+<tr><th>Additional Features</th><td>Overall I am really impressed with the speed/power of this setup.  It is really fun to ride this.  I am hoping to start using this for my daily commute (7 miles each way).  It will probably take around ~6 cents of electricity (per day) vs. ~$2 in gas.  I will charge at both ends to ensure the batteries aren&#x27;t too deeply discharged.<br />
+<br />
+Eventually I would like to replace the VERY HEAVY lead-acid batteries with a Lithium Ion battery pack of some sort.</td></tr>
+<tr><td colspan="2" id="comments">6/19/2013: Over 500 EV miles logged so far!  I have been riding this to work and back (~15 mile round trip) about 4 times a week on average, for the last 2 months or so.  The battery pack is starting to show some signs of age where occasionally the last mile or two I am running on less than 1/2 power.  Also the rear rack is bending due to the extreme weight of the lead acid batteries.  I am still hoping to switch to lithium ion batteries at some point in the next couple of months.<br />
+<br />
+7/25/2013: Version 1 has been retired after about 700 EV miles.  The rim that came with the hub motor kit wasn&#x27;t good quality, or wasn&#x27;t built right, and ended up with some hairline cracks and dented sidewalls.  Also, the battery was down to about 3 Ah @<br />
+10 A (from 11 Ah @ 10 A) and started cutting out after about 5 miles, and the rear rack cracked (due to the extreme battery weight).  Some capacity was regained after using a custom built desulfator for a week per battery (immediately followed by a full charge), but the decision to go Lithium Ion had already been made.<br />
+<br />
+8/28/2013: Version 2 will be posted soon and includes the following upgrades:<br />
+ * upgraded to Lithium Ion battery pack (14 lbs in a triangle bag instead of 60 lbs over the rear wheel). 50 V 18.5 Ah with 5 A charger.<br />
+ * rebuilt the rear wheel with a Alex DM24 rim and Sapim 13/14 single butted spokes.<br />
+ * enabled cruise control on the controller<br />
+ * upgraded the freewheel with a 7-speed that has an 11t gear (enabling decent pedal assist at up to 24 mph)<br />
+ * new pedals with half toe clips<br />
+ * new soft grips<br />
+These updates make the bike feel and handle completely differently and much closer to a normal bike.</td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/4619.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/4621.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=4620&title=Giant%20ATX%20860%20eBike%20Conversion%20%28v1.0%29">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/4620/4620a.jpg", "caption": "Giant ATX 860 eBike Conversion"}, {"src": "/img/4620/4620b.jpg", "caption": "Handlebars"}, {"src": "/img/4620/4620c.jpg", "caption": "Rear wheel with motor"}, {"src": "/img/4620/4620d.jpg", "caption": "Battery pack and controller"}, {"src": "/img/4620/4620e.jpg", "caption": "Cable Management"}];
+  var currentIdx = 0;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

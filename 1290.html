@@ -1,0 +1,308 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>Bushy&#x27;s BugE</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/1289.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/1291.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>2007 BugE #11<br /><em>&#8220;Bushy&#x27;s BugE (SALE 2500.00)&#8221;</em></h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/1290/1290i.jpg" alt="Earth Day 2008" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption">Earth Day 2008</div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 05-31-2014</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/1290/1290a.jpg" alt="Buge Body" title="Buge Body" onclick="selectPhoto(0)" />
+<img src="/img/1290/1290b.jpg" alt="Under Construction" title="Under Construction" onclick="selectPhoto(1)" />
+<img src="/img/1290/1290c.jpg" alt="Before Decals" title="Before Decals" onclick="selectPhoto(2)" />
+<img src="/img/1290/1290d.jpg" alt="Front Decal" title="Front Decal" onclick="selectPhoto(3)" />
+<img src="/img/1290/1290e.jpg" alt="Rear" title="Rear" onclick="selectPhoto(4)" />
+<img src="/img/1290/1290f.jpg" alt="Front" title="Front" onclick="selectPhoto(5)" />
+<img src="/img/1290/1290h.jpg" alt="Plate" title="Plate" onclick="selectPhoto(6)" />
+<img src="/img/1290/1290i.jpg" alt="Earth Day 2008" title="Earth Day 2008" onclick="selectPhoto(7)" />
+<img src="/img/1290/1290j.jpg" alt="Toe-in adjustment Jig" title="Toe-in adjustment Jig" onclick="selectPhoto(8)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>Don Bushee</td></tr>
+<tr><th>Location</th><td>El Sobrante, California United States <sup><a href="https://www.openstreetmap.org/#map=8/37.9769/-122.2943" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Vehicle</th><td>2007 Blue Sky Design BugE <br/>3 wheel electric motorcycle kit from Blue Sky Design <a href="http://bugev.net/" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td><a href="http://evalbum.com/advdc">Advanced DC</a> 140-01-4005 Series Wound DC<br />5.5&quot; ADC series DC motor, not reversible</td></tr>
+<tr><th>Drivetrain</th><td>Direct chain drive</td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td><a href="http://www.alltraxinc.com/">Alltrax</a> CT1937<br />24-48 volt 300 amp</td></tr>
+<tr><th>Batteries</th><td>4 Optima D34M, 12.0 Volt,  Lead-Acid, AGM</td></tr>
+<tr><th>System Voltage</th><td>48 Volts</td></tr>
+<tr><th>Charger</th><td>Soneil CH5323<br />110 volt 48 volt Charger<br />
+2 each @ 3.5 amps for total of 7.0 amps</td></tr>
+<tr><th>Heater</th><td>None</td></tr>
+<tr><th><a href="/dcdc.html">DC/DC Converter</a></th><td>Sevcon DC2430<br />36 to 48 VDC Input, 25 amp, 13.5 VDC Output, fully isolated<br />
+<br />
+<a href="http://www.evparts.com/prod-DC2430.htm" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+Dimensions: 7.5	&quot; long by 2.8&quot; wide by by 1.6&quot; high</td></tr>
+<tr><th>Instrumentation</th><td>Pack Voltmeter, Drain-Brain, PakTrakr, Norm&#x27;s Paktrakr Display add-on <a href="http://www.wacparts.com/index.php?main_page=product_info&amp;cPath=7&amp;products_id=32" target="_blank" rel="noopener">WebPage</a><br />
+</td></tr>
+<tr><th>Top Speed</th><td>52 MPH <em>(83 KPH)</em><br />see other BugE entries for details</td></tr>
+<tr><th>Acceleration</th><td>Good enough</td></tr>
+<tr><th>Range</th><td>20 Miles <em>(32 Kilometers)</em></td></tr>
+<tr><th>EV Miles</th><td><table><tbody id="odo"><tr><th>Start:</th><td>0 Miles <em>(0 Kilometers)</em></td></tr><tr><th>Current:</th><td>500 Miles <em>(804 Kilometers)</em></td></tr><tr><th>Total:</th><td>500 Miles <em>(804 Kilometers)</em></td></tr></tbody></table></td></tr>
+<tr><th>Seating Capacity</th><td>1 adult</td></tr>
+<tr><th>Curb Weight</th><td>385 Pounds <em>(175 Kilograms)</em><br />Weight with batteries but not the driver</td></tr>
+<tr><th>Tires</th><td>Front: 2.25&quot; wide, 16&quot; diameter <br />
+Rear: 3.00&quot; wide, 16&quot; diameter <br />
+</td></tr>
+<tr><th>Conversion Time</th><td>TNTC (Too Numerous To Count)</td></tr>
+<tr><th>Conversion Cost</th><td>~7200.00</td></tr>
+<tr><th>Additional Features</th><td>I built my own tierods from 3/8” fine threaded rod instead of ¼”.<br />
+<br />
+Rod ends are available at Orchard Supply Hardware.<br />
+<br />
+I did not use any tubing, just a lock nut to hold the length in place and prevent the rotation of the threaded rod.<br />
+<br />
+My tierods use bolts at both ends, rather than a pressed in stud at the steering arm.<br />
+<br />
+I used flat head Allen bolts which have a taper as if they were to be countersunk.  This cutaway head allow for greater pivoting than would be possible with a traditional hex bolt.<br />
+<br />
+Also then small diameter washers are used at the other side of the “rod-end” to allow pivoting in the other direction.<br />
+<br />
+Even with the special bolt and the small washers, the maximum angle is less for the 3/8” rod-ends than is possible with the factory ¼” rod-ends.<br />
+<br />
+At the same time as I installed these new heavy duty homemade tierods, I also extended the steering arms by 3” as per Mark’s suggestion.<br />
+<br />
+The other suggestion I took was to increase toe-in and I ended up going with ¾”.<br />
+<br />
+All three of these changes made a dramatic improvement in handling.<br />
+<br />
+Rear Brake locking lever for handlebar installed as parking brake Installed new mirrors<br />
+Powder coated and installed Soft-Tail rear suspension (factory upgrade)</td></tr>
+<tr><td colspan="2" id="comments">BugE progress is complete.<br />
+<br />
+Latest update is:<br />
+I had a 2-door hatchback with a V6 gasoline engine getting 18 MPG, and when the cost to fill the tank hit $50.00, I wanted an alternative.<br />
+I have recently purchased the Fiat, so fuel savings is no longer an issue.<br />
+I would sell for $2500.00.<br />
+Another option is to donate to 501(c) (3) Non-Profit and take the tax write-off.<br />
+One thought I had was some High school or College automotive or Green / Solar  Electrical class and have it be a project to upgrade from current 48 volt Lead Acid battery system to a Lithium Battery system which would decrease weight and increase range.<br />
+I would also be willing to donate $500.00 in cash to assist in purchasing components if a deal were worked out with a Non-Profit providing a receipt to allow me to take a reasonable write-off.  One problem is coming up with a legitimate Blue Book Value for a vehicle of this type.<br />
+<br />
+Vehicle is licensed, insured, and can be test-driven by a serious interested party.<br />
+I had minor cosmetic shipping damage to fiberglass body, but have not yet looked for a fiberglass shop to repair inexpensively.<br />
+I am successfully commuting to work and back without recharging (16.4 miles round trip).<br />
+Vehicle is now fully licensed (CHP assigned a VIN #)</td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/1289.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/1291.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=1290&title=2007%20BugE%20%2311">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/1290/1290a.jpg", "caption": "Buge Body"}, {"src": "/img/1290/1290b.jpg", "caption": "Under Construction"}, {"src": "/img/1290/1290c.jpg", "caption": "Before Decals"}, {"src": "/img/1290/1290d.jpg", "caption": "Front Decal"}, {"src": "/img/1290/1290e.jpg", "caption": "Rear"}, {"src": "/img/1290/1290f.jpg", "caption": "Front"}, {"src": "/img/1290/1290h.jpg", "caption": "Plate"}, {"src": "/img/1290/1290i.jpg", "caption": "Earth Day 2008"}, {"src": "/img/1290/1290j.jpg", "caption": "Toe-in adjustment Jig"}];
+  var currentIdx = 7;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

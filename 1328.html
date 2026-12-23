@@ -1,0 +1,360 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>David Nelson&#x27;s 2003 Gizmo</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/1327.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/1331.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>2003 Gizmo #31</h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/1328/1328a.jpg" alt="Gizmo" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption">Gizmo</div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 03-20-2018</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/1328/1328a.jpg" alt="Gizmo" title="Gizmo" onclick="selectPhoto(0)" />
+<img src="/img/1328/1328b.jpg" alt="Gizmo Open" title="Gizmo Open" onclick="selectPhoto(1)" />
+<img src="/img/1328/1328c.jpg" alt="Dome lights" title="Dome lights" onclick="selectPhoto(2)" />
+<img src="/img/1328/1328d.jpg" alt="Gizmo &amp; Gizmo" title="Gizmo &amp; Gizmo" onclick="selectPhoto(3)" />
+<img src="/img/1328/1328e.jpg" alt="View from inside" title="View from inside" onclick="selectPhoto(4)" />
+<img src="/img/1328/1328f.jpg" alt="Motor just back from Hi-Torque Electric" title="Motor just back from Hi-Torque Electric" onclick="selectPhoto(5)" />
+<img src="/img/1328/1328g.jpg" alt="Battery Pack" title="Battery Pack" onclick="selectPhoto(6)" />
+<img src="/img/1328/1328h.jpg" alt="New TS-LFP100AHA pack" title="New TS-LFP100AHA pack" onclick="selectPhoto(7)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>Ken Salisbury</td></tr>
+<tr><th>Location</th><td>Washington United States <sup><a href="https://www.openstreetmap.org/#map=8/47.0/-120.0" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Webpage</th><td><a href="http://2003gizmo.blogspot.com/" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Vehicle</th><td>2003 Gizmo  <br/>Three-wheeled reverse trike.</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td><a href="http://www.ddmotorsystems.com">D&amp;D Motor Systems, Inc.</a> ES-32 mod-15 Separately Excited DC<br />I had to replace the motor and D&amp;D Motors said I needed a longer one so they built me a nearly drop in replacement. I only have to move the brush end motor mount. This motor does better with my long drives. I&#x27;m sure the peak HP is higher with this motor.<br />
+<br />
+The original ES-10C:<br />
+15 HP Peak<br />
+I&#x27;ve seen momentary power draw from the battery pack of 24kW so I&#x27;m sure more than 15HP is being delivered to the rear tire.</td></tr>
+<tr><th>Drivetrain</th><td>Belt Drive</td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td>Sevcon PowerPak PP745<br />This is a 500A controller with an operating voltage of 14.5-75V.</td></tr>
+<tr><th>Batteries</th><td>40 Thunder Sky TS-LFP100AHA, 3.2 Volt,  Lithium Iron Phosphate<br />There are 20 buddy paired groups of cells. I couldn&#x27;t fit enough of the 200AH batteries in the box which is why I went with buddy pairs.</td></tr>
+<tr><th>System Voltage</th><td>64 Volts</td></tr>
+<tr><th>Charger</th><td>Zivan NG1<br />I&#x27;ve adjusted the voltage to finish at a maximum of about 69.3V. This keeps the DC-DC safe (it shuts off at 69-70V to protect itself) and the controller is programmed for 70V as max voltage. The voltage drops to 66.5V after the first acceleration.<br />
+<br />
+7/26/2010 - Electric Conversions (<a href="http://www.zivanusa.com/" target="_blank" rel="noopener">WebPage</a>) now have LiFePO4 charging profiles. My NG1 is on the way back to me with the 612 profile for 19 cells for an ending voltage of 69.35V (3.65vpc). I&#x27;ve installed 20 cells total for 3.47vpc ending charge.</td></tr>
+<tr><th>Heater</th><td>Body heat</td></tr>
+<tr><th><a href="/dcdc.html">DC/DC Converter</a></th><td>Sure Power Industries, Inc 41020C00<br />48V input 12A max, 12V out 20A max. The max operating voltage is 69-70V and max non-operating voltage is 100V for a few minutes.</td></tr>
+<tr><th>Instrumentation</th><td>CycleAnalyst mounted in a RadioShack project box which was carved to match the contour of the dash.<br />
+Digital speed-o-meter<br />
+Analog Ammeter<br />
+Digital split pack voltage monitor</td></tr>
+<tr><th>Top Speed</th><td>50 MPH <em>(80 KPH)</em><br />This is on level road with no wind. I actually see a little bit more than this at times but am not sure if it is wind differences or slight incline.<br />
+<br />
+With the warmer batteries this summer I regularly achieved 54-56 mph.</td></tr>
+<tr><th>Acceleration</th><td>Excellent with LiFePO4 pack.</td></tr>
+<tr><th>Range</th><td>72 Miles <em>(115 Kilometers)</em><br />(Range confirmed. See below.) I live in a hilly area so my range may be lower than it would be on the flat. I went 48.1 hilly miles one day and only used 7.87kWh from the wall. This included over 3500 ft of climbing with regen on the way down. The highest point was 1798ft and lowest was 7ft. I figure that 80% of the pack energy would be over 9.6kWh so I believe I actually have over a 60 mile range since I&#x27;m measuring from the wall. I&#x27;ll wait until I have an Ah counter to be sure.<br />
+<br />
+(6-18-2010 update) I went 65.7 miles today. This was with a bit of hill climbing on the trip. Not as much as noted above but still 3300 ft of climbing overall. It took only 10.23kWh to recharge which comes out to 6.42 mi/kWh. This is a little better than my usual town driving so I feel confident in the 60 mile range. Battery temperature started out at 66F and ended at 78F right after the run. The peak temp was 80.5F after they had been charging at 18A for a couple of hours. Air temp was in the mid to high 60&#x27;s.<br />
+<br />
+I now have a CycleAnalyst installed and I&#x27;m seeing 2.2Ah/mile so 80% discharge would be just over 70 miles. I have driven 80 miles on a charge.</td></tr>
+<tr><th>Watt Hours/Mile</th><td>140 Wh/Mile <br />280Wh/mi with T-875 pack (8V) pack<br />
+250Wh/mi with U2200UTL (6v) pack<br />
+165Wh/mi with TS pack. This is as measured from the wall with a Kill-a-Watt meter.<br />
+<br />
+After installing a CycleAnalyst I&#x27;m seeing just under 140Wh/mi from the battery pack.<br />
+<br />
+I just did a 58 mile run with only about 15 miles below full throttle. The battery pack started out at 18C and ended at 24C. The current was about 125A when on level road and speed was 48-50mph. The CycleAnalyst reported 151Wh/mi.</td></tr>
+<tr><th>EV Miles</th><td><table><tbody id="odo"><tr><th>Start:</th><td>-2,400 Miles <em>(-3,861 Kilometers)</em></td></tr><tr><th>Current:</th><td>31,788 Miles <em>(51,146 Kilometers)</em></td></tr><tr><th>Total:</th><td>34,188 Miles <em>(55,008 Kilometers)</em></td></tr></tbody></table></td></tr>
+<tr><th>Seating Capacity</th><td>1 adult</td></tr>
+<tr><th>Curb Weight</th><td>829 Pounds <em>(376 Kilograms)</em><br />993 lbs with the Interstate U2200UTL 6V battery pack. The weight with the 40 TS-LFP100AHA batteries is a little higher because I added a blower with mount to the motor and a few other things like more relays and such so I really don&#x27;t know how much the weight would have been reduced had I only changed batteries.</td></tr>
+<tr><th>Tires</th><td>12&quot; radials (145/70R12)</td></tr>
+<tr><th>Additional Features</th><td>- AM/FM radio with CD player and a really huge filter to filter out the 16KHz noise of the controller.<br />
+- I added some LED lights for cabin lighting.<br />
+- defrost heat made from a floor heater<br />
+- Split pack voltage monitor (AKA Lee Hart Batt-Bridge) see my blog for details<br />
+<br />
+Removed items:<br />
+- BMS system from Black Sheep Technology (I&#x27;m doing a no BMS test to see how things go. Nothing wrong with this BMS. I highly recommend it if you are going to use one. A little more expensive than others on the market but only draws 1mA.)<br />
+- 48V PowerPulse from PulseTech to keep batteries from sulfating.<br />
+- Hydrocaps from Hydrocap Corporation, Miami, FL<br />
+- PakTrakr with current sensor. I think I have a couple of weak batteries. The PakTrakr will help determine this.<br />
+- Analog volt meter<br />
+- All outside lights except the head light are now LEDs.(I&#x27;m back to incandescent bulbs for turn signals because the LEDs were not bright enough in bright sun for other drivers to see in some circumstances. Also, I had to replace two of the turn signal assemblies and found some with a double filament socket for the front so now I&#x27;m more visible from the front.)</td></tr>
+<tr><td colspan="2" id="comments">The negative start miles is because the previous owner changed speed-o-meters.<br />
+<br />
+Check out the Light Electric Vehicle Forum at <a href="http://www.levforum.com" target="_blank" rel="noopener">WebPage</a> for more information.<br />
+<br />
+The local paper did a nice article on my Gizmo. The link is here: <a href="http://tdn.com/news/article_cada520b-3ef4-5563-a740-717aadd1059f.html" target="_blank" rel="noopener">WebPage</a> It actually was on the front page!<br />
+<br />
+My Gizmo had a 30 tooth drive gear and a 90 tooth gear on the rear wheel. My hill climbing and start stop driving was overheating the motor so I sent my motor to Jim Husted at Hi-torque Electric to be rebuilt. I have ordered a replacement drive gear with 22 teeth.<br />
+<br />
+9/30/07<br />
+I have installed the 22T gear and driven a few miles. The motor is getting broke in now. Acceleration is is much better but the top end is a little weak. I&#x27;ve only hit 40mph briefly on a long flat run. My hill climbing speed has dropped from 27mph to 24mph at the steepest part of my hill climb home. The voltage, however, doesn&#x27;t drop as far as it used to so I&#x27;m sure the motor current is lower than it used to be. The motor also doesn&#x27;t seem as warm as it used to.<br />
+<br />
+I jacked the drive wheel up and ran the speed up to the max throttle. It only went to 55mph and this is with no load. The Sevcon PowerPak controller has a Traction Speed Limit setting which is maxed out at 51kph. I&#x27;m not sure if this limit is kicking in or not.<br />
+<br />
+3/1/2008<br />
+The blinker lights were 23W bulbs and would cause the head light to dim when they blinked so when one burned out I replaced all of them with LEDs.<br />
+<br />
+3/31/2008<br />
+I have sent off my right throttle handle and NORM circuit to Ron Anderson of Black Sheep Technology www.black-sheep.us to be rebuilt/replaced. If you have a Hall Effect type throttle on your Gizmo and you are having problems email me. I may be able to give you some help.<br />
+<br />
+4/16/2008<br />
+I&#x27;m planning on adding some of my experience with my Gizmo and related information to my blog at <a href="http://2003gizmo.blogspot.com/" target="_blank" rel="noopener">WebPage</a> .<br />
+<br />
+4/2009<br />
+I&#x27;ve posted some of the things I&#x27;ve done on the Gizmo on my blog. I have the new Gizmo Interface with variable regen working, a new and bright adjustable headlight, new splash guards, and some new wiring.<br />
+<br />
+11/2009<br />
+In the works...<br />
+I&#x27;m in the process of building a set of coils to warm the air from defrost fan. I&#x27;m using the nichrome wire out of an electric 120VAC room heater.<br />
+<br />
+I&#x27;m also waiting for a pack of TS-LFP100AHA batteries since one of the cells in my T-875s went dead. It may have been reversed.<br />
+<br />
+1/2010<br />
+I have the TS pack installed. Odometer reading when installed: 8640 miles. I&#x27;m still working on the defrost heater. I have all the parts except for a grill. I need to pull wires through the frame now. I also still have to install the warning circuitry for the BMS system and a latching relay to turn off the charger if a battery hits the high voltage trip point.<br />
+<br />
+I have gone to a 24T drive gear in hopes that the belt doesn&#x27;t slip as easily. I&#x27;m going to work on adding a blower to the motor because the hill climbing current is over 200A.<br />
+<br />
+6/2010<br />
+I had someone who has followed me down my hill at night say that the Gizmo isn&#x27;t overly visible with just the tail light. The reflective tape on the rear canvas is badly weathered and he suggested I put some reflective tape on the bottom of the back of the battery box. The lower portion is very visible from the rear. I went to a local trailer parts supply and bought some read &amp; white trailer reflective tape. Two red sections with a white one in the middle perfectly fit across the back of the box. The rear wheel blocks most of the white reflective portion. Being under the rear tail piece means that the tape should not get weathered and should last a long time.<br />
+<br />
+I took a drive from Kelso, WA to Woodland, WA over Green Mountain. The trip down I reached an elevation of about 900ft. On the return trip I took Shirley Gordon Road which took me almost to 1800ft elevation. I had a total climb/descent of 3524ft according to MapMyRun.com. I&#x27;m really glad I have a blower installed on the motor. I started to smell the motor just before reaching the top on my return trip. This is the first time I could smell the motor since I put on the blower so I believe it is doing its job. I&#x27;m really glad I have regen. It would have been a brake burning event I&#x27;m sure coming down with the small brakes the Gizmo has. At no point during my run did I have a low voltage warning from the BMS which means the cells all stayed above 2.93v even with a continuous 1.5C current with momentary 2C. The slowest climb speed was 29mph on the 9% grades. The pack voltage dropped to about 55v on the 300+ amp pulls. I only have the old non-number scaled 48v pb acid volt meter which came on the rig. I &quot;calibrated&quot; the meter on different points so I have some idea of pack voltage based on what the needle is at. The battery temperature started out at 64.4 F and hit a maximum of 76 F during charging. It hit a peak of 72 F during the drive, however, I regularly see a slight battery temp rise after stopping. I&#x27;ve generally thought that this was because of the heat from the motor getting into the battery box but the temperature probe is insulated against a battery in the middle of the pack so I&#x27;m beginning to think that it just takes a little time for the heat in the battery to make it to the case. This is the first time I&#x27;ve been able to feel that the batteries were slightly warm. The air temperature was in the mid 60s. For my normal short runs I probably won&#x27;t need to cool the batteries in the summer around here.<br />
+<br />
+7/25/2010<br />
+I replaced the bearings in both front wheels and the king pins along with the bushings. The front end is much tighter and it drives much better. I went with longer grade 8 bolts so that the non-threaded portion of the bolt goes through both the upper and lower hole in the part that turns. (I don&#x27;t know what it is called but it is what the axle is attached to.)<br />
+<br />
+9/2/2010<br />
+I&#x27;ve installed a CycleAnalyst from ebikes.ca. I tapped into the speedometer signal wire for speed to the CA so it will calculate Wh/mi. I also hooked it up through a relay so it will come on with the key and also through the two relays in the Zivan NG1 so it will come on when charging. This has been very useful since it will now give me a reasonably accurate value of the Ah used out of the pack. I don&#x27;t leave the CA on all the time because it counts Ah too quickly with the mA of current  being taken out of the pack by the DC-DC, radio &amp; BMS monitoring system. I also installed a relay which is activated by the headlight switch to turn on the back light when the main headlight is turned on. I also installed a resistor to dim the back light. The back light is now only on when charging and when the main headlight is on.<br />
+<br />
+9/26/2010<br />
+I checked the current draw of having the defrost heater &amp; fan on, headlight on high beam, motor blower on, and dome lights on and there is a draw of 7.5A or about 500W. The biggest draw is by far the heater. I lose at most about 6 miles of range for every 2 hours of driving.<br />
+<br />
+3/6/2011<br />
+I picked up a Sevcon PP784 425A 80V controller with a package deal on eBay. I really wanted the Calibrator but for $275 I couldn&#x27;t pass up the whole thing. This controller is good for voltages down to 43V and up to 100V so I decided to give it a try. It seems a little more sluggish off the line than the PP745 even though I had the PP745 turned down to 430A. Once moving, however, this controller seems more peppy. The strange thing, however, is that the battery current doesn&#x27;t spike at 430A on an acceleration up a hill like it did when using the PP745. I don&#x27;t quite understand why this is the case. Maybe this one is more efficient?<br />
+<br />
+3/28/2011<br />
+On 7/28/2010 I stopped top balancing my pack. I now charge to 69.7V or 3.485vpc and have not seen the alleged &quot;cell drift&quot; everyone has been warning me about. I take monthly voltage measurements right at the end of a full charge when the Zivan NG1 is putting out no current. It turns on and off a few mA of current during the very end of charge.<br />
+<br />
+7/3/2011<br />
+After 11 months, 5,117 miles, and over 11,852Ah delivered by the pack with no balancing the extreme cells were 0.103V different. I rebalanced the pack at 4.00V using the BMS and then removed all the BMS boards. I am now running a test with only a split pack voltage monitor (see my blog) to see how balanced the pack stays. I have also taken steps to try to keep dust out and water from dripping into the battery box. This may have been a factor in causing the very slight imbalance in the pack.<br />
+<br />
+10/8/2013<br />
+Over 17k miles on the pack and over 38,600Ah delivered. No sign of capacity fade but I haven&#x27;t done a capacity test. No balancing since 7/2011 and the cells are still within 0.028V of each other right at the end of charge. I now charge to 3.455V/cell. I did do a no load rest test after a charge and all the cells rested right around 3.36V after a 12h rest so I&#x27;m confident that the cells are not getting over charged.<br />
+<br />
+3/19/2018<br />
+David Nelson sold Gizmo #31 to new owner. Original blog at <a href="http://2003gizmo.blogspot.com/" target="_blank" rel="noopener">WebPage</a></td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/1327.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/1331.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=1328&title=2003%20Gizmo%20%2331">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/1328/1328a.jpg", "caption": "Gizmo"}, {"src": "/img/1328/1328b.jpg", "caption": "Gizmo Open"}, {"src": "/img/1328/1328c.jpg", "caption": "Dome lights"}, {"src": "/img/1328/1328d.jpg", "caption": "Gizmo & Gizmo"}, {"src": "/img/1328/1328e.jpg", "caption": "View from inside"}, {"src": "/img/1328/1328f.jpg", "caption": "Motor just back from Hi-Torque Electric"}, {"src": "/img/1328/1328g.jpg", "caption": "Battery Pack"}, {"src": "/img/1328/1328h.jpg", "caption": "New TS-LFP100AHA pack"}];
+  var currentIdx = 0;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

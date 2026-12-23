@@ -1,0 +1,325 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>Mike Laba&#x27;s 1963 Morris Mini</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/1714.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/1716.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>1964 Morris Mini<br /><em>&#8220;MINI EV&#8221;</em></h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/1715/1715a.jpg" alt="Mini &amp; owner" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption">Mini &amp; owner</div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 04-16-2025</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/1715/1715a.jpg" alt="Mini &amp; owner" title="Mini &amp; owner" onclick="selectPhoto(0)" />
+<img src="/img/1715/1715c.jpg" alt="" title="" onclick="selectPhoto(1)" />
+<img src="/img/1715/1715d.jpg" alt="Engine bay" title="Engine bay" onclick="selectPhoto(2)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>Mike Laba</td></tr>
+<tr><th>Location</th><td>Dunedin, Otago New Zealand <sup><a href="https://www.openstreetmap.org/#map=8/-45.8746/170.5034" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Vehicle</th><td>1964 Morris Mini-mark 1 <br/>Two seater Mini after conversion.</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td><a href="http://curtisinstruments.com/">Curtis</a> AC-20 3-Phase AC<br />The motor is mounted on-top of the gearbox and directly driven (through a extra idler gear) to the gear-<br />
+box.</td></tr>
+<tr><th>Drivetrain</th><td>Standard gearbox - with the clutch and <br />
+flywheel removed.</td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td><a href="http://evalbum.com/curtis">Curtis</a> 1238-7601<br />Air cooled, mounted where the radiator was.</td></tr>
+<tr><th>Batteries</th><td>28  ETC-106 (2 x 53A/hr) two connected in parallel. , 106.0 Volt,  Lithium-Ion<br />All 56 batteries are mounted on the floor behind the front seat.</td></tr>
+<tr><th>System Voltage</th><td>114 Volts</td></tr>
+<tr><th>Charger</th><td>Zivan NG3<br />230VAC Mains in, output set to 116VDC at 12amps, although I mainly charged my Mini via our house solar panels after our house batteries are charged.</td></tr>
+<tr><th>Heater</th><td>No heater was fitted to the original car.<br />
+I made a scoop to <br />
+collect air behind the front grill to feed over the inside of the windscreen.</td></tr>
+<tr><th><a href="/dcdc.html">DC/DC Converter</a></th><td>Vicor 12C -200BL<br />80 - 120V in, 13.7V out, up to 200W.</td></tr>
+<tr><th>Instrumentation</th><td>Digital A/Hr meter (JDL-HB 404) for main <br />
+battery pack, also reads <br />
+current, voltage and running time. This item <br />
+is also used to stop the <br />
+charging on the main battery pack.<br />
+Dignal Volt meter for the 12v battery.<br />
+A circular 12 x LED display showing current <br />
+going out and coming <br />
+into the main battery pack when driving.</td></tr>
+<tr><th>Top Speed</th><td>55 MPH <em>(88 KPH)</em><br />Over 100 km/h</td></tr>
+<tr><th>Acceleration</th><td>Fine for around town driving.</td></tr>
+<tr><th>Range</th><td>53 Miles <em>(85 Kilometers)</em><br />Distance 53miles - 82 km depending on speed and terrain with the new ETC-106A/Hr batteries.</td></tr>
+<tr><th>Watt Hours/Mile</th><td>5000 Wh/Mile <br />On a flat straight road with no wind at a speed of 30MPH, current is 50 amps @ 105volts with two people on board.</td></tr>
+<tr><th>EV Miles</th><td><table><tbody id="odo"><tr><th>Start:</th><td>69,000 Miles <em>(111,021 Kilometers)</em></td></tr><tr><th>Current:</th><td>76,000 Miles <em>(122,284 Kilometers)</em></td></tr><tr><th>Total:</th><td>7,000 Miles <em>(11,263 Kilometers)</em></td></tr></tbody></table></td></tr>
+<tr><th>Seating Capacity</th><td>2 adults and now plenty of room in the trunk <br />
+(boot) because no fuel <br />
+tank and I don&#x27;t carry a spare wheel.</td></tr>
+<tr><th>Curb Weight</th><td>1,322 Pounds <em>(600 Kilograms)</em><br />Now less than the original - 600 Kg with the new ETC-106 batteries and the new high-back seats.</td></tr>
+<tr><th>Tires</th><td>Standard 10&quot; 145/80R10 Power Star, pressure <br />
+34psi replaced on <br />
+Feb 2015.</td></tr>
+<tr><th>Conversion Time</th><td>2.5 years plus</td></tr>
+<tr><th>Conversion Cost</th><td>Rather not think about it, and ongoing.</td></tr>
+<tr><th>Additional Features</th><td>Jan 2008. Rear stop lights, park lights, number plate lights and inside roof light have been all upgraded with LED&#x27;s.<br />
+<br />
+Aug 2009. I downsize the 12V accessory battery with 4 small 10A/hr Lithium-Iron batteries.<br />
+<br />
+June 2011. Replaced all turning lamps with LED&#x27;s and replaced the flasher unit with a mos-fet circuit, current consumption has dropped to about<br />
+0.5amps when turning from about 3.5amps. A big saving on power from the 12v battery.<br />
+<br />
+Feb 2013. Replaced the 65/65w headlamps with high efficiency 35/35W lamps and added a small LED in both main headlight reflectors.<br />
+I have wired these LED&#x27;s to come on when the key switch is on, now called daylight driving lights.<br />
+These headlight LED&#x27;s have already save me from one accident.<br />
+Small car ... hard to see.<br />
+<br />
+Mar 2013. Replaced all 4 suspension rubbers, car rides much better now. The old rubbers were about 20years old.<br />
+<br />
+June 2014. De-seamed body ... less air resistance at high speed.<br />
+As the engine oil does not get hot anymore so I don&#x27;t have to replace the oil so often. Remember the old engine/gearbox oil got very hot because it was used also to lubricant the engine and gearbox.<br />
+<br />
+Nov 2014. I added two more batteries to the main pack making now 34  x 100A/hr batteries. Installed three small PV panels in the back window to supplement the 12volt battery charging.<br />
+<br />
+Sept 2015. Changed the main battery pack volt &amp; amp meters with a JLD404 AH meter.<br />
+This allows me to see how many amp/hrs I have used per trip and know roughly how far I can travel.<br />
+<br />
+Sept 2016. Upgraded the controller purchased from ZEVA (Australia). This new controller is much more efficient than my 18 year old Curtis and does not go into shut-down mode when going up steep hills also it has a single oscillator frequency, no two step frequency shift as in the Curtis.<br />
+<br />
+Mar 2017. Change the headlamps to LED&#x27;s. Purchased the lamps from China 20/20watts much brighter that the 35watt halogen and uses less current. Been wanting to do this for a long time.<br />
+Had to remove them because our warrant of fitness said the LEDs were not legal.<br />
+<br />
+Aug 2017. Upgraded my battery pack with 34 x CAM-72&#x27;s. car performance improved because of weight saving.<br />
+<br />
+March 2018. Replaced Motor and controller with an AC type onto my second Mini gearbox.<br />
+<br />
+Oct 2018. I made a circular display using LEDs showing motor current going in (2x green) and out (6 x red) of the battery pack. Fitted used front seats with a head-rest and replace the seat-<br />
+belts with new Lap and diagonal - recoil type.<br />
+<br />
+Jan 2020. Upgraded the main battery pack with ETC-106 batteries, fitted coil springs, replaced the steering rack, overhauled the gearbox, replaced the CV joints, fitted a Scott&#x27;s BMS system and replaced most of the brake lines.<br />
+<br />
+Jan 2021. Fitted very small LEDs in the roof lining as night- time stars when opening the doors.<br />
+<br />
+Aug 2023. Replaced the two back tires. Had tow fit 5mm spacers because the new tires were wider and they just touch the swinging arms.<br />
+<br />
+I still have the original DC motor/gearbox and controller if anyone is interested! E-mail for full list of items and price.</td></tr>
+<tr><td colspan="2" id="comments">My Mini was first commissioned on 9th July 1998 with the DC motor.<br />
+My first battery pack were VRLA batteries, 8 x 12v Sonnenschein 70A/hr.<br />
+The second lot were 8 x Optima 65A/hr.<br />
+The third were 90A/hr Lithium-ion.<br />
+The forth were 100A/hr Lithium-ion.<br />
+The Fifth were 72A/hr Lithium-ion.<br />
+The Sixth are what I have now.<br />
+<br />
+I still have the original DC motor/gearbox and controller if anyone is interested! E-mail for full list of items and price.</td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/1714.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/1716.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=1715&title=1964%20Morris%20Mini">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/1715/1715a.jpg", "caption": "Mini & owner"}, {"src": "/img/1715/1715c.jpg", "caption": ""}, {"src": "/img/1715/1715d.jpg", "caption": "Engine bay"}];
+  var currentIdx = 0;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

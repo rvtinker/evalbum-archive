@@ -1,0 +1,46 @@
+
+dt {
+   border-top: 1px solid #555;
+   padding-top: 10px;
+   margin-bottom: 10px;
+   font-weight: bold;
+   text-decoration: underline;
+   color: #000;
+}
+
+dd {
+ margin: 10px 5px 15px;
+}
+
+
+a {
+ font-weight: bold;
+}
+
+.emp {
+  color: red;
+  font-style: italic;
+  font-size: 85%;
+  text-align:center;
+}
+
+
+td {
+ border: none;
+ vertical-align: top;
+ margin: 0; 
+ padding: 3px;
+}
+
+#books tbody tr td {
+ background-color: #FFF;
+}
+    
+#books tbody tr  {
+ background-color: #FFF;
+ border: 1px solid #ddd;
+}
+    
+#books tbody tr.odd  td {
+ background-color: #edf3fe;
+}

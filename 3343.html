@@ -1,0 +1,367 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>Paul Murray&#x27;s 2010 Electric Bike</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/3342.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/3344.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>2010 Electric Trike</h1>
+ <div id="message">(under construction)</div>
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/3343/3343f.jpg" alt="Side View" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption">Side View</div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 06-28-2021</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/3343/3343a.jpg" alt="torque Tube" title="torque Tube" onclick="selectPhoto(0)" />
+<img src="/img/3343/3343b.jpg" alt="Checking Ground Clearance" title="Checking Ground Clearance" onclick="selectPhoto(1)" />
+<img src="/img/3343/3343c.jpg" alt="Front Wheel Mockup" title="Front Wheel Mockup" onclick="selectPhoto(2)" />
+<img src="/img/3343/3343d.jpg" alt="Controller" title="Controller" onclick="selectPhoto(3)" />
+<img src="/img/3343/3343e.jpg" alt="Seat" title="Seat" onclick="selectPhoto(4)" />
+<img src="/img/3343/3343f.jpg" alt="Side View" title="Side View" onclick="selectPhoto(5)" />
+<img src="/img/3343/3343g.jpg" alt="New Front Wheel" title="New Front Wheel" onclick="selectPhoto(6)" />
+<img src="/img/3343/3343h.jpg" alt="Mock Up" title="Mock Up" onclick="selectPhoto(7)" />
+<img src="/img/3343/3343i.jpg" alt="Before &amp; After" title="Before &amp; After" onclick="selectPhoto(8)" />
+<img src="/img/3343/3343j.jpg" alt="Caliper with TCB" title="Caliper with TCB" onclick="selectPhoto(9)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>Paul</td></tr>
+<tr><th>Location</th><td>Ipswich, Queensland Australia <sup><a href="https://www.openstreetmap.org/#map=8/-27.6167/152.7667" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Vehicle</th><td>2010  Electric Trike <br/>Rather than taking an existing second hand motorcycle and fashioning it into a trike, I opted to take the more laborious route and build it from the ground up.</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td>Kostov R20-32079 - 11 inch - 250v Series Wound DC<br />Motor is capable of being bi-wired to allow series / parallel switching.</td></tr>
+<tr><th>Drivetrain</th><td>Direct drive - 31 spline 9&quot; diff<br />
+<br />
+Gleason: 3.1:1 low drag gear set (back cut to <br />
+lighten reciprocal mass)<br />
+<br />
+Strange Engineering: Aluminum case, forged pinion support. UPDATED - changed to a Yukon 10 bolt case with bolt through centre. Forged pinion support changed to a custom one, with built in torque tube.<br />
+<br />
+Eaton: Tru-Trac (worm style) centre.<br />
+<br />
+Strange Engineering: Forged yoke, custom 30&quot; flange to flange housing, SST axles with 5 lightening holes.<br />
+<br />
+Self: Axle flange plates with added material to <br />
+support brake caliper brackets, spacers, brake caliper brackets.<br />
+<br />
+Brembo: 5 stud (114.3mm / 4.5&quot;) Nissan 200sx <br />
+aftermarket rear rotors<br />
+<br />
+Wilwood: Calipers front and rear.<br />
+<br />
+</td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td><a href="http://evnetics.com/">Evnetics</a> Soliton1<br />Will handle over 300v and up to 1400A (racing warranty). I am leaving mine at the factory set 1000A.</td></tr>
+<tr><th>Batteries</th><td>160, 3.65 Volt,  Lithium-Ion<br />80S2P - Investigating A123 batteries at the moment.</td></tr>
+<tr><th>System Voltage</th><td>292 Volts</td></tr>
+<tr><th>Charger</th><td>Elcon 2kW 292v - 8A<br />TCcharger (previously Elcon)<br />
+80 Series * 3.65v with CAN Bus option</td></tr>
+<tr><th>Heater</th><td>Leather jacket. Cooling: open jacket.</td></tr>
+<tr><th>Instrumentation</th><td>Digital display.</td></tr>
+<tr><th>Top Speed</th><td>125 MPH <em>(201 KPH)</em><br />Unknown at present guestimate around 200 kph.</td></tr>
+<tr><th>Acceleration</th><td>Expecting 60ft times and possibly 330ft times <br />
+to be much quicker than the ZX-10R, after <br />
+that the Kawasaki will probably out <br />
+accelerate it.<br />
+</td></tr>
+<tr><th>Range</th><td>Hoping for 100+ klms (62.7 miles).<br />
+<br />
+More likely to be around 50-60 klms if I go with a less Ah pack.</td></tr>
+<tr><th>EV Miles</th><td><table><tbody id="odo"><tr><th>Start:</th><td>0 Miles <em>(0 Kilometers)</em></td></tr><tr><th>Current:</th><td>0 Miles <em>(0 Kilometers)</em></td></tr><tr><th>Total:</th><td>0 Miles <em>(0 Kilometers)</em></td></tr></tbody></table></td></tr>
+<tr><th>Seating Capacity</th><td>One with possibly a second removable seat.</td></tr>
+<tr><th>Curb Weight</th><td>992 Pounds <em>(450 Kilograms)</em><br />Regulations state it must be less than 450kgs</td></tr>
+<tr><th>Tires</th><td>Rear: 17&quot; x 8&quot; Centerline wheels with 235/45-<br />
+17 tyres.<br />
+<br />
+Front:17&quot; x 3.5&quot; custom made Dragway wheel <br />
+with 140/80-17 Metzeler ME880 tyre.</td></tr>
+<tr><th>Conversion Time</th><td>Your guess is as good as mine at this point.</td></tr>
+<tr><th>Conversion Cost</th><td>Estimate $35k+</td></tr>
+<tr><th>Additional Features</th><td>Planning on using a home built girder front.<br />
+Frame will be made of 4130 Chrome-Moly.<br />
+<br />
+EMS: Wicom<br />
+5.7&quot; LCD screen<br />
+Central Control Module<br />
+5 Data Control Modules (16 cells each)<br />
+500A current sensor</td></tr>
+<tr><td colspan="2" id="comments">Looking forward to taking it for a spin.<br />
+<br />
+16 Aug 2010:<br />
+New &quot;Rev&quot; series Centerline 17&quot; x 8&quot;, 3.5&quot;<br />
+backspace wheels are now here.<br />
+Kostov motor has been delayed but should be here in a couple of weeks.<br />
+Decided to use Wilwood calipers instead of reconditioning factory units on rear.<br />
+<br />
+14 Sept 2010:<br />
+17&quot; Rotoforged front wheel has now been manufactured to design. 235/45-17 tyres purchased and ready to go on once the<br />
+Centerlines are polished to an acceptable finish.<br />
+<br />
+6 Oct 2010:<br />
+Motor turned up today, starting to look a little more like a trike now.<br />
+<br />
+25 Oct 2010:<br />
+Finally got my Russell brake rotors and mounting bolts a month late.<br />
+<br />
+Ordered Wicom EMS and TC Charger (Elcon)<br />
+from China. Ordered TCB&#x27;s from K &amp; G Cycles USA. Still waiting on front guard.<br />
+<br />
+15 Nov 2010:<br />
+Wilwood / Harley front calipers arrived.<br />
+<br />
+23 Nov 2010:<br />
+Wicom EMS arrived.<br />
+<br />
+26 Nov 2010:<br />
+TCcharger battery charger turned up today.<br />
+Finished polishing the Centerline wheels to an acceptable finish and mounted tyres.<br />
+<br />
+6 Dec 2010:<br />
+4 TCBs (Traction Controlled Braking)<br />
+arrived. Will be using them on all 4 calipers (2 front, 2 rear) to help pass<br />
+ADR braking tests.<br />
+<br />
+4 Jan 2011:<br />
+Front guard is now here and I get my first real look at what the front wheel is going to look like.<br />
+<br />
+5 Feb 2011:<br />
+Rear Wilwood calipers arrived. Will need to make some new rear brake caliper brackets, as old ones were designed for the Nissan calipers.<br />
+<br />
+16 Feb 2011 Update:<br />
+Designing a rear suspension that allows full movement and functionality without taking up excess space has been quite challenging.<br />
+<br />
+Currently working on trying to offset some of the unsprung weight by pivoting the motor further back towards the diff. Final design is close, and will hopefully be able to move into fabrication soon.<br />
+<br />
+Design is loosely based around a single heim / rose joint and the top front, and a<br />
+Watts link on the rear.<br />
+<br />
+17 Nov 2013 Update<br />
+Been quite some time since my last update.<br />
+Recently got motivated enough to start working on the trike again.<br />
+Been designing the motor to diff coupling and purchased a huge solid chunk of aluminum to create a torque tube. Need to finish the coupling first, then will move on to making the torque tube.<br />
+<br />
+7 Mar 2016<br />
+Time has passed and I haven&#x27;t been in the position to move forward in quite some time, but three months ago I started getting some work done on the torque tube.<br />
+After much chasing it has just been finished and ready for assembly.<br />
+<br />
+2 Sept 2017<br />
+Finally got around to taking the new 10 pinion bolt diff centre and torque tube /<br />
+pinion support to be assembled. Should be ready next week if there is no problems with the manufactured torque tube / pinion support.<br />
+<br />
+June 2021<br />
+Still waiting to get some shed space and spare money to finish the project. I haven&#x27;t given up.</td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/3342.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/3344.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=3343&title=2010%20Electric%20Trike">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/3343/3343a.jpg", "caption": "torque Tube"}, {"src": "/img/3343/3343b.jpg", "caption": "Checking Ground Clearance"}, {"src": "/img/3343/3343c.jpg", "caption": "Front Wheel Mockup"}, {"src": "/img/3343/3343d.jpg", "caption": "Controller"}, {"src": "/img/3343/3343e.jpg", "caption": "Seat"}, {"src": "/img/3343/3343f.jpg", "caption": "Side View"}, {"src": "/img/3343/3343g.jpg", "caption": "New Front Wheel"}, {"src": "/img/3343/3343h.jpg", "caption": "Mock Up"}, {"src": "/img/3343/3343i.jpg", "caption": "Before & After"}, {"src": "/img/3343/3343j.jpg", "caption": "Caliper with TCB"}];
+  var currentIdx = 5;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

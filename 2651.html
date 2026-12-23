@@ -1,0 +1,261 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>AAEV&#x27;s Electric Bicycle - Scooter</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/2650.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/2652.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>Customised - Electric Bicycle - Scooter<br /><em>&#8220;Jen-32  (Custom one-off  - off-road climbs)&#8221;</em></h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/2651/2651a.jpg" alt="Jen-32 - off-road custom mod" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption">Jen-32 - off-road custom mod</div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 05-21-2009</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/2651/2651a.jpg" alt="Jen-32 - off-road custom mod" title="Jen-32 - off-road custom mod" onclick="selectPhoto(0)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>AAEV</td></tr>
+<tr><th>Owner's Other EVs</th><td><a href="/1786.html">1995 Daihatsu Charade</a><br /><a href="/2657.html">Gisborne SC &amp; AAEV Racing LEV</a><br /><a href="/2661.html">Electric Bicycle - for Promotions &amp; Testing</a></td></tr>
+<tr><th>Location</th><td>Melton, Victoria Australia <sup><a href="https://www.openstreetmap.org/#map=8/-37.6833/144.5819" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Webpage</th><td><a href="http://www.aaev.com.au" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Vehicle</th><td>2009  Jen-32 - customised upgrade <br/>One-off, custom upgrade, for off-road only (private property) use, specially optimised for steep climbs and distance capabilities ... also used to test-evaluate  human-hybrid racing bicycle design-performance concepts ;)</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td>  Brushless DC<br />Custom built 48V 800W DC Brushless permanent rare earth magnet motor</td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td> <br />Custom designed and built 48V 800W 25A. Designed with both PAS-Pedalec (Soft start) functions and granular Throttle control (Immediate Start). 50% speed limiter (-Thrust &amp; Acceleration(-Current))(selectable) as well as over-current temporary boost (+ Thrust &amp; Acceleration)(+Current))(selectable).<br />
+Optimised for hill climbs, not top speed ...</td></tr>
+<tr><th>Batteries</th><td>4  14Ah @ 20hr, 12.0 Volt,  Lead-Acid, AGM<br />4x12V 14Ah SLA AGM VRLA Deep Cycle Maintenance free in two (2) strings to provide a total of 28Ah capacity @ 48V.<br />
+Periodically charged with advanced PWM charger to achieve 115% capacity</td></tr>
+<tr><th>System Voltage</th><td>48 Volts</td></tr>
+<tr><th>Charger</th><td> <br />48V DC 3-stage automatic charger with standby-maintenance mode. Charger is inbuilt, vibration and weather protected, integral to the bicycle-scooter. Pull the cord out from under the seat, and plug in, just like a vacuum cleaner ;)</td></tr>
+<tr><th>Heater</th><td>Warm pants or better yet, bike leathers ;)</td></tr>
+<tr><th><a href="/dcdc.html">DC/DC Converter</a></th><td> <br />48V - 12V MilSpec 5.5A DC-DC Converter matched to a 12V Cigarette lighter socket. Powers Navman, Ipod, recharges mobile phone, Cardo-Scala Headset, 240Vac 100W inverter, etc  via standard socket adapters :)</td></tr>
+<tr><th>Instrumentation</th><td>Speedometer (GPS calibrated), Tripmeter, Odometer, Battery gauge (Calibrated voltmeter), Console backlighting, Headlight (high &amp; low beam), Front and Rear turn indicators, Taillight and Stop light, Horn, turning hazard alarm.</td></tr>
+<tr><th>Top Speed</th><td>19 MPH <em>(30 KPH)</em><br />Will only do 31Kmh top speed, however, will climb very steep grades (hills) at up to 28Kmh !</td></tr>
+<tr><th>Acceleration</th><td>Exceptional thrust and acceleration for this type of bike ... a 120KG &#x27;braced&#x27;  adult cannot &#x27;hold&#x27; the bike from a standing start ...</td></tr>
+<tr><th>Range</th><td>60 Miles <em>(96 Kilometers)</em><br />97km range at 30-31 kmh speed on the &#x27;flat&#x27;, sustained ... when consistently climbing steep  inclines (hills)(especially at speed) range can be reduced by up to 60-80%, i.e. as little as 18-40 Km ... distance whilst hill climbing reqires rider technique and discipline ...</td></tr>
+<tr><th>Seating Capacity</th><td>Two (2), rider and pillion with formed pillion seat, pillion hand rail and steel pillion foot pegs ... easily hauls an off-road bicycle cargo trailer with 40Kgs+</td></tr>
+<tr><th>Curb Weight</th><td>141 Pounds <em>(64 Kilograms)</em></td></tr>
+<tr><th>Tires</th><td>Rear 16x3.0<br />
+Front 16x2.5</td></tr>
+<tr><th>Conversion Time</th><td>Custom component design and manufacture (Motor &amp; Controller) - 60 hours.<br />
+Labour for Customisation and upgrade only - 16 hours</td></tr>
+<tr><th>Conversion Cost</th><td>All up, new bike, including customisations, $2,900.00(AUD)</td></tr>
+<tr><th>Additional Features</th><td>Dual front and rear shockers, pivot swing-arm, rear storage topbox, drum brakes front and rear with electronic brake assist (automatic motor cut-off via brake lever micro switches) ... regenerative charging when coasting or downhill (with motor cut-off) ... bike computer also tracks total runtime, total distance, hours of operation, fastest speed and longest runtime, etc ...</td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/2650.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/2652.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=2651&title=Customised%20-%20Electric%20Bicycle%20-%20Scooter">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/2651/2651a.jpg", "caption": "Jen-32 - off-road custom mod"}];
+  var currentIdx = 0;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

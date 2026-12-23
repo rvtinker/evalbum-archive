@@ -1,0 +1,306 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>Randy Richmond&#x27;s</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/1252.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/1257.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>2001 GMC Sonoma<br /><em>&#8220;So-no-mo GAS&#8221;</em></h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/1253/1253a.jpg" alt="Cascadia TransTech Energy, 2007" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption">Cascadia TransTech Energy, 2007</div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 05-25-2016</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/1253/1253a.jpg" alt="Cascadia TransTech Energy, 2007" title="Cascadia TransTech Energy, 2007" onclick="selectPhoto(0)" />
+<img src="/img/1253/1253b.jpg" alt="Duvall Days Car Show, 2007" title="Duvall Days Car Show, 2007" onclick="selectPhoto(1)" />
+<img src="/img/1253/1253c.jpg" alt="AC-Lion Controller Tray" title="AC-Lion Controller Tray" onclick="selectPhoto(2)" />
+<img src="/img/1253/1253d.jpg" alt="E&#x27; Pickup Batteries" title="E&#x27; Pickup Batteries" onclick="selectPhoto(3)" />
+<img src="/img/1253/1253e.jpg" alt="AC-Lion Battery Charger &amp; DC-DC Conver" title="AC-Lion Battery Charger &amp; DC-DC Conver" onclick="selectPhoto(4)" />
+<img src="/img/1253/1253f.jpg" alt="AC-Lion AC Motor with Mount" title="AC-Lion AC Motor with Mount" onclick="selectPhoto(5)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>Randy Richmond</td></tr>
+<tr><th>Location</th><td>Woodinville, Washington United States <sup><a href="https://www.openstreetmap.org/#map=8/47.7537/-122.1619" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Vehicle</th><td>2001 GMC Sonoma <br/>Mini pickup, extended cab. Same as Chevy S-10.</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td><a href="http://hpevs.com/">HPEVS</a> AC75-27.26.2 3-Phase AC<br />9&quot; with air cooling fins added, and a custom welded motor mount. The AC-75 still bolts up to the Canadian EV S-10 transmission adapter.<br />
+Motor purchased from great guys at Canadian EV. Replaced the ADC FB1-4001 9&quot; DC motor which died from overheating climbing a hill at freeway speeds on a hot summer day (I should have added a brush cage forced air cooling kit).</td></tr>
+<tr><th>Drivetrain</th><td>9&quot; AC Motor with original 5 speed manual <br />
+transmission &amp; 4.10 differential.</td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td><a href="http://evalbum.com/curtis">Curtis</a> 1239-8501, 108-144V 500A,<br />Came as a pair with HPEVS AC75 Motor. Supports regenerative braking. V5.00 VCL firmware version. With 840 Spyglass Dash Display &amp; 1314<br />
+Programming Station Software/USB-Dongle. The controller documentation could be significantly improved.</td></tr>
+<tr><th>Batteries</th><td>48 Thunder Sky LFP-200AHA, 3.3 Volt,  Lithium Iron Phosphate<br />ThunderSky is now Winston/Sinopoly. Made up of 12 4-cell (12-volt) batteries. All batteries are located in the bed.</td></tr>
+<tr><th>System Voltage</th><td>144 Volts</td></tr>
+<tr><th>Charger</th><td><a href="http://www.manzanitamicro.com/">Manzanita Micro</a> PFC-30<br />Replaced Zivan NG5 which probably killed my T- 145&#x27;s prematurely by doing an EQ charge each cycle. Designed custom circuit to interface PFC-<br />
+30 to J1772.</td></tr>
+<tr><th>Heater</th><td>Ceramic</td></tr>
+<tr><th><a href="/dcdc.html">DC/DC Converter</a></th><td>Iota DLS-45<br />With IQ Charger Module. Spec shows 108-132 VAC input, but works fine on DC.</td></tr>
+<tr><th>Instrumentation</th><td>Xantrex Link-10 (formerly E-Meter) with WinLink <br />
+software for data logging. Also Manzanita BMS <br />
+Scanner software, and Curtis 840 SpyGlass</td></tr>
+<tr><th>Top Speed</th><td>70 MPH <em>(112 KPH)</em><br />70 MPH on flat road. Incline at &gt; 55 MPH puts 250 A breaker in danger of tripping.</td></tr>
+<tr><th>Acceleration</th><td>About the same as the 130 peak HP, 2.2L 4 cyl <br />
+ICE when loaded to 4000 lb.</td></tr>
+<tr><th>Range</th><td>75 Miles <em>(120 Kilometers)</em><br />Higher under optimal terrain and wind resistance.</td></tr>
+<tr><th>Watt Hours/Mile</th><td>450 Wh/Mile <br />Old figures from FB1-4001 DC Motor and LiFePO4 batteries. New figures with AC motor coming soon.</td></tr>
+<tr><th>EV Miles</th><td><table><tbody id="odo"><tr><th>Start:</th><td>76,640 Miles <em>(123,313 Kilometers)</em></td></tr><tr><th>Current:</th><td>105,000 Miles <em>(168,945 Kilometers)</em></td></tr><tr><th>Total:</th><td>28,360 Miles <em>(45,631 Kilometers)</em></td></tr></tbody></table></td></tr>
+<tr><th>Seating Capacity</th><td>3 adults + 1 child</td></tr>
+<tr><th>Curb Weight</th><td>4,000 Pounds <em>(1,818 Kilograms)</em><br />About 1000 lb lighter than the former 24 T-145 wet lead acid golf cart batteries. Noticably improved acceleration and range now.</td></tr>
+<tr><th>Tires</th><td>P205/75SR15, 44 psi, Goodyear Regatta II</td></tr>
+<tr><th>Conversion Time</th><td>180 hours, 4 months for original Lead Acid/DC converstion. Completed April 1, 2007. Upgraded to LiIon Aug 1, 2011. Upgraded to AC Nov 15,<br />
+2013.</td></tr>
+<tr><th>Conversion Cost</th><td>$22,000 including $8K donor vehicle, $10,700 EV Kit, and $3300 batteries. LiIon upgrade added<br />
+$12K for batteries, $3K for BMS/cables/hardware.<br />
+AC upgrade $5500 for Motor, Controller, Contactor &amp; Heatsink.</td></tr>
+<tr><th>Additional Features</th><td>Featured on front page of Seattle Times, May 8, 2007.<br />
+DC/PbA conversion featured in Home Power Mag, Issue 122 (Dec/Jan 07/08).<br />
+LiIon Battery upgrade featured in Home Power Mag, Issue 154 (Apr/May 13).<br />
+<br />
+Used Canadian EV S-10 Conversion Kit <a href="http://www.canev.com" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+Original 2007 conversion used ADC FB1-4001 9&quot; DC motor, Café Electric Zilla 1K controller, Zivan NG5 Charger and 24 Trojan T-<br />
+145 wet lead acid golf cart batteries. Upgraded to 48 LiFePO4 batteries and Manzanita BMS &amp; PFC-30 Charger Summer 2011. Upgraded to HPEVS AC-75 9&quot; AC motor &amp; Curtis 1239 Controller Fall 2013.<br />
+<br />
+Wired for extensive data logging - Link-10 (E-Meter) has RS-232 output to WinLink software, MM BMS monitors each 48 cells independently. Curtis Spyglass &amp; 1314 PC interface.</td></tr>
+<tr><td colspan="2" id="comments">The Upgrade from PbA to LiIon (Summer 2011):<br />
+WOW what a difference. Doubled range and acceleration even though I reduced Ahrs from 260 to 200. Also, capacity is predicable - not dependent on how long the vehicle has sat (with PbA if it sat 2+<br />
+days capacity was about 75%) - effected little by cold temp (with PbA cold days reduced capacity to &lt;75%). Little worry about drawing down to near zero SOC (with PbA it was a creep home under<br />
+20% SOC and potential damage to batteries). AND zero maintenance - no more watering. Best change I ever made to my EV!<br />
+<br />
+The Upgrade from DC to AC Motor/Controller (Fall 2013):<br />
+The HPEVS AC-75 motor with companion Curtis 1239 Controller produce roughly the same power as the ADC FB1-4001 motor with<br />
+Zilla 1K Controller. However, the power curve is much different (seems designed to match that of an ICE). The DC had high torque at low RPM, whereas the AC&#x27;s torque kicks in at about 3500 RPM.<br />
+This means that a clutch and shifting are needed much more with AC than with DC. AC has two-level regen (both &quot;neutral&quot; - i.e. foot off all pedals), and &quot;braking&quot; (foot on brake pedal). I love capturing the energy I was wasting before. The Curtis is easily cooled by a 9&quot; DC fan blowing on a heatsink bolted to the 1239.<br />
+Cooling the Zilla was a challenge (required a liquid cooling system due to its small size).<br />
+<br />
+Replaced blown Curtis 1239 Controller June 2015 (just out of warranty, darn it). Added 2nd 9&quot; DC fan to blown down on the AC-75 motor to aid in cooling when driving on freeways during summers.<br />
+<br />
+What I Like:<br />
+1/3 the fuel cost per mile.<br />
+Smooth, quiet acceleration.<br />
+Never stopping at gas stations.<br />
+Fueling at home.<br />
+Nearly instant cabin heat.<br />
+No exhaust fumes.<br />
+No oil changes, radiator flushes, muffler/exhaust pipe repairs.<br />
+<br />
+What I Miss:<br />
+AM Radio reception (still a problem with AC).</td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/1252.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/1257.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=1253&title=2001%20GMC%20Sonoma">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/1253/1253a.jpg", "caption": "Cascadia TransTech Energy, 2007"}, {"src": "/img/1253/1253b.jpg", "caption": "Duvall Days Car Show, 2007"}, {"src": "/img/1253/1253c.jpg", "caption": "AC-Lion Controller Tray"}, {"src": "/img/1253/1253d.jpg", "caption": "E' Pickup Batteries"}, {"src": "/img/1253/1253e.jpg", "caption": "AC-Lion Battery Charger & DC-DC Conver"}, {"src": "/img/1253/1253f.jpg", "caption": "AC-Lion AC Motor with Mount"}];
+  var currentIdx = 0;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

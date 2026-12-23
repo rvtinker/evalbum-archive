@@ -1,0 +1,281 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>Ian Goodman\&#x27;s Mountain Bike</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/1193.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/1195.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>Crappy Old Mountain Bike becomes a scooter/chopper<br /><em>&#8220;E-Chopper I&#8221;</em></h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/1194/1194f.jpg" alt="" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption"></div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 08-22-2007</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/1194/1194a.jpg" alt="I love my angle grinder !!!" title="I love my angle grinder !!!" onclick="selectPhoto(0)" />
+<img src="/img/1194/1194b.jpg" alt="Ready to the Motor and Batteries" title="Ready to the Motor and Batteries" onclick="selectPhoto(1)" />
+<img src="/img/1194/1194c.jpg" alt="Motor and Batteries" title="Motor and Batteries" onclick="selectPhoto(2)" />
+<img src="/img/1194/1194e.jpg" alt="" title="" onclick="selectPhoto(3)" />
+<img src="/img/1194/1194f.jpg" alt="" title="" onclick="selectPhoto(4)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>Ian Goodman</td></tr>
+<tr><th>Location</th><td>Rayleigh, England United Kingdom <sup><a href="https://www.openstreetmap.org/#map=8/51.5864/0.6047" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Vehicle</th><td>1992 Peugeot Mountain Bike <br/>I am turning my crappy old MTB that hasn\&#x27;t been used in 8 years, into an electric powered cruiser/chopper scooter. Will be using 28mm mild steel tube to fabricate/lengthen the frame to support motor and batteries.</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td>MY MY1016Z2 Permanent Magnet DC<br />24V 250W Geared 9.778:1 330rpm</td></tr>
+<tr><th>Drivetrain</th><td>Chain drive to original rear wheel sprockets.</td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td>unknown Cheap Chinese Electric Scooter Controller<br /># Rated Voltage 24 Volts.<br />
+# Max Current 16 Amps.</td></tr>
+<tr><th>Batteries</th><td>2  Europa Plus Gel 12V 18Ah, 12.0 Volt,  Lead-Acid, Gel<br />Size: 180mm long, 76mm wide and 167mm height.<br />
+Short circuit current 700A.<br />
+Internal resistance 12 mOhms<br />
+CCA 270A at 0 DegC<br />
+Maximum charge current 4.5A<br />
+Connect by M5 copper insert terminals Discharge rate 49.5A continuous for 5 minutes to 1.67Vpc</td></tr>
+<tr><th>System Voltage</th><td>24 Volts</td></tr>
+<tr><th>Charger</th><td>Yi Yun Cheap Chinese Electric Scooter Charger<br />Cheap scooter charger 24 Volt, 1.6 Amp constant output, auto cut off</td></tr>
+<tr><th>Heater</th><td>The British Summer!</td></tr>
+<tr><th><a href="/dcdc.html">DC/DC Converter</a></th><td> None<br />None</td></tr>
+<tr><th>Instrumentation</th><td>Hope to install Volt and Amp meters. </td></tr>
+<tr><th>Top Speed</th><td>18 MPH <em>(28 KPH)</em><br />I am going with single gear first to test the performance. But I want to keep the 5 speed derailer in the hopes of effortless inclines and high speed on the flat.</td></tr>
+<tr><th>Acceleration</th><td>Should be quite quick up to 18mph, maybe 6 or 7 seconds?????</td></tr>
+<tr><th>Range</th><td>20 Miles <em>(32 Kilometers)</em></td></tr>
+<tr><th>Watt Hours/Mile</th><td>Unknown, will do some calculations when finished.</td></tr>
+<tr><th>EV Miles</th><td><table><tbody id="odo"><tr><th>Start:</th><td>0 Miles <em>(0 Kilometers)</em></td></tr><tr><th>Current:</th><td>1 Miles <em>(1 Kilometers)</em></td></tr><tr><th>Total:</th><td>1 Miles <em>(1 Kilometers)</em></td></tr></tbody></table></td></tr>
+<tr><th>Seating Capacity</th><td>1 adult</td></tr>
+<tr><th>Curb Weight</th><td>80 Pounds <em>(36 Kilograms)</em></td></tr>
+<tr><th>Tires</th><td>26\&quot; MTB </td></tr>
+<tr><th>Conversion Time</th><td>28 hours so far.</td></tr>
+<tr><th>Conversion Cost</th><td>£200</td></tr>
+<tr><td colspan="2" id="comments">03/07/2007<br />
+The beautiful aluminum motor mount I lovingly crafted from 5mm plate and bent using a sledge hammer, is the wrong height. I forgot to take into account the rear frame and were the chain will be positioned. The chain was only 5mm above the rear frame rail when tight and dragged across the rail with the slightest bit of slack. So using 75mm bolts and lots of nuts, I raised the motor mount so the chain clears the frame easily. This also showed that the steel plate that is welded inside an angle iron frame to create a tray to mount the motor and batteries too, was not ridged enough. I decided that rather than replace it, I used steel bar 5mm X 25mm above and below to strengthen everything. Lots of nuts and bolts but it is not strong and ridged. The back wheel turned under electric power tonight, so only a few hours away from a proper test ride!<br />
+<br />
+06/07/2007<br />
+First test ride today! It works!!! BUT, the motor twisted under hard acceleration and changed up a gear on the rear sprocket making the chain very tight and curtailing the days session. It was obvious that the motor mount was not substantial enough, so tomorrow I will redesign the mount and it\&#x27;s base to stop things flexing.<br />
+<br />
+12/07/07<br />
+I have constructed a new mount from 5mm mild steel plate. I also reinforced the floor of the battery tray, which also supports the motor mount with the same material. The motor is now rock solid. Initial testing showed that useless the chain was very tight, it would jump down a gear when going around corners.<br />
+<br />
+13/07/07<br />
+I added a tensioner this morning, from a single gear MTB and what a massive improvement. Top speed is around the 20 mph mark but acceleration and hill climb ability is poor, speed dropped to 12mph on a moderate incline.<br />
+<br />
+22/08/07<br />
+I have now been riding around for 5 weeks, over 300 miles. The seating position is very comfortable. I altered the gearing to give 15 mph, but I can still manage a short 18% hill at more than walking pace so I\&#x27;m happy. Range has been tested to 10 miles with a couple of large hills, approx 80% discharged. Have also done an 8 mile journey on the flat, approx 50% discharged, so usable range, with only minor hills/inclines, should be 14 miles.</td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/1193.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/1195.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=1194&title=Crappy%20Old%20Mountain%20Bike%20becomes%20a%20scooter/chopper">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/1194/1194a.jpg", "caption": "I love my angle grinder !!!"}, {"src": "/img/1194/1194b.jpg", "caption": "Ready to the Motor and Batteries"}, {"src": "/img/1194/1194c.jpg", "caption": "Motor and Batteries"}, {"src": "/img/1194/1194e.jpg", "caption": ""}, {"src": "/img/1194/1194f.jpg", "caption": ""}];
+  var currentIdx = 4;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

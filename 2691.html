@@ -1,0 +1,312 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>Michael Elliott\&#x27;s CrazyBike2</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/2689.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/2692.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>CrazyBike2<br /><em>&#8220;Electricle&#8221;</em></h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/2691/2691c.jpg" alt="CrazyBike2 Electricle" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption">CrazyBike2 Electricle</div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 02-23-2010</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/2691/2691a.jpg" alt="CrazyBike2 Electricle" title="CrazyBike2 Electricle" onclick="selectPhoto(0)" />
+<img src="/img/2691/2691b.jpg" alt="CrazyBike2 Electricle drive" title="CrazyBike2 Electricle drive" onclick="selectPhoto(1)" />
+<img src="/img/2691/2691c.jpg" alt="CrazyBike2 Electricle" title="CrazyBike2 Electricle" onclick="selectPhoto(2)" />
+<img src="/img/2691/2691d.jpg" alt="CrazyBike2 Electricle" title="CrazyBike2 Electricle" onclick="selectPhoto(3)" />
+<img src="/img/2691/2691e.jpg" alt="CrazyBike2 Electricle Drivetrain" title="CrazyBike2 Electricle Drivetrain" onclick="selectPhoto(4)" />
+<img src="/img/2691/2691f.jpg" alt="CrazyBike2 Electricle" title="CrazyBike2 Electricle" onclick="selectPhoto(5)" />
+<img src="/img/2691/2691g.jpg" alt="CrazyBike2 Electricle" title="CrazyBike2 Electricle" onclick="selectPhoto(6)" />
+<img src="/img/2691/2691h.jpg" alt="CrazyBike2 Electricle" title="CrazyBike2 Electricle" onclick="selectPhoto(7)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>Michael Elliott</td></tr>
+<tr><th>Location</th><td>Phoenix, Arizona United States <sup><a href="https://www.openstreetmap.org/#map=8/33.4483/-112.0758" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Webpage</th><td><a href="http://electricle.blogspot.com" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Vehicle</th><td>2009  Custom Built <br/>Designed and built over a few months from at least three scrapped bicycles and quite a number of other components, it is the second successful e-bike I\&#x27;ve made, and the first for which I\&#x27;ve built the bike itself, too.</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td>Invacare None marked Permanent Magnet DC<br />24VDC 3.6A (no load) unknown full power rating.  120RPM gearbox integrated.<br />
+<br />
+UPDATE August 2009:  Same motor, now being run on 36V, so gearbox running at 180RPM max output.</td></tr>
+<tr><th>Drivetrain</th><td>Pedal plus motor assist.  Pedals on first BB drive left side single chain ring driving chain to large ring on left side of bike\&#x27;s second BB Motor is a power chair motor plus 120RPM gearbox.  Gearbox drives 24 tooth sprocket, driving chain to granny ring on left side of bike\&#x27;s second BB.  Both of these can drive (simultaneously or independently) that spindle which drives the rightside pair of chainrings, which are the front part of a standard 12-speed bike drivetrain driving the 24\&quot; rear wheel.  It should be an 18-speed, but I don\&#x27;t currently have another 3-ring set I can use on the right side. <br />
+<br />
+UPDATE August 2009:  2-ring and 3-ring are swapped, so motor 24T now drives 52T ring of 2-ring (pedals on other one.  Motor now on 36V, so is more like 180RPM @ gearbox output at max throttle.  Similar speed range, but much quicker rev up to speed and much lower current draw, as motor is kept more in it\&#x27;s higher speed range. </td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td>4QD 2QD<br />Originally a (maybe 10A) Scoot\&#x27;n\&#x27;go controller, was fried when I got it.  Replaced relay and several cooked resistors, rebuilt it with two NTY100N10 123A/100V externally-mounted MOSFETs using old salvaged JFETs to drive them, with externally-mounted large TO-style snubbing diode pack from a PC PSU. Small but long heatsink salvaged from dead car stereo amp with active cooling used to mount all external parts on.<br />
+<br />
+UPDATE August 2009:  Now using a 2QD PCB with rest of electronic components being recycled parts from various junked electronics. Four MOSFETs, half-bridge regen-capable.  Not currently using regen from wheel, because of freewheel at rear wheel cassette.  If I pedal faster than motor is running (or leave throttle at zero and pedal), motor is driven by pedals for regen, and successfully puts current back to batteries thru controller.</td></tr>
+<tr><th>Batteries</th><td>3  MU-1SLDG, 12.0 Volt,  Lead-Acid, Gel<br />Used U1 deep cycle power chair batteries, 31Ah @ 12V, about 23 pounds each.  :-(  MK-Powered MU-1SLDG<br />
+<br />
+UPDATE August 2009:  Now using 3x 12V 17Ah 15 pounds each, Sacred Sun UPS batteries. (They don\&#x27;t list this model on their site; the closest they list is a 12V 18Ah).  They\&#x27;re well used but seem to be working normally.  The third (bottom in pack) directly powers the 12V lighting system, eliminating the 12V 7Ah SLA (5pounds) I had been using up to now.  Weight savings using these smaller batteries is negligible this way, but simplifies charging and wiring.  Also makes it easier to place batteries on bike as they\&#x27;re physically half the size of the others, even though there\&#x27;s one more (it goes where the lighting battery used to, in the central triangle).</td></tr>
+<tr><th>System Voltage</th><td>36 Volts</td></tr>
+<tr><th>Charger</th><td>Guest Pride 2904-24L<br />power chair battery charger, 3A @ 24VDC.  Takes overnight to fully charge the system from dead, only about 30 minutes max to recharge from my short work commute.<br />
+<br />
+UPDATE August 2009:  Since now it\&#x27;s a 36V system, this only charges 2/3 of the pack.  I use a Sorenson 60V/1.5A current-limited adjustable voltage and current bench supply to charge the third battery, set at 14.4V 1.5A.</td></tr>
+<tr><th>Heater</th><td>None needed, this is Phoenix, AZ.  ;-)<br />
+<br />
+That said, motor would make a good one; it\&#x27;s too hot to keep my hand on for long after a couple of miles.   <br />
+<br />
+Controller heatsink, though very small, is at most around 10F above ambient.</td></tr>
+<tr><th>Instrumentation</th><td>m100 PDA running Veloace.  Analog needle-deflection style voltage and current meters.<br />
+<br />
+UPDATE August 2009:  No longer have voltage and current meters since update to 36V; they were for 24V system, and current meter only went to 6A, not useful for measurements on this system.  Used cheap DMMs for test results listed above, not permanently mounted on bike.  <br />
+<br />
+Want to use Cycle Analyst, can\&#x27;t yet afford one.</td></tr>
+<tr><th>Top Speed</th><td>22 MPH <em>(35 KPH)</em><br />22.3MPH on a flat straight canal path, with pedal and motor.  Typical ride is 16-17MPH with pedal and motor.  Can do about 15MPH on motor alone, but is hard on motor, time it would last is unknown.<br />
+<br />
+UPDATE August 2009:  At 36V with regeared drivetrain, it\&#x27;s max *tested* speed is 20.3MPH, but could probably go signifcantly faster than that for a moment or two if I put full pedaling power into it as well as full throttle in highest gear.  17-18MPH typical is possible with no pedalling, but would probably only have 8-10 miles range on that at best.</td></tr>
+<tr><th>Acceleration</th><td>unknown. <br />
+<br />
+UPDATE August 2009:  Still no numerical measurements, but now even under solely motor power, will accelerate from a complete stop to stable 8-9MPH in a couple of seconds.  Previously this required pedaling as well.</td></tr>
+<tr><th>Range</th><td>22 Miles <em>(35 Kilometers)</em><br />Best range, totally drained with no recharging till returning home, with about 2 hours of rest time half way through, was 22 miles.  Typical one-way range (recharge only at destination) about 15 miles.<br />
+<br />
+UPDATE August 2009:  Max range since 36V update not yet tested.  Using some pedalling and medium speeds of 12-16MPH, have had at least 11 miles with at least 36V left (nominal 40V full charge).  Expect I could probably get another 5-10 miles like that, so similar performance to the 24V setup, even though the 36V setup uses batteries with half the capacity.</td></tr>
+<tr><th>Watt Hours/Mile</th><td>30 Wh/Mile <br />Haven\&#x27;t measured the full current draw, but it is at least 10A at load with pedaling at about 17MPH.  Meter I have that reads higher won\&#x27;t take that much current for long enough to test it. Other meter pegs at 10.<br />
+<br />
+UPDATE August 2009:  Some better measurements for 24V operation with old drivetrain were well over 20A+ (guesstimating 50+) for acceleration from dead stop even with some pedal, and around 15A cruising at speed.<br />
+<br />
+36V and new gearing is 6-10A typical cruising, and up to just over 25A (breaker pop level) at startup from stop with no pedaling.  At higher speeds, 17MPH+, current draw goes up past 20A (max meter reading) to hold 20MPH speed with any headwinds.  Under no winds, stays around 17-19A.</td></tr>
+<tr><th>EV Miles</th><td><table><tbody id="odo"><tr><th>Start:</th><td>0 Miles <em>(0 Kilometers)</em></td></tr><tr><th>Current:</th><td>995 Miles <em>(1,600 Kilometers)</em></td></tr><tr><th>Total:</th><td>995 Miles <em>(1,600 Kilometers)</em></td></tr><tr><th>&nbsp;</th><td><div class="note"> &nbsp; &nbsp; As of 2/23/2010</div></td></tr></tbody></table></td></tr>
+<tr><th>Seating Capacity</th><td>1 adult, not including flatbed trailer (which might seat two small people, or one average). </td></tr>
+<tr><th>Curb Weight</th><td>150 Pounds <em>(68 Kilograms)</em><br />At least 46 pounds is battery, plus another 5 or so for wiring, controller, and misc hardware only needed for the motor and batteries.  The motor/gearbox is around 15 pounds.  The rest of the bike isn\&#x27;t light either, at roughly 55 pounds.  Was several pounds heavier before changing from the wooden seat to the tube/mesh version. (Have never weighed entire bike, just most components).<br />
+<br />
+UPDATE August 2009:  With the swapout of batteries being roughly equal in weight (51 pounds separate lighting + traction for 51 pounds traction/lighting combined), plus some cages to hold the new batteries (old ones were in my cargo pods, new ones are on bike frame) minus the old rear over-tire rack, weight is still roughly the same at a guesstimate.  Have not measured it yet.</td></tr>
+<tr><th>Tires</th><td>24\&quot; knobby MTB tires, with Slime protection strips and regular tubes with Slime chunky automotive version installed.  Would rather have smooth tires but don\&#x27;t have any available in my scrap bikes. 50PSI inflation.<br />
+<br />
+UPDATE August 2009:  Front tire is still 24\&quot; MTB style, but is a gray wheelchair/powerchair tire; center is continuous so reduces rolling resistance a little on straights (turns still bumpy).   Rear tire is now a 26\&quot; road-style tire, much reduced rolling resistance.  Same 50PSI inflation and Slime protection/strips.</td></tr>
+<tr><th>Conversion Time</th><td>Probably a couple of hundred hours or so of time scattered over 3 months or more.  Some of it is work from previous bike ideas, so really less than that.<br />
+<br />
+At least half of the time was spent evolving the frame design and chainline; the actual time to build it as it is now might only be 1/4 of the total, were I to start with what I know now.<br />
+<br />
+UPDATE August 2009:  Still in progress, changing as needed to suit new parts available or new ideas.</td></tr>
+<tr><th>Conversion Cost</th><td>$20 for welding wire, $8 for grinding discs. Everything else on it is recycled from something else, and cost nothing.  Perhaps call it $20 for any parts I might have bought for other projects that got recycled into this one instead, that I just don\&#x27;t remember.</td></tr>
+<tr><th>Additional Features</th><td>Full street-legal lighting system, including turn signals, brake lights, and running/marker lights.   Runs on separate 12V7Ah SLA.  Lights salvaged from Honda gas scooter carcass and from a prior bike I built LED lighting for, with CCFL headlights salvaged from computer scanner transparency/slide/negative adapters.<br />
+<br />
+Recumbent seat is nice and comfy.  Like riding your lawn chair around.  :-)<br />
+<br />
+Lockable aluminum cargo pods, roomy enough for a complete grocery run for at least a couple of weeks\&#x27; worth.<br />
+<br />
+UPDATE August 2009:  Lighting now runs on bottom 12V17Ah traction battery, removed unneeded 12V7Ah battery.</td></tr>
+<tr><td colspan="2" id="comments">At the May 1st 2009 Phirst Phriday Phoenix Phreaks ride, it was a big hit.<br />
+<br />
+Anyone looking to build their own is welcome to visit the blog at <a href="http://electricle.blogspot.com" target="_blank" rel="noopener">WebPage</a> and comment their questions there on specific posts; I\&#x27;ll reply as needed with what info I have.<br />
+<br />
+Since this and all other such projects are made from donated and found parts, any scrap bikes or other part donations are welcome, contact me via email link above.</td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/2689.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/2692.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=2691&title=CrazyBike2">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/2691/2691a.jpg", "caption": "CrazyBike2 Electricle"}, {"src": "/img/2691/2691b.jpg", "caption": "CrazyBike2 Electricle drive"}, {"src": "/img/2691/2691c.jpg", "caption": "CrazyBike2 Electricle"}, {"src": "/img/2691/2691d.jpg", "caption": "CrazyBike2 Electricle"}, {"src": "/img/2691/2691e.jpg", "caption": "CrazyBike2 Electricle Drivetrain"}, {"src": "/img/2691/2691f.jpg", "caption": "CrazyBike2 Electricle"}, {"src": "/img/2691/2691g.jpg", "caption": "CrazyBike2 Electricle"}, {"src": "/img/2691/2691h.jpg", "caption": "CrazyBike2 Electricle"}];
+  var currentIdx = 2;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

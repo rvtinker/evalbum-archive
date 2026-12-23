@@ -1,0 +1,347 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>Aidan&#x27;s eco scooter</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/4927.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/4931.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>eco scooter<br /><em>&#8220;Power House&#8221;</em></h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/4928/4928a.jpg" alt="ecoscooter" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption">ecoscooter</div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 06-11-2018</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/4928/4928a.jpg" alt="ecoscooter" title="ecoscooter" onclick="selectPhoto(0)" />
+<img src="/img/4928/4928b.jpg" alt="ecoscooter" title="ecoscooter" onclick="selectPhoto(1)" />
+<img src="/img/4928/4928c.jpg" alt="base work" title="base work" onclick="selectPhoto(2)" />
+<img src="/img/4928/4928d.jpg" alt="dry fitting" title="dry fitting" onclick="selectPhoto(3)" />
+<img src="/img/4928/4928e.jpg" alt="frount wheel progress" title="frount wheel progress" onclick="selectPhoto(4)" />
+<img src="/img/4928/4928f.jpg" alt="fished wheel" title="fished wheel" onclick="selectPhoto(5)" />
+<img src="/img/4928/4928g.jpg" alt="paint" title="paint" onclick="selectPhoto(6)" />
+<img src="/img/4928/4928h.jpg" alt="bar build" title="bar build" onclick="selectPhoto(7)" />
+<img src="/img/4928/4928i.jpg" alt="bar built" title="bar built" onclick="selectPhoto(8)" />
+<img src="/img/4928/4928j.jpg" alt="hub close up" title="hub close up" onclick="selectPhoto(9)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>Aidan</td></tr>
+<tr><th>Owner's Other EVs</th><td><a href="/4546.html">2012 Raleigh Road Bike</a><br /><a href="/4791.html">1000 Watt Eectric Scooter</a><br /><a href="/5506.html">Dirt Scooter </a></td></tr>
+<tr><th>Location</th><td>Stoke-on-Trent, England United Kingdom <sup><a href="https://www.openstreetmap.org/#map=8/53.0/-2.1833" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Webpage</th><td><a href="http://forum.modifiedelectricscooters.com/viewtopic.php?f=13&amp;t=1845" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Vehicle</th><td>2014  fully custom made <br/>custom made hub motor scooter<br />
+1700w</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td><a href="http://www.goldenmotor.com/">Golden Motors</a> magic pie 3 Brushless DC<br />Im using a magic pie 3 motor since im only using a 16&quot; wheel its top speed is only 20mph but the torque is never ending 0-20 4secs.<br />
+Iv programed it for 1700w at 48v wheelies and burnouts are easy so is off road rideing</td></tr>
+<tr><th>Drivetrain</th><td>custom 2 wheeled scooter<br />
+fitted with a hub motor (16&quot;)<br />
+</td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td>Golden Motors mp3<br />1700w max at 48v nice smooth power waterproof and programable (this is not the standard mp3 controler its the more reliable and powerfull universal controler)</td></tr>
+<tr><th>Batteries</th><td>0 A123 Systems 48v 20ah lipo4, 48.0 Volt,  Lithium-Polymer<br />with this 20ah battery im getting a 40 mile range on the road at full power un assisted rideing</td></tr>
+<tr><th>System Voltage</th><td>52 Volts</td></tr>
+<tr><th>Charger</th><td> <br />china specal lol<br />
+<br />
+its actualy quite good<br />
+4 hour charge time auto cutoff</td></tr>
+<tr><th>Heater</th><td>non</td></tr>
+<tr><th><a href="/dcdc.html">DC/DC Converter</a></th><td> <br />Another china specal<br />
+10-60v in<br />
+2-30v out<br />
+90watt waterproof</td></tr>
+<tr><th>Instrumentation</th><td>Volt and amp guage</td></tr>
+<tr><th>Top Speed</th><td>20 MPH <em>(32 KPH)</em><br />The ride is smooth due to the 16&quot; wheels and everone is allways asking where did i buy it from lol</td></tr>
+<tr><th>Acceleration</th><td>stupidly fast <br />
+0-20 in 4 seconds<br />
+with never ending power</td></tr>
+<tr><th>Range</th><td>40 Miles <em>(64 Kilometers)</em><br />nice smooth ride</td></tr>
+<tr><th>Watt Hours/Mile</th><td>hard to tell its hilly where i live but i do get a 20 mile range on average</td></tr>
+<tr><th>EV Miles</th><td><table><tbody id="odo"><tr><th>Start:</th><td>0 Miles <em>(0 Kilometers)</em></td></tr><tr><th>Current:</th><td>6000mi</td></tr><tr><th>&nbsp;</th><td><div class="note"> &nbsp; &nbsp; As of 6/11/2018</div></td></tr></tbody></table></td></tr>
+<tr><th>Seating Capacity</th><td>non<br />
+1 standing<br />
+(but after a few beers we managed 5)</td></tr>
+<tr><th>Curb Weight</th><td>no idea but its alot lighter than my electric bike</td></tr>
+<tr><th>Tires</th><td>kids 16&quot;<br />
+il have to find something better soon<br />
+as all the torque the motor is supplying is <br />
+pulling them apart (70nm</td></tr>
+<tr><th>Conversion Time</th><td>just under a year its fully custom built from the ground up hence the long build time</td></tr>
+<tr><th>Conversion Cost</th><td>price list so far<br />
+<br />
+Matterials used plate steel £30 box section £10 (i had most parts to hand but needed a little for the rear fork&#x27;s)<br />
+cutting disks £15 (15 1mm disks)<br />
+welding supplies £35 (gas wire tips) (wow)<br />
+sanding disks and belts (£12)<br />
+shot blast £10 (mates rates)<br />
+paint £14 (3 cans of plasticote the good stuff)<br />
+drill bits £2 (didnt have the correct size)<br />
+deck waterproof varnish £3<br />
+<br />
+New fraim parts stunt scooter heavy duty 32mm bar assembly £15 (ebay offer)<br />
+stunt scooter bar clamp £12 (I could of gone cheeper but i liked it)<br />
+kids 16&quot; frount wheel £15 (it came with a new tire and innertube from bankrupt supplies)<br />
+innertube and tire for the rear £10 (bankrupt supplies same tread as the frount)<br />
+bmx wheel bearings £4.50 (better safe than sorry)<br />
+brake cables and outer&#x27;s £15 (very long run&#x27;s)<br />
+frount min moto caliper £6 bike bell £1 motor bike stand £22 (heavy duty nice strong and stable)<br />
+<br />
+Electrical golden motor magic pie 3 16&quot; kit £450 (import charges and postage were nearly<br />
+1/2 the cost twats)<br />
+surfire 1700lm led torch £14 (just had to have it)<br />
+plastic elec box £6 (waterproof heavy duty 3mm walls)<br />
+volt meter £3 amp meter with external shunt £14 dc-dc converter 90w 60v waterproof £26 dc-dc isolation chip £5 (for running the amp meter)<br />
+cable ties £3 (lots and lots lol)<br />
+quad core cable for instuments and throttle extension £7 (5 meters but only used 3)<br />
+100amp batter cut off swich £10 (i wanted it the next day so i paied extra postage)<br />
+charge port £6 (i just love speaktron conectors push and twist lock 30amp)<br />
+charger £15 (£5 was for next day postage )<br />
+spektron mail conector for the charger £6 heavy duty battery cableing 8-10 guage £10 est anderson 100amp conectors 2 pairs £22 (i just like them and there reusable)<br />
+fuse and holder 40amp £8 batteries 4 lead acid glass mat 10ah £70 (very good deal and it was fresh stock)<br />
+electrical conector pack £10 (all heavy duty copper lots and lots)<br />
+solder 100 gram wheel £4 heat srink glued conectors all sizes £12 (water proof and reliable)<br />
+heat srink normal tube £3 insulation tape £2 rubber gromits £3 (lots spair)<br />
+lithium battery upgrade48v 20ah £400 (this will happen soon, so its on the list)<br />
+<br />
+Beer est 300cans £250 (i wont add this to the list lol ,nearly a years worth)<br />
+<br />
+total<br />
+<br />
+full price so far with lead batteries £940 = $1598<br />
+<br />
+full price with litium batteries £1340.5 = $2278.85<br />
+<br />
+full price including lithium and beer £1590 = $2703 lol<br />
+<br />
+That is cheaper than i thort by 200 or so bonus!<br />
+(i have probily forgot or missed something small but its close enouth to give people an idea)</td></tr>
+<tr><th>Additional Features</th><td>Sure Fire Q7 led torch 1700lm powerd of the dc-dc converter<br />
+<br />
+super bright and focusable</td></tr>
+<tr><td colspan="2" id="comments">This scooter is a joy to ride and at the trafic light drag race it allways wins.<br />
+(well atleast to 20mph lol)<br />
+Its been a very rewarding build<br />
+<br />
+for more information and build pics plz check this out (start to finish project)<br />
+<a href="http://forum.modifiedelectricscooters.com/viewtopic.php" target="_blank" rel="noopener">WebPage</a>?<br />
+f=13&amp;t=1845<br />
+<br />
+any questions plz email me aidanworthington@yahoo.co.uk<br />
+<br />
+And here is a vid <a href="http://www.youtube.com/watch" target="_blank" rel="noopener">WebPage</a>?<br />
+v=BgAaHt4uVm0&amp;feature=player_embedded</td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/4927.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/4931.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=4928&title=eco%20scooter">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/4928/4928a.jpg", "caption": "ecoscooter"}, {"src": "/img/4928/4928b.jpg", "caption": "ecoscooter"}, {"src": "/img/4928/4928c.jpg", "caption": "base work"}, {"src": "/img/4928/4928d.jpg", "caption": "dry fitting"}, {"src": "/img/4928/4928e.jpg", "caption": "frount wheel progress"}, {"src": "/img/4928/4928f.jpg", "caption": "fished wheel"}, {"src": "/img/4928/4928g.jpg", "caption": "paint"}, {"src": "/img/4928/4928h.jpg", "caption": "bar build"}, {"src": "/img/4928/4928i.jpg", "caption": "bar built"}, {"src": "/img/4928/4928j.jpg", "caption": "hub close up"}];
+  var currentIdx = 0;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

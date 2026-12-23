@@ -1,0 +1,189 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <!--<base href="http://www.austinev.org/evalbum/" />-->
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <link rel="alternate" type="application/rss+xml" title="RSS" href="/latest/rss" />
+   <meta name="Author" content="Mike Chancey" />
+   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+   <title>EVAlbum: Recent Listings</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body >
+
+<div id="frame" >
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/latest/60.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/latest/84.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>Most Recently Updated EVs</h1>
+</div>
+
+<div id="listBody">
+  <div><div class="userlist"><div class="imgthumb"><a href="/5589.html"><img src="/img/5589/5589a.jpg" class="cimg" alt="preview img" /></a></div><a href="/5589.html">Ron Mansfield&#8217;s<br/>2014 Fiat 500e</a><br/><a href="javascript:click_sidebar('0')"><img src="/ui/marker.gif" style="border:none;" width="10" height="17" alt="show marker" /></a> Updated: 01/19/2023</div>
+<div class="userlist"><div class="imgthumb"><a href="/5588.html"><img src="/img/5588/5588a.jpg" class="cimg" alt="preview img" /></a></div><a href="/5588.html">El Ninjista&#8217;s<br/>2020 Zero SR/F</a><br/><a href="javascript:click_sidebar('1')"><img src="/ui/marker.gif" style="border:none;" width="10" height="17" alt="show marker" /></a> Updated: 01/12/2023</div>
+<div class="userlist"><div class="imgthumb"><a href="/4961.html"><img src="/img/4961/4961a.jpg" class="cimg" alt="preview img" /></a></div><a href="/4961.html">Ales Erjavec&#8217;s<br/>2001 Renault Clio</a><br/><a href="javascript:click_sidebar('2')"><img src="/ui/marker.gif" style="border:none;" width="10" height="17" alt="show marker" /></a> Updated: 01/09/2023</div>
+<div class="userlist"><div class="imgthumb"><a href="/5586.html"><img src="/img/5586/5586a.jpg" class="cimg" alt="preview img" /></a></div><a href="/5586.html">Eric Marschner&#8217;s<br/>1964 Chevrolet Corvair</a><br/><a href="javascript:click_sidebar('3')"><img src="/ui/marker.gif" style="border:none;" width="10" height="17" alt="show marker" /></a> Updated: 12/23/2022</div>
+<div class="userlist"><div class="imgthumb"><a href="/5578.html"><img src="/img/5578/5578a.jpg" class="cimg" alt="preview img" /></a></div><a href="/5578.html">Rich&#8217;s<br/>1976 Sears Suburban SS16</a><br/><a href="javascript:click_sidebar('4')"><img src="/ui/marker.gif" style="border:none;" width="10" height="17" alt="show marker" /></a> Updated: 12/15/2022</div>
+<div class="userlist"><div class="imgthumb"><a href="/5585.html"><img src="/img/5585/5585a.jpg" class="cimg" alt="preview img" /></a></div><a href="/5585.html">JUAN ALONSO&#8217;s<br/>2018 Bereco Cable 3000</a><br/><a href="javascript:click_sidebar('5')"><img src="/ui/marker.gif" style="border:none;" width="10" height="17" alt="show marker" /></a> Updated: 12/11/2022</div>
+<div class="userlist"><div class="imgthumb"><a href="/5447.html"><img src="/img/5447/5447a.jpg" class="cimg" alt="preview img" /></a></div><a href="/5447.html">Andrew Nilles&#8217;s<br/>2005 Rally 200e</a><br/><a href="javascript:click_sidebar('6')"><img src="/ui/marker.gif" style="border:none;" width="10" height="17" alt="show marker" /></a> Updated: 11/28/2022</div>
+<div class="userlist"><div class="imgthumb"><a href="/325.html"><img src="/img/325/325a.jpg" class="cimg" alt="preview img" /></a></div><a href="/325.html">Tom Rapini&#8217;s<br/>1972 Honda N600 Sedan</a><br/><a href="javascript:click_sidebar('7')"><img src="/ui/marker.gif" style="border:none;" width="10" height="17" alt="show marker" /></a> Updated: 11/21/2022</div>
+<div class="userlist"><div class="imgthumb"><a href="/5582.html"><img src="/img/5582/5582b.jpg" class="cimg" alt="preview img" /></a></div><a href="/5582.html">David Stephenson&#8217;s<br/>1997 Geo Metro</a><br/><a href="javascript:click_sidebar('8')"><img src="/ui/marker.gif" style="border:none;" width="10" height="17" alt="show marker" /></a> Updated: 09/28/2022</div>
+<div class="userlist"><div class="imgthumb"><a href="/5581.html"><img src="/img/5581/5581a.jpg" class="cimg" alt="preview img" /></a></div><a href="/5581.html">Carlo Zinzani&#8217;s<br/>1966 Fiat 500 F</a><br/><a href="javascript:click_sidebar('9')"><img src="/ui/marker.gif" style="border:none;" width="10" height="17" alt="show marker" /></a> Updated: 09/26/2022</div>
+<div class="userlist"><div class="imgthumb"><a href="/5580.html"><img src="/img/5580/5580a.jpg" class="cimg" alt="preview img" /></a></div><a href="/5580.html">Brian&#8217;s<br/>Pukka GX400C</a><br/><a href="javascript:click_sidebar('10')"><img src="/ui/marker.gif" style="border:none;" width="10" height="17" alt="show marker" /></a> Updated: 09/18/2022</div>
+<div class="userlist"><div class="imgthumb"><a href="/2237.html"><img src="/img/2237/2237a.jpg" class="cimg" alt="preview img" /></a></div><a href="/2237.html">Christoph&#8217;s<br/>1991 ZAZ Pinguin Tavria 1102</a><br/><a href="javascript:click_sidebar('11')"><img src="/ui/marker.gif" style="border:none;" width="10" height="17" alt="show marker" /></a> Updated: 09/01/2022</div>
+<br style="clear:both;" /></div>
+  <br style="clear:both;" />
+</div>
+
+<div id="map" style="width: 600px; height: 320px; margin: 15px auto; border: 1px solid #999;"></div>
+<script type="text/javascript">
+var mapMarkers = [{"lat": 34.54, "lon": -112.4686, "html": "Ron Mansfield's <br/>2014 Fiat 500e<br/><a href='/5589.html'>details</a>"}, {"lat": 47.6036, "lon": -122.3295, "html": "El Ninjista's <br/>2020 Zero SR/F<br/><a href='/5588.html'>details</a>"}, {"lat": 45.9095, "lon": 14.2029, "html": "Ales Erjavec's <br/>2001 Renault Clio<br/><a href='/4961.html'>details</a>"}, {"lat": 39.8337, "lon": -105.1503, "html": "Eric Marschner's <br/>1964 Chevrolet Corvair<br/><a href='/5586.html'>details</a>"}, {"lat": 30.25, "lon": -97.25, "html": "Rich's <br/>1976 Sears Suburban SS16<br/><a href='/5578.html'>details</a>"}, {"lat": 40.3833, "lon": -3.7167, "html": "JUAN ALONSO's <br/>2018 Bereco Cable 3000<br/><a href='/5585.html'>details</a>"}, {"lat": 43.4222, "lon": -95.1022, "html": "Andrew Nilles's <br/>2005 Rally 200e<br/><a href='/5447.html'>details</a>"}, {"lat": 41.6665, "lon": -81.3399, "html": "Tom Rapini's <br/>1972 Honda N600 Sedan<br/><a href='/325.html'>details</a>"}, {"lat": 35.0456, "lon": -85.2672, "html": "David Stephenson's <br/>1997 Geo Metro<br/><a href='/5582.html'>details</a>"}, {"lat": 51.4542, "lon": -0.9731, "html": "Carlo Zinzani's <br/>1966 Fiat 500 F<br/><a href='/5581.html'>details</a>"}, {"lat": 27.7828, "lon": -80.4822, "html": "Brian's <br/>Pukka GX400C<br/><a href='/5580.html'>details</a>"}, {"lat": 47.2585, "lon": 8.8481, "html": "Christoph's <br/>1991 ZAZ Pinguin Tavria 1102<br/><a href='/2237.html'>details</a>"}];
+var map = L.map('map');
+L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', { maxZoom: 18, attribution: 'Tiles &copy; Esri &mdash; OpenStreetMap contributors' }).addTo(map);
+var leafletMarkers = [], bounds = [];
+for (var i = 0; i < mapMarkers.length; i++) {
+  var m = mapMarkers[i];
+  var marker = L.marker([m.lat, m.lon]).addTo(map).bindPopup(m.html);
+  leafletMarkers.push(marker); bounds.push([m.lat, m.lon]);
+}
+if (bounds.length > 0) map.fitBounds(bounds, { padding: [20, 20], maxZoom: 10 });
+function click_sidebar(idx) {
+  var m = leafletMarkers[idx];
+  if (m) { map.setView(m.getLatLng(), 10); m.openPopup(); document.getElementById('map').scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+}
+</script>
+
+
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/latest/60.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/latest/84.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey</div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+
+</div>
+</body>
+</html>

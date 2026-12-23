@@ -1,0 +1,345 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>Warren&#x27;s 1996 RANS Screamer</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/5172.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/5174.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>Pedal assist electric recumbent cargo bike</h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/5173/5173a.jpg" alt="" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption"></div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 06-02-2024</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/5173/5173a.jpg" alt="" title="" onclick="selectPhoto(0)" />
+<img src="/img/5173/5173b.jpg" alt="" title="" onclick="selectPhoto(1)" />
+<img src="/img/5173/5173c.jpg" alt="" title="" onclick="selectPhoto(2)" />
+<img src="/img/5173/5173d.jpg" alt="" title="" onclick="selectPhoto(3)" />
+<img src="/img/5173/5173e.jpg" alt="" title="" onclick="selectPhoto(4)" />
+<img src="/img/5173/5173f.jpg" alt="" title="" onclick="selectPhoto(5)" />
+<img src="/img/5173/5173g.jpg" alt="" title="" onclick="selectPhoto(6)" />
+<img src="/img/5173/5173h.jpg" alt="" title="" onclick="selectPhoto(7)" />
+<img src="/img/5173/5173i.jpg" alt="" title="" onclick="selectPhoto(8)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>Warren Berger</td></tr>
+<tr><th>Owner's Other EVs</th><td><a href="/4525.html">Electric assist recumbent pedal bike</a><br /><a href="/5309.html">2017 Chevy Bolt LT</a></td></tr>
+<tr><th>Location</th><td>Virginia United States <sup><a href="https://www.openstreetmap.org/#map=8/37.5/-79.0" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Webpage</th><td><a href="http://goo.gl/K58TGL" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Vehicle</th><td>1996  RANS Screamer  <br/><a href="http://goo.gl/K58TGL" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+Our custom 26/26 tandem ridden for a decade, and stored for another decade, now reborn as an electric assist cargo bike.</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td>Crystalyte Crown 4080 Brushless DC<br />I re-laced the wheel, putting brass washers under the spoke heads to draw the bends tight to the flange.  Also flipped spokes to increase offset for seven speed freewheel.  Loctite&#x27;d spoke nipples.<br />
+Balanced spoke tension with Park tension meter.<br />
+<br />
+<a href="http://www.ebikes.ca/" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Drivetrain</th><td>2000 watt nominal, direct drive rear hub <br />
+motor <br />
+with a seven speed, 11-32 freewheel. <br />
+Original Deore XT derailleurs, rear <br />
+Gripshifter, and Ritchey 53/40/22 triple <br />
+crank retained.  Stoker&#x27;s triple crank <br />
+moved to front. Captain&#x27;s cranks removed.  <br />
+Chain now runs directly to rear wheel <br />
+through a Bacchetta dual idler wheel.</td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td> 18 fet 4110, 36-75V Infineon Controller<br /><a href="http://em3ev.com/" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Batteries</th><td>0, 58.8 Volt,  Lithium-Ion<br />Seven, 2s2p modules from a wrecked 2015 Leaf.  Running a 14s BMS from EM3ev, 10 amp (charge), 60 amps (discharge)<br />
+<br />
+hybridautocenter dot com</td></tr>
+<tr><th>System Voltage</th><td>59 Volts</td></tr>
+<tr><th>Charger</th><td> Satiator<br />Running two, at 5 amps each, in parallel.<br />
+Best chargers made!<br />
+<br />
+<a href="http://www.ebikes.ca/" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Heater</th><td>70 and above...shorts and tee shirt<br />
+65-70...shorts, tee, windbreaker<br />
+50-65...long pants, sweatshirt, <br />
+earmuffs,light gloves, windbreaker<br />
+45-50...long johns, long pants, plastic <br />
+bags over socks, sweatshirt, fiberfill <br />
+vest, windbreaker, balaclava, ski <br />
+gloves<br />
+below 45...ride my roadbike, way less <br />
+windchill</td></tr>
+<tr><th>Instrumentation</th><td>The V3 CA shows all the information like <br />
+the one on my older bike, with the added <br />
+features of motor temp, cruise control, <br />
+regen, and throttle ramp tuning.<br />
+<br />
+<a href="http://www.ebikes.ca/" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Top Speed</th><td>32 MPH <em>(51 KPH)</em><br />Runs 32 mph at WOT, hot off the charger, on level ground.</td></tr>
+<tr><th>Acceleration</th><td>Nice starting with controller speed switch in <br />
+position 1, quick starting in position 2, <br />
+crazy starting in position 3. </td></tr>
+<tr><th>Range</th><td>150 Miles <em>(241 Kilometers)</em><br />Did 203 miles in cruise control at 18.7 mph average, with enough left for 27 more miles.<br />
+Does 150 miles at 22 mph average in cruise control.  Does 125 miles at 25 mph average in cruise control.</td></tr>
+<tr><th>Watt Hours/Mile</th><td>18 Wh/Mile <br />Ranges from 12.4-23 Wh/mi depending on speed.<br />
+I pedal all the time, adding 75-150 watts to the rear wheel.  This is equivalent to an additional 100-200 battery watts.</td></tr>
+<tr><th>EV Miles</th><td><table><tbody id="odo"><tr><th>Start:</th><td>0 Miles <em>(0 Kilometers)</em></td></tr><tr><th>Current:</th><td>35,203 Miles <em>(56,641 Kilometers)</em></td></tr><tr><th>Total:</th><td>35,203 Miles <em>(56,641 Kilometers)</em></td></tr><tr><th>&nbsp;</th><td><div class="note"> &nbsp; &nbsp; As of 6/2/2024</div></td></tr></tbody></table></td></tr>
+<tr><th>Seating Capacity</th><td>One, plus lots of stuff. <br />
+<br />
+<a href="http://defiantpack.com/" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+Love these cargo bags! Lots of room for <br />
+groceries and recycling.<br />
+<br />
+</td></tr>
+<tr><th>Curb Weight</th><td>130 Pounds <em>(59 Kilograms)</em><br />This is the bare bike weight.  Probably closer to 145 pounds with lights, bag, tools, spares, pump, water, extra cloths, etc.</td></tr>
+<tr><th>Tires</th><td>front: 44 x 559 Kenda Kwick Tendril, <br />
+run <br />
+at 65 psi<br />
+<br />
+rear: 58 x 507 Kenda Kiniption, <br />
+run at 75 psi</td></tr>
+<tr><th>Conversion Time</th><td>Several weeks, back in July, hanging the parts temporarily on the bike to test out the idea.  Rode it in this kludged state for two weeks, racking up 670 miles.  Tore it all apart for frame mods.  It then spent the next six months in a pile in the corner, while life got in the way.<br />
+Finally got back to it two weeks ago.</td></tr>
+<tr><th>Conversion Cost</th><td>About as much as an electric shifter setup from Shimano.</td></tr>
+<tr><td colspan="2" id="comments">06-02-24 Rode 3301 miles in 2021, riding from May through December. Then life took a turn in May of 2022, at which point I started riding only the road in front of our house.  It is short, low traffic, going nowhere, not even painted lines.  Only 2027 miles that year. Life got even more interesting in 2023, only 909 miles on our road last year.  On track for less than a thousand this year too.  Bike still just fine. Smile every time I am on it.<br />
+<br />
+07-06-21 Stuck to pedal bikes for 13 months due to COVID-19.  Been riding this bike again for the last two months.  No worse for sitting.  No capacity loss.  Had to pump up almost flat tires, and topped up charge.<br />
+<br />
+07-18-19  Still at it.  Did a 331 mile, three day trip up to Front Royal, along the Skyline Drive, the end of April.<br />
+<br />
+07-18-18  Still going strong.<br />
+<br />
+01-01-18 Very cold December cut into mileage.<br />
+<br />
+06-03-17<br />
+Now on third set of tires, and fourth chain.<br />
+<br />
+11-27-16<br />
+Awhile since an update.  On second set of tires, and chain. Added my old Air Zounds horn, Replaced old pen cell, bicycle lights with Grin Tech e-bike lights, run off traction pack.<br />
+<br />
+06-12-16<br />
+Exactly 3000 miles since finishing the bike on 03-07-16<br />
+<br />
+03-24-16<br />
+Got my cargo bags.  Have hauled a months worth of recycling, and a months worth of trash, on two separate runs.  Only needed one run in the car.  But the car would have taken more than the 300 Wh total!<br />
+:-)<br />
+<br />
+03-16-16<br />
+Did a 150 mile ride yesterday.  Check out CA readings.<br />
+<br />
+<a href="http://goo.gl/gW7Lz9" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+At 130 pounds, with a 74 inch wheelbase, and 2500 watts max on tap, it feels like riding a<br />
+GoldWing.  Bumps, wind, and hills are barely noticed, as I pedal along enjoying the scenery. My older electric assist feels much more like a bicycle.  This one feels like a moped, you can actually pedal.</td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/5172.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/5174.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=5173&title=Pedal%20assist%20electric%20recumbent%20cargo%20bike">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/5173/5173a.jpg", "caption": ""}, {"src": "/img/5173/5173b.jpg", "caption": ""}, {"src": "/img/5173/5173c.jpg", "caption": ""}, {"src": "/img/5173/5173d.jpg", "caption": ""}, {"src": "/img/5173/5173e.jpg", "caption": ""}, {"src": "/img/5173/5173f.jpg", "caption": ""}, {"src": "/img/5173/5173g.jpg", "caption": ""}, {"src": "/img/5173/5173h.jpg", "caption": ""}, {"src": "/img/5173/5173i.jpg", "caption": ""}];
+  var currentIdx = 0;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

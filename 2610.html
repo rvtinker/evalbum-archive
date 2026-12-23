@@ -1,0 +1,307 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>Jake Saunders\&#x27; Pocket Bike </title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/2609.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/2611.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>Pocket Bike <br /><em>&#8220;chinky&#8221;</em></h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/2610/2610a.jpg" alt="Nearly finished" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption">Nearly finished</div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 04-30-2009</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/2610/2610a.jpg" alt="Nearly finished" title="Nearly finished" onclick="selectPhoto(0)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>Jake Saunders</td></tr>
+<tr><th>Owner's Other EV</th><td><a href="/1620.html">2007 Mini 49cc Dirtbike</a></td></tr>
+<tr><th>Location</th><td>Wellington, Wellington New Zealand <sup><a href="https://www.openstreetmap.org/#map=8/-41.2889/174.7772" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Vehicle</th><td>2009  Chinese Pocket Bike  <br/>Converted from Petrol to electric</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td>Unite Motor 1000w Permanent Magnet DC<br />Nice Big 1000w motor 3 years old and is in perfect working order.</td></tr>
+<tr><th>Drivetrain</th><td>Petrol 49cc WEST</td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td>4QD Uni-8 36v 80 Amps</td></tr>
+<tr><th>Batteries</th><td>4 Maplin 12 ah, 12.0 Volt,  Lead-Acid, AGM</td></tr>
+<tr><th>System Voltage</th><td>36 Volts</td></tr>
+<tr><th>Charger</th><td> 12v 6-8 amps</td></tr>
+<tr><th>Instrumentation</th><td>battery meter and main power switch. Speedometer also.</td></tr>
+<tr><th>Top Speed</th><td>25 MPH <em>(40 KPH)</em><br />When 48v should see 35 mph</td></tr>
+<tr><th>Acceleration</th><td>Very good top speed in less than 50 meters</td></tr>
+<tr><th>Range</th><td>6 Miles <em>(9 Kilometers)</em><br />Normally full speed all the time... probably used for racing</td></tr>
+<tr><th>EV Miles</th><td><table><tbody id="odo"><tr><th>Start:</th><td>52 Miles <em>(83 Kilometers)</em></td></tr><tr><th>Current:</th><td>35 Miles <em>(56 Kilometers)</em></td></tr><tr><th>Total:</th><td>-17 Miles <em>(-27 Kilometers)</em></td></tr><tr><th>&nbsp;</th><td><div class="note"> &nbsp; &nbsp; As of 5/5/2009</div></td></tr></tbody></table></td></tr>
+<tr><th>Seating Capacity</th><td>1 adult</td></tr>
+<tr><th>Tires</th><td>Chinese ones still from stock bike</td></tr>
+<tr><th>Conversion Time</th><td>2 full days, plus various hours tuning it.</td></tr>
+<tr><th>Conversion Cost</th><td>€200<br />
+<br />
+$$275</td></tr>
+<tr><td colspan="2" id="comments">About a year ago I had decided to start converting my old broken noisy *crap Chinese thing into an electric mini moto. I have had experience with motors and electronics in other projects before; Chinese electric dirt bike, electric bike, electric scooter etc...<br />
+<br />
+And a year later here I am showing you how I have built this monster from a rubble. It had been sitting in my garage with the rolling chassis and the motor attached, nothing else had been done. I had no money to buy a controller and had not had a chance to add or modify it.<br />
+<br />
+I hope this thread will help people and I would like to be given ideas to improve or add anything, please. These are the steps and processes I took to build my bike:<br />
+<br />
+First of all I dug out the mini moto with the 1000w motor attached. the motor is 36v which is the same as the system I am running. I will hope to make it to 48v to get more speed. I was also wondering what size chain it is I am using?<br />
+<br />
+<a href="http://img152.imageshack.us/img152/330/dscf4004.jpg" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+<a href="http://img152.imageshack.us/img152/8331/dscf4005.jpg" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+I then got all the materials together to begin to make the circuit.<br />
+1. 2 batteries of 12v 12ah<br />
+2. 1 battery of 12v 7ah<br />
+3. Uni-8 36v 100amp controller from www.4qd.com<br />
+4. Magura throttle and matching grip<br />
+5. Key switch<br />
+6. Battery level indicator of 7 LED\&#x27;s<br />
+<br />
+<a href="http://img93.imageshack.us/img93/8555/imgp1569.jpg" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+I then decided to make a battery pack out of the three batteries to make it easier to charge and put the bike together. :P I also attached the LED battery indicator.<br />
+<br />
+<a href="http://img206.imageshack.us/img206/1929/imgp1593.jpg" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+This is what the circuit/setup looked like before attaching it to the bike.<br />
+<br />
+<a href="http://img523.imageshack.us/img523/4227/imgp1580.jpg" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+This is the final bike;<br />
+<br />
+<a href="http://img148.imageshack.us/img148/1984/imgp1627.jpg" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+Specifications:<br />
+<br />
+Owner: (me) Jake Saunders<br />
+Location: Cadiz, Spain<br />
+Email: jake27surf@hotmail.com<br />
+Vehicle: Chinese petrol mini moto<br />
+Motor: 36v 1000w unite motor<br />
+Controller: 4qd uni-8 100amps 36v<br />
+Batteries: 1 Chinese 12v 7ah 2 Maplin 12v 12ah System Voltage: 36v and i want to up it to 48v<br />
+Top Speed: 20-25mph --- around 30 - 35kmh Range: no idea, batteries are nearly two years old and not working well :S<br />
+Conversion Time: 2 days on and off working on it Conversion Cost: 250$ or €200 with most of the products coming from the USA.<br />
+<br />
+<a href="http://img48.imageshack.us/img48/3082/imgp1620.jpg" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+Thanks for looking at my bike and reading all of this. If you have any questions feel free to post them here. I am 15 years old if anyone is wondering and I would please like to have suggestions [:D]<br />
+Thanks<br />
+Jake</td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/2609.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/2611.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=2610&title=Pocket%20Bike%20">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/2610/2610a.jpg", "caption": "Nearly finished"}];
+  var currentIdx = 0;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

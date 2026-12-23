@@ -1,0 +1,298 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>Nap Pepin\&#x27;s 2008 Blue Sky Design BugE</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/1809.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/1811.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>Lithium BugE<br /><em>&#8220;NEW! www.nappepin.com/LithiumHawk.htm&#8221;</em></h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/1810/1810a.jpg" alt="Lithium AC BugE" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption">Lithium AC BugE</div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 09-25-2010</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/1810/1810a.jpg" alt="Lithium AC BugE" title="Lithium AC BugE" onclick="selectPhoto(0)" />
+<img src="/img/1810/1810b.jpg" alt="Dash" title="Dash" onclick="selectPhoto(1)" />
+<img src="/img/1810/1810c.jpg" alt="BMS and Lithium Batteries" title="BMS and Lithium Batteries" onclick="selectPhoto(2)" />
+<img src="/img/1810/1810d.jpg" alt="Plug-In" title="Plug-In" onclick="selectPhoto(3)" />
+<img src="/img/1810/1810e.jpg" alt="Lithium AC BugE" title="Lithium AC BugE" onclick="selectPhoto(4)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>Nap Pepin</td></tr>
+<tr><th>Owner's Other EV</th><td><a href="/3464.html">Lithium Hawk</a></td></tr>
+<tr><th>Location</th><td>Sherwood Park, Alberta Canada <sup><a href="https://www.openstreetmap.org/#map=8/53.5264/-113.2957" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Webpage</th><td><a href="http://www.nappepin.com/LithiumEV.htm" target="_blank" rel="noopener">WebPage</a>   <a href="http://www.evalbum.com/preview.php?vid=3464" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Vehicle</th><td>2008 Blue Sky Design BugE <br/>Lithium powered BugE with AC induction drive and variable regenerative braking.  System voltage is 80 volts nominal, 102 volts peak.</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td> High Performance Golf Cars 3-Phase AC<br />3 Phase AC Induction High Efficiency, 38HP 86 ft-lbs</td></tr>
+<tr><th>Drivetrain</th><td>38 Peak HP AC Induction</td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td><a href="http://evalbum.com/curtis">Curtis</a> 1236AC<br />105V Peak 300 Amps AC Controller.  Supports VCL (Vehicle Control Language), Highly programmable, variable regen, etc.</td></tr>
+<tr><th>Batteries</th><td>24 Thunder Sky TC-LFP90, 3.35 Volt,  Lithium-Ion<br />Lithium Iron Phosphate - 2000 to 3000 cycles (then 70% to 80% capacity)Nominal cell voltage is not 3.2 volts but rather 3.35 for my average current draw of 30 to 40 amps.</td></tr>
+<tr><th>System Voltage</th><td>80 Volts</td></tr>
+<tr><th>Charger</th><td>Zivan NG1<br />NG1 with custom lithium charge curve.  10 Amps, 102 volts.  Thermal Probe access by custom battery management system.</td></tr>
+<tr><th>Heater</th><td>None</td></tr>
+<tr><th><a href="/dcdc.html">DC/DC Converter</a></th><td>Curtis 250 watts, 12V<br />250 watt 12 Volt</td></tr>
+<tr><th>Instrumentation</th><td>Custom LCD (4 X 20, white text, blue backlit)also Curtis LCD Spyglass with menu button.</td></tr>
+<tr><th>Top Speed</th><td>80 MPH <em>(128 KPH)</em><br />Had it at 99kmh (as high as the bike speedometer registers)with lots of throttle left so I beleive I could reach well above that.  As of June 30, 2008, I have made changes to the progamming of the motor controller to refine performance and for safety.  The top speed will likely be about 60mph now.</td></tr>
+<tr><th>Acceleration</th><td>0 to 60mph in ~7 seconds.  This is unofficial.  As of June 30, 2008, I made programming changes to the motor controller for consistant performance accross the battery\&#x27;s discharge curve.  The accleration is lower now but still very good.</td></tr>
+<tr><th>Range</th><td>124 Miles <em>(199 Kilometers)</em><br />On first range test with speeds of 30 to 45 mph, went 199.6km or 123.8 miles before I received my first low cell warning.  Lots of stops and starts and small hills.  Driven in Sherwood Park, Alberta.</td></tr>
+<tr><th>Watt Hours/Mile</th><td>56 Wh/Mile <br />To determine the Whr/Mile: I drove 199.6km or 123.8 miles before I received my first low cell warning.  I then drove home.  So I actually drove 209km or 129 miles.  I then recharged the batteries fully.  I logged the energy input to the charger at 8.6kwh.  Assuming a charger efficiency of 85% (manufacturer\&#x27;s specs) I used 7.2kwh of energy.  That\&#x27;s 8.6kwh X .85% = 7.2kwh.  So my Whr/Mile is 7.2kwh/129Mi = 55.8 Whr/Mile.  I believe however that the charger efficiency is a bit higher.  So I\&#x27;ll try to determine that and if so, I expect to see a bit higher than 55.8 Wh/Mile.</td></tr>
+<tr><th>EV Miles</th><td><table><tbody id="odo"><tr><th>Start:</th><td>0 Miles <em>(0 Kilometers)</em></td></tr><tr><th>Current:</th><td>4,500 Miles <em>(7,240 Kilometers)</em></td></tr><tr><th>Total:</th><td>4,500 Miles <em>(7,240 Kilometers)</em></td></tr></tbody></table></td></tr>
+<tr><th>Seating Capacity</th><td>1 adult</td></tr>
+<tr><th>Curb Weight</th><td>410 Pounds <em>(186 Kilograms)</em></td></tr>
+<tr><th>Tires</th><td>16\&quot; X 3\&quot; Moped</td></tr>
+<tr><th>Conversion Time</th><td>&gt;500 Hours, I\&#x27;m really not sure.</td></tr>
+<tr><th>Conversion Cost</th><td>~$17,000.00 or $15,000 in US dollars.</td></tr>
+<tr><th>Additional Features</th><td>Custom designed BMS performs precision balancing and battery saturation.  Controls charger on/off and high/low voltage.  Individual cell elements communicate with main BMS board.  In-dash LCD display provides mode \&quot;Charging\&quot; or \&quot;Drive\&quot;, Pack Volts, Amps (driving, charging or regen), State of Charge \&quot;%\&quot;, Low Cell Warning, etc..  I\&#x27;ll probably add some other features.<br />
+<br />
+Other:<br />
+<br />
+-Frame modified for higher clearance<br />
+-Tilted Seat with Adjustable Sliders<br />
+-Variable Regenerative Braking<br />
+-Brake Light Actuation programmed when Regen &gt;6 amps<br />
+-Custom additional battery box for 7 of 24 cells<br />
+-Twin Dual Beam Headlights<br />
+-LED Marker and Signal Lights<br />
+-Variable (PWM) fan controller<br />
+-Larger 3\&quot; wide tires (15psi for softer ride)<br />
+-Plug-In Retractable Cord in front access door<br />
+-Custom Vinyl Decals<br />
+-Custom Steering Column Stabilizer<br />
+-Oversized Tie Rods<br />
+-Larger Drum Brake Levers<br />
+-Custom Rear Brake Pedal (service brakes required on all 3 wheels in Canada)<br />
+-In Dash Signal Light Indicator<br />
+-In Dash Regen Brake Light Indicator<br />
+-Various Custom Fiberglas Parts</td></tr>
+<tr><td colspan="2" id="comments">Update - August 21, 2010<br />
+The Reynolds Alberta Museum asked me if I would consider donating the vehicle.  After realizing the benefits such as a significant tax return and having the Lithium BugE in such a great museum, I donated it.  In May of 2010 the Lithium BugE was the #1 staff pick for their annual car show.  It will be shown for 1.5 years untill it begins it\&#x27;s rotation through their inventory.  When left with the museum, it was fully functional and came with documentation and instructions.<br />
+<br />
+Update - June 22, 2009<br />
+The Lithium BugE is going strong and is very reliable.  Had to tweak the software in the BMS to allow for longer balancing times.  Have clocked nearly 4000km or 2500 miles so far.  Film projects include Daily Planet on the discovery Channel, Alberta Primetime \&quot;Trail Blazers\&quot; and a N.A.I.T (Norther Alberta Institute of Technology) campus ad.  Losts of newspaer and magazine stuff including front Page of the Edmonton Journal, 2 N.A.I.T publications, Sherwood Park News, etc..<br />
+<br />
+Update - April 14, 2009<br />
+I\&#x27;ve got the Lithium BigE out again now that the roads are clear.  I repaced the chain as the original one whould slightly tighten when the master link was on the rear wheel sprocket.  This new chain make the ride super smooth and it sounds very cool.  I replaced all signal lights with DOT approved lights from a nerwer Honda Bike.  I have drive the Lithium Buge 3000km to date.<br />
+<br />
+Update - July 30, 2008:<br />
+I have made numerous programming changes to the motor controller to refine performance.  I found that I was getting low cell warnings when accelerating hard when the pack was less than 70% charged and I was pulling &gt;300 amps.  To obtain consistent performance across most of the battery discharge curve, I have since adjusted the forward power limiting map for quick acceleration that tapers off the power to 70%, 65%, then 50% as RPM goes from 2500 to 7500.  I initially draw high current but it quickly tapers off as I reach higher speeds. I made other changes to the regenerative braking map and accelerating rate too.  As well, I replaced the potentiometer type twist throttle control to a proximity type and this resulted in a noticeable change in both throttle and regenerative braking control.  Now it is very smooth.  All of the changes result in excellent and consistent performance.  There was too much torque at higher speeds.  Now it feels very refined and more like a car.  It will not do 0 to 60mph &lt; 7 seconds anymore but still has great performance that the batteries can handle.  I try to drive the lithium BugE every day I can and use it for most of my comminuting at night and on weekends.  Lastly, I have done some basic load tests on the lithium batteries and they appear to be holding out well.<br />
+<br />
+This vehicle was my first EV project.  The objective was to build and electric vehicle that could obtain a range of &gt;100 miles on a single charge and to develop a custom lithium battery managment system.  The Lithium BugE is the first BugE in Canada and the first equipped with lithium batteries and an AC drive. It was a fun project and a great learning experience.  I am thrilled with the results.  The Lithium BugE is fast and very fun.  Thanks to Blue Sky Design (Mark Murphy), Thunderstruck EV, Zivan USA (ELCON) and Peter Perkins for their help.</td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/1809.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/1811.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=1810&title=Lithium%20BugE">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/1810/1810a.jpg", "caption": "Lithium AC BugE"}, {"src": "/img/1810/1810b.jpg", "caption": "Dash"}, {"src": "/img/1810/1810c.jpg", "caption": "BMS and Lithium Batteries"}, {"src": "/img/1810/1810d.jpg", "caption": "Plug-In"}, {"src": "/img/1810/1810e.jpg", "caption": "Lithium AC BugE"}];
+  var currentIdx = 0;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

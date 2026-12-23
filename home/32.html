@@ -1,0 +1,226 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <!--<base href="http://www.austinev.org/evalbum/" />-->
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>EV Photo Album: Our Electric Cars on the Web</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<a href="/index.html"><img src="/ui/evalbum.jpg" width="700" height="95" alt="EV Photo Album" style="padding: 4px 0;"/></a>
+<div id="topheader">
+<h2 style="text-align:center;">You've heard all about them, now you can see them!</h2>
+<p>
+This is an unofficial photo album for members of the EV Discussion List,
+an email based forum on electric vehicles. More information <a href="http://www.evdl.org/">here</a>. 
+Click <a href="your_ev.html">YOUR EV</a> menu to add or edit your own EV listings.
+</p>
+
+</div>
+
+<h2 id="EVcount">Current Total <em>4702</em> Vehicles</h2>
+
+<div id="listBody">
+<div id="navigation">
+ <div class="prev" style="width:20%;"><a href="/home/16.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:20%;"> <a href="/home/48.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+<h2>Our latest additions...click for details</h2>
+<div class="spacer"></div>
+</div>
+
+  <div class="archive-banner"><strong>EVAlbum Virtual Museum Notice:</strong> EVAlbum is transitioning into a permanent historical archive (1997&ndash;2027). New vehicle submissions are closed, but existing owners may request updates through <strong>June 30, 2027</strong> via <a href="/your_ev.html">Your EV</a>.</div><div><div class="userlist"><div class="imgthumb"><a href="/5570.html"><img src="/img/5570/5570a.jpg" class="cimg" alt="evpreview" /></a></div><a href="/5570.html">Ilias &#8217;s<br/>Abyss</a><br />Updated: 07/24/2022</div>
+<div class="userlist"><div class="imgthumb"><a href="/5568.html"><img src="/img/5568/5568f.jpg" class="cimg" alt="evpreview" /></a></div><a href="/5568.html">Amr Mansour&#8217;s<br/>1990 Daihatsu Charade</a><br />Updated: 07/09/2022</div>
+<div class="userlist"><div class="imgthumb"><a href="/5567.html"><img src="/img/5567/5567c.jpg" class="cimg" alt="evpreview" /></a></div><a href="/5567.html">Jerry Bennett&#8217;s<br/>1984 Wheel Horse Gt1800</a><br />Updated: 03/24/2023</div>
+<div class="userlist"><div class="imgthumb"><a href="/5566.html"><img src="/img/5566/5566a.jpg" class="cimg" alt="evpreview" /></a></div><a href="/5566.html">Dave Arnold&#8217;s<br/>1995  RCI Tropica Roadster</a><br />Updated: 10/27/2024</div>
+<div class="userlist"><div class="imgthumb"><a href="/5565.html"><img src="/img/5565/5565b.jpg" class="cimg" alt="evpreview" /></a></div><a href="/5565.html">Electric Vehicle Concepts&#8217;s<br/>2021 E-V Concepts Triac</a><br />Updated: 05/12/2022</div>
+<div class="userlist"><div class="imgthumb"><a href="/5561.html"><img src="/img/5561/5561a.jpg" class="cimg" alt="evpreview" /></a></div><a href="/5561.html">Daniel Rowland&#8217;s<br/>1975 Power King Tractor</a><br />Updated: 03/23/2022</div>
+<div class="userlist"><div class="imgthumb"><a href="/5560.html"><img src="/img/5560/5560b.jpg" class="cimg" alt="evpreview" /></a></div><a href="/5560.html">Bryan Drummond&#8217;s<br/>2004 MGTF 135</a><br />Updated: 05/15/2022</div>
+<div class="userlist"><div class="imgthumb"><a href="/5558.html"><img src="/img/5558/5558a.jpg" class="cimg" alt="evpreview" /></a></div><a href="/5558.html">Brad&#8217;s<br/>2005 Mazda RX8 Series 1</a><br />Updated: 02/21/2022</div>
+<div class="userlist"><div class="imgthumb"><a href="/5557.html"><img src="/img/5557/5557a.jpg" class="cimg" alt="evpreview" /></a></div><a href="/5557.html">Brian&#8217;s<br/>1982 Electra Van 750</a><br />Updated: 02/09/2022</div>
+<div class="userlist"><div class="imgthumb"><a href="/5556.html"><img src="/img/5556/5556d.jpg" class="cimg" alt="evpreview" /></a></div><a href="/5556.html">Mark Smith&#8217;s<br/>2021 CycleBoard Elite Pro</a><br />Updated: 03/13/2022</div>
+<div class="userlist"><div class="imgthumb"><a href="/5555.html"><img src="/img/5555/5555a.jpg" class="cimg" alt="evpreview" /></a></div><a href="/5555.html">Mark Smith&#8217;s<br/>2018 Hoverseat XL Kit</a><br />Updated: 03/13/2022</div>
+<div class="userlist"><div class="imgthumb"><a href="/5554.html"><img src="/img/5554/5554b.jpg" class="cimg" alt="evpreview" /></a></div><a href="/5554.html">Steve Hawkins&#8217;s<br/>1997 RAV4-EV Demonstration Prototype OEM EV</a><br />Updated: 01/18/2022</div>
+<div class="userlist"><div class="imgthumb"><a href="/5553.html"><img src="/img/5553/5553c.jpg" class="cimg" alt="evpreview" /></a></div><a href="/5553.html">John Metric&#8217;s<br/>1966 Ford GT40 replica</a><br />Updated: 01/10/2022</div>
+<div class="userlist"><div class="imgthumb"><a href="/5552.html"><img src="/img/5552/5552a.jpg" class="cimg" alt="evpreview" /></a></div><a href="/5552.html">John Metric&#8217;s<br/>Extinction Level Event</a><br />Updated: 01/10/2022</div>
+<div class="userlist"><div class="imgthumb"><a href="/5551.html"><img src="/img/5551/5551g.jpg" class="cimg" alt="evpreview" /></a></div><a href="/5551.html">Jake Watters&#8217;s<br/>1984 Honda Nighthawk CB650C</a><br />Updated: 01/09/2022</div>
+<div class="userlist"><div class="imgthumb"><a href="/5548.html"><img src="/img/5548/5548b.jpg" class="cimg" alt="evpreview" /></a></div><a href="/5548.html">Kurt Colvin&#8217;s<br/>1973 Volkswagen Super Beetle</a><br />Updated: 03/22/2022</div>
+<br style="clear:both" /></div>
+</div>
+
+<div id="navigation">
+ <div class="prev" style="width:20%;"><a href="/home/16.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:20%;"> <a href="/home/48.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<br style="clear:both"/>
+
+<div id="homemenu">
+<h2 style="text-align:center">Site Navigation</h2>
+<dl id="navlist">
+<dt><a href="/index.html">EV&nbsp;Album</a></dt>
+  <dd>This page</dd>
+  
+<dt><a href="#">Search</a></dt> 
+  <dd>Pop down menu of search options</dd>
+<dt><a href="/latest">Most Recent</a></dt>
+  <dd>Most recently edited EV entries</dd>
+<dt><a href="/type">By Type/Make</a></dt>
+  <dd>List EVs by Type and Make</dd>
+<dt><a href="/geo">By Location</a></dt>
+  <dd>EVs organized by geographic location</dd>
+<dt><a href="/wip">EVs In Progress</a></dt>
+  <dd>Show any EVs that are currently under construction</dd>
+
+<dt><a href="your_ev.html">Your&nbsp;EV</a></dt>
+  <dd>Click here to add or edit your EV(s)</dd>
+  
+<dt><a href="#">EV&nbsp;Resources</a></dt>
+  <dd>Pop down menu of EV related resources</dd>
+<dt><a href="/build">Building An EV</a></dt>
+  <dd>Thinking of building an EV, here's a good first stop</dd>
+<dt><a href="/tech/">Tech Files</a></dt>
+  <dd>Handy technical info collected from the EVDL</dd>
+<dt><a href="/events">EVents</a></dt>
+  <dd>Some past EVDL Events</dd>
+<dt><a href="http://www.evdl.org/">EVDL</a></dt>
+  <dd>Information on joining the EV Discussion List</dd>
+<dt><a href="http://groups.yahoo.com/group/ev/">EVDL Archives</a></dt>
+  <dd>Collection of past postings to the EVDL</dd>
+ 
+<dt><a href="contact">Contact</a></dt>
+  <dd>Contact us with questions or suggestions.</dd>
+</dl>
+<br style="clear:left;" />
+<br />
+</div> 
+
+
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey</div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a> - host4</div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,302 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>Team Prominence&#x27;s Prominence Commuting Device</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/3389.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/3391.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>Prominence Commuting Device<br /><em>&#8220;P.C.D.-Experimental&#8221;</em></h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/3390/3390b.jpg" alt="Prominence Commuting Device" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption">Prominence Commuting Device</div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 11-08-2011</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/3390/3390a.jpg" alt="Prominence Commuting Device" title="Prominence Commuting Device" onclick="selectPhoto(0)" />
+<img src="/img/3390/3390b.jpg" alt="Prominence Commuting Device" title="Prominence Commuting Device" onclick="selectPhoto(1)" />
+<img src="/img/3390/3390c.jpg" alt="Prominence Commuting Device" title="Prominence Commuting Device" onclick="selectPhoto(2)" />
+<img src="/img/3390/3390d.jpg" alt="Prominence Commuting Device" title="Prominence Commuting Device" onclick="selectPhoto(3)" />
+<img src="/img/3390/3390e.jpg" alt="Prominence Commuting Device" title="Prominence Commuting Device" onclick="selectPhoto(4)" />
+<img src="/img/3390/3390f.jpg" alt="Prominence Commuting Device" title="Prominence Commuting Device" onclick="selectPhoto(5)" />
+<img src="/img/3390/3390g.jpg" alt="Prominence Commuting Device" title="Prominence Commuting Device" onclick="selectPhoto(6)" />
+<img src="/img/3390/3390h.jpg" alt="Cockpit" title="Cockpit" onclick="selectPhoto(7)" />
+<img src="/img/3390/3390i.jpg" alt="Prominence Commuting Device" title="Prominence Commuting Device" onclick="selectPhoto(8)" />
+<img src="/img/3390/3390j.jpg" alt="Prominence Commuting Device" title="Prominence Commuting Device" onclick="selectPhoto(9)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>Team Prominence</td></tr>
+<tr><th>Owner's Other EV</th><td><a href="/2444.html">Prominence 4X-8</a></td></tr>
+<tr><th>Location</th><td>Nagano, Nagano Japan <sup><a href="https://www.openstreetmap.org/#map=8/36.1144/138.032" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Webpage</th><td><a href="http://sites.google.com/site/prominencepcden/" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Vehicle</th><td>2010  Body:Reflex700    Chassis:Swagman <br/>Body:FRP Fairng by D&amp;H Enterprises Pty,Ltd., Australia<br />
+<br />
+Chassis:Recumbent trike by MR Components, Australia<br />
+<br />
+Overall L*W*H : 2,495*720*1,100 mm</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td>Crystalyte X5302 Brushless DC</td></tr>
+<tr><th>Drivetrain</th><td>Rear direct drive with KERS</td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td><a href="http://www.Kellycontroller.com/">Kelly</a> KBL72151</td></tr>
+<tr><th>Batteries</th><td>8  FPX12170  Furukawa Battery, Japan, 12.0 Volt,  Lead-Acid, AGM<br />The composition of the battery module is 4s2p.</td></tr>
+<tr><th>System Voltage</th><td>48 Volts</td></tr>
+<tr><th>Charger</th><td> TAKASAGO EX-375H2<br />It is a switching stabilization DC power supply.<br />
+We install it in the vehicle as an in-vehicle charger.</td></tr>
+<tr><th>Heater</th><td>none</td></tr>
+<tr><th><a href="/dcdc.html">DC/DC Converter</a></th><td>Kelly HWZ Series DC/DC Converter 48V to 12V 300W</td></tr>
+<tr><th>Instrumentation</th><td>Cycle Analyst CA-HC-LS by Grin <br />
+Technologies,Canada with 50A Shunt by <br />
+Yokogawa Electric, Japan<br />
+and <br />
+Onboard PC + homemade software built on <br />
+LabVIEW2010 by National Instruments<br />
+(Cycle Analyst and Onboard PC are <br />
+communicating by UART)</td></tr>
+<tr><th>Top Speed</th><td>47 MPH <em>(75 KPH)</em><br />measured</td></tr>
+<tr><th>Acceleration</th><td>It is the moped equal above.</td></tr>
+<tr><th>Range</th><td>56 Miles <em>(90 Kilometers)</em><br />City-Suburbs, in Practical use, measured.</td></tr>
+<tr><th>Watt Hours/Mile</th><td>29 Wh/Mile <br />City-Suburbs, in Practical use, measured.</td></tr>
+<tr><th>EV Miles</th><td><table><tbody id="odo"><tr><th>Start:</th><td>0 Miles <em>(0 Kilometers)</em></td></tr><tr><th>Current:</th><td>over 2</td></tr><tr><th>&nbsp;</th><td><div class="note"> &nbsp; &nbsp; As of 11/8/2011</div></td></tr></tbody></table></td></tr>
+<tr><th>Seating Capacity</th><td>1 adult</td></tr>
+<tr><th>Curb Weight</th><td>276 Pounds <em>(125 Kilograms)</em></td></tr>
+<tr><th>Tires</th><td>2-Front, 1-Rear<br />
+<br />
+F: GreenSpeed Schocher 16-1.5<br />
+R: IRC for Solar car 20-1.75</td></tr>
+<tr><th>Conversion Time</th><td>About 6 month</td></tr>
+<tr><th>Additional Features</th><td>It is street regal in Japan as &quot;Moped-car&quot;, and has no pedal, only powered by electric hub motor.<br />
+<br />
+This vehicle recorded 17.8Wh/km of direct current edge electricity consumption rate, 29.9Wh/km of wall edge electricity consumption rate by the general road run of the city area - suburbs.<br />
+<br />
+The WTW-GHG unit requirement that will be calculated in the future is 13.4g-CO2/km*person.<br />
+<br />
+It falls below the GHG unit requirement for domestic Passenger Railways (18g-CO2/km*person).<br />
+<br />
+There is all the above assuming the present Japanese power supply constitution.</td></tr>
+<tr><td colspan="2" id="comments">for more information, please visit special website of P.C.D., <a href="http://sites.google.com/site/prominencepcden" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+You can watch the movie of this EV from the following link.<br />
+<a href="http://www.youtube.com/watch?v=qrvNm-iXVlU" target="_blank" rel="noopener">WebPage</a> (stories of concept-making-running just 3 min.)<br />
+<br />
+<a href="http://www.youtube.com/watch?v=gdGWKQxXzn0" target="_blank" rel="noopener">WebPage</a> (running only)<br />
+<br />
+<a href="http://www.youtube.com/watch?v=LcjEHSuaq9k" target="_blank" rel="noopener">WebPage</a> (before painting)<br />
+<br />
+Kyodo News Service in Japan reported about PCD.<br />
+<a href="http://www.47news.jp/news/2010/07/post_20100714110404.html" target="_blank" rel="noopener">WebPage</a></td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/3389.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/3391.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=3390&title=Prominence%20Commuting%20Device">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/3390/3390a.jpg", "caption": "Prominence Commuting Device"}, {"src": "/img/3390/3390b.jpg", "caption": "Prominence Commuting Device"}, {"src": "/img/3390/3390c.jpg", "caption": "Prominence Commuting Device"}, {"src": "/img/3390/3390d.jpg", "caption": "Prominence Commuting Device"}, {"src": "/img/3390/3390e.jpg", "caption": "Prominence Commuting Device"}, {"src": "/img/3390/3390f.jpg", "caption": "Prominence Commuting Device"}, {"src": "/img/3390/3390g.jpg", "caption": "Prominence Commuting Device"}, {"src": "/img/3390/3390h.jpg", "caption": "Cockpit"}, {"src": "/img/3390/3390i.jpg", "caption": "Prominence Commuting Device"}, {"src": "/img/3390/3390j.jpg", "caption": "Prominence Commuting Device"}];
+  var currentIdx = 1;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

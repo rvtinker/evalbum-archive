@@ -1,0 +1,478 @@
+
+body {
+ padding:0px; margin:0px;
+ background: #DDD;
+ color: #000099;
+}
+
+#lastupdate {
+ margin: 0 0 0 11px;
+ color: #EEE;
+ text-align: left;
+ font-size: 9px;
+}
+
+#frame {
+ margin: 0 auto; 
+ padding: 0;
+ width: 740px;
+ text-align: center;
+ border-right: 2px solid #BBB;
+ border-left: 1px solid #AAA;
+ border-bottom:1px solid #FFF;
+ background-color: #FFF;
+}
+
+#bigImg {
+ background-color: #000099;
+ padding: 15px 0 5px 0;
+}
+
+#bigImg img {
+ border-color: #C00;
+ border-width: 1px;
+}
+
+#rightImgs {
+ margin: 4px 0;
+ width: 200px;
+ float: right;
+}
+
+#rightImgs img {
+ border-color: #C00;
+ border-width: 1px;
+ }
+
+#mainBody {
+ width: 535px; 
+ padding: 0 0 20px 0;
+}
+
+.cimg {
+ display: block;
+ border: none;
+ margin: 5px auto;
+}
+
+div.spacer { clear: both; }
+  
+#maintable {
+ margin: 0 auto;
+ width:100%;
+}
+	
+h1 {
+ margin:15px 0;
+ text-align:center;
+}
+ 
+#comments {
+ height: 100px;
+ padding: 10px;
+ border-left: none;
+}
+
+.required {
+ background-color: #b8ffed;
+}
+
+#copyright {
+ margin: 10px 0;
+ font-size: 12px;
+ color: green;
+}
+
+#navigation {
+ border-top: 1px #ddd solid;
+ padding: 10px 0;
+}
+
+#home {
+ width: 50%;
+ margin: 0 auto;
+}
+
+a {
+ color: #C00;
+}
+
+.prev {
+ float: left;
+}
+
+.next {
+ float: right; 
+}
+
+#emailgif {
+   vertical-align:middle;
+}
+
+#owner_status {
+  font-size: 70%;
+  color: red;
+  margin-left: 10px;
+  font-style: italic;
+}
+
+#message {
+  color: red;
+  margin-top: -15px;
+  font-style: italic;
+}
+
+.note {
+  font-size: 70%;
+  margin-left: 10px;
+  font-style: italic;
+}
+
+th {
+ font-weight: normal;
+ width: 135px;
+ padding: 3px 5px 3px 0;
+ margin: 0;
+ text-align: right;
+ vertical-align: top;
+ color: #444;
+ border-bottom: 1px solid #ccc;
+ background-color: #eee;
+}
+ 
+td { 
+ border-left: 1px solid #BBB;
+ border-right: 1px solid #BBB;
+ border-bottom: 1px solid #BBB;
+ text-align: left;
+ vertical-align: top;
+ padding: 3px;
+}
+
+
+#odo th {
+  width: auto;
+  border: none;
+  background-color: #fff;
+  padding: 0px;
+}
+
+#odo td {
+  width: auto;
+  border: none;
+  padding: 0px;
+}
+
+dl.table-display
+{
+width: 540px;
+margin: 0;
+padding: 0;
+}
+
+.table-display dt {
+ width:200px;
+ float: left;
+ padding: 3px 5px 3px 0;
+ margin: 0;
+ text-align: right;
+ vertical-align: top;
+ color: #444;
+ border-bottom: 1px solid #ccc;
+ background-color: #eee;
+}
+
+/* commented backslash hack for mac-ie5 \*/
+dt { clear: both; }
+/* end hack */
+
+.table-display dd
+{
+ float: left;
+ width: 340px;
+ border: 1px solid #BBB;
+ text-align: left;
+ vertical-align: top;
+ padding: 3px;
+}
+
+
+#listBody {
+ width: 100%; 
+ padding: 0px;
+}
+
+.userlist {
+  font-size: 80%;
+  width: 25%;
+  float: left;
+  height: 180px;
+  text-align:center;
+}
+
+.userlist img {
+border: 1px solid #000;
+}
+
+.userlist a {
+color: blue;
+}
+
+
+.resultlist {
+  margin-left:5px;
+  font-size: 90%;
+   width: 24%;
+  float: left;
+  text-align:left;
+}
+
+.resultlist3 {
+  margin-left:5px;
+  font-size: 90%;
+  width: 32%;
+  float: left;
+  text-align:left;
+}
+
+
+.listings {
+ text-align: left;
+}
+
+.listings h3 {
+ margin: 20px 0 5px 5px;
+}
+.listings p {
+  margin: 0 0 10px 15px;
+}
+
+.listings a {
+ display: block;
+ width: 24%;
+ float:left;
+ text-decoration:none;
+}
+
+.listings a sup {
+ color: #000;
+}
+
+
+.searchres {
+ text-align: left;
+ width: 95%;
+ margin: 0 auto;
+}
+
+.searchres p {
+  margin: 0 0 10px 15px;
+}
+
+.searchres a {
+ display: block;
+ width: 32%;
+ float:left;
+ text-decoration:none;
+}
+
+.searchres a sup {
+ color: #000;
+}
+
+
+.centerImg {
+ display: block;
+ margin: 0 auto;
+ border:1px solid #555;
+}
+
+#staticContent {
+ text-align: left;
+ width:600px;
+ margin: 0 auto;
+}
+
+#map {
+ margin: 0 auto;
+ border:1px solid #555;
+}
+
+.imgthumb {
+ height: 100px;
+}
+
+.prevnext {
+ border: none;
+ height: 31px;
+ width:  31px;
+ vertical-align:middle;
+}
+
+
+#topheader {
+ width: 600px;
+ margin: 0 auto;
+ text-align:left;
+}
+
+#EVcount {
+    padding: 8px 0 6px 0;
+    background-color: #000099;
+    color: #FFF;
+    text-transform: uppercase;
+    font-style: italic;
+}
+#EVcount em {
+  color: #fdee00;
+}
+
+#bottombanner {
+    background-color: #0000ff;
+}
+#bottombanner img {
+    border: none;
+}
+
+
+#menu {
+  background-color: #ccc;
+  border-bottom: 1px solid #444;
+  padding: 0 0 1px 2px;
+  margin: 0;
+  height: 22px;
+}
+
+#nav, #nav ul {
+ padding: 0;
+ margin: 0;
+ list-style: none;
+ text-transform: uppercase;
+}
+#nav span {
+ display: block;
+ width: 136px;
+ border:1px solid blue;
+ background-color: #002378;
+ color: #FFF;
+}
+#nav a {
+ text-align:center;
+ padding: 3px 0;
+ color: #dada00;
+ display: block;
+ width: 136px;
+ font: bold 12px helvetica, arial, sans-serif;
+ text-decoration:none;
+ border:1px solid blue;
+ background-color: #002378;
+}
+
+
+#nav li {
+ float: left;
+ width: 139px;
+ text-align:left;
+}
+
+#nav li ul {
+ text-transform:none;
+ position: absolute;
+ width: 139px;
+ left: -999em;
+}
+
+
+#nav li ul li a {
+ text-align:left;
+}
+
+#nav li:hover ul, #nav li.sfhover ul {
+left: auto;
+}
+
+#nav a:hover {
+  color: #FFF;
+}
+
+#NoImgWarn {
+ line-height: 1.6em;
+ text-align: center;
+ font-size: 1.3em;
+ font-weight: bold;
+ background-color: #fff;
+ width: 300px;
+ color: #000;
+ padding: 10px;
+ margin: 10px auto;
+ border: 3px solid #888;
+}
+
+
+
+#homemenu {
+  border-top: 1px solid #ccc;
+  text-align:left;
+  margin: 0 40px;
+  font-size: 90%;
+}
+
+#navlist {
+ width: 600px;
+ text-transform: uppercase;
+}
+
+#navlist a {
+ color: #dada00;
+ display: block;
+ width: 110px;
+ font: bold 12px helvetica, arial, sans-serif;
+ text-decoration:none;
+ border:1px solid blue;
+ background-color: #002378;
+}
+
+#navlist dt {
+ clear: left;
+ margin-top:2px;
+ width: 110px;
+ float: left;
+
+ position: relative;
+}
+
+
+#navlist dd {
+ margin-left: 20px;
+ border: 1px solid #FFF;
+ margin-top:2px;
+ width: 400px;
+ text-transform: none;
+ text-align:left;
+ float: left;
+}
+
+
+#navlist a:hover {
+  color: #FFF;
+}
+
+
+#navlist a:hover {
+  color: #FFF;
+}
+
+#byJerry {
+  font: 10px arial, sans-serif;
+  text-align:right;
+  margin-right: 2px;
+}
+#byJerry a {
+  color: #555;
+  text-decoration: none;
+}
+
+.nobullet {
+  list-style: none;
+}
+

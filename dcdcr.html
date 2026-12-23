@@ -1,0 +1,230 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <!--<base href="http://www.austinev.org/evalbum/" />-->
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <link rel="alternate" type="application/rss+xml" title="RSS" href="/latest/rss" />
+   <meta name="Author" content="Mike Chancey" />
+   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   
+   <title>DC to DC Brands</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body >
+
+<div id="frame" >
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"></div>
+ <div class="next"></div>
+ <div class="spacer"></div>
+ <h1>DC to DC Brands</h1>
+</div>
+
+<div id="listBody">
+  <div class="searchres"><p><a href="/dcdcr/ACPR.html">Ac propulsion<sup>5</sup></a>
+<a href="/dcdcr/ADVP.html">Advanced power<sup>3</sup></a>
+<a href="/dcdcr/ALTX.html">Alltrax<sup>2</sup></a>
+<a href="/dcdcr/ASTR.html">Astrodyne<sup>70</sup></a>
+<a href="/dcdcr/AUDN.html">Autodyne<sup>1</sup></a>
+<a href="/dcdcr/SOLE.html">Azure dynamics/solectria<sup>52</sup></a>
+<a href="/dcdcr/BELK.html">Belktronix<sup>19</sup></a>
+<a href="/dcdcr/BGMI.html">Bg micro<sup>1</sup></a>
+<a href="/dcdcr/BIKO.html">Bikor<sup>1</sup></a>
+<a href="/dcdcr/BRUS.html">Brusa<sup>15</sup></a>
+<a href="/dcdcr/CBLF.html">Cableform<sup>1</sup></a>
+<a href="/dcdcr/CCPW.html">Cc power<sup>6</sup></a>
+<a href="/dcdcr/CURT.html">Curtis<sup>66</sup></a>
+<a href="/dcdcr/DCPS.html">Dc power systems<sup>34</sup></a>
+<a href="/dcdcr/DELC.html">Delco<sup>3</sup></a>
+<a href="/dcdcr/DELL.html">Dell<sup>1</sup></a>
+<a href="/dcdcr/DOLP.html">Dolphin<sup>6</sup></a>
+<a href="/dcdcr/ELCN.html">Elcon<sup>80</sup></a>
+<a href="/dcdcr/ELEC.html">Electrocraft<sup>2</sup></a>
+<a href="/dcdcr/ERIC.html">Erickkson<sup>5</sup></a>
+<a href="/dcdcr/FEVT.html">Fevt<sup>3</sup></a>
+<a href="/dcdcr/FNIN.html">Finlandia interface<sup>1</sup></a>
+<a href="/dcdcr/FLPW.html">Florida power<sup>1</sup></a>
+<a href="/dcdcr/GENE.html">General electric<sup>11</sup></a>
+<a href="/dcdcr/GOPW.html">Go power<sup>10</sup></a>
+<a href="/dcdcr/HOLM.html">Holmes<sup>1</sup></a>
+<a href="/dcdcr/HOND.html">Honda<sup>4</sup></a>
+<a href="/dcdcr/HOTZ.html">Hotzenblitz<sup>1</sup></a>
+<a href="/dcdcr/INPW.html">Intelli power<sup>4</sup></a>
+<a href="/dcdcr/IOTA.html">Iota<sup>262</sup></a>
+<a href="/dcdcr/ISTO.html">Isto<sup>2</sup></a>
+<a href="/dcdcr/ITC.html">Itc<sup>2</sup></a>
+<a href="/dcdcr/JCWH.html">Jc whitney<sup>1</sup></a>
+<a href="/dcdcr/JWAS.html">John wasalina<sup>1</sup></a>
+<a href="/dcdcr/KELY.html">Kelly<sup>59</sup></a>
+<a href="/dcdcr/KEPC.html">Kepco<sup>5</sup></a>
+<a href="/dcdcr/KILO.html">Kilovack<sup>1</sup></a>
+<a href="/dcdcr/LAMB.html">Lambda<sup>16</sup></a>
+<a href="/dcdcr/LG.html">Lg electronics<sup>2</sup></a>
+<a href="/dcdcr/LUCA.html">Lucas<sup>2</sup></a>
+<a href="/dcdcr/MEAN.html">Meanwell<sup>130</sup></a>
+<a href="/dcdcr/MSDA.html">Mes dea<sup>9</sup></a>
+<a href="/dcdcr/MICR.html">Micro verter<sup>4</sup></a>
+<a href="/dcdcr/NAPA.html">Napa<sup>1</sup></a>
+<a href="/dcdcr/NEUR.html">Neuron technology limited<sup>1</sup></a>
+<a href="/dcdcr/PCTR.html">Pictronic<sup>4</sup></a>
+<a href="/dcdcr/PONE.html">Power-one<sup>6</sup></a>
+<a href="/dcdcr/PSTR.html">Powerstar<sup>1</sup></a>
+<a href="/dcdcr/PWRT.html">Powertran<sup>1</sup></a>
+<a href="/dcdcr/PROP.html">Propulse<sup>1</sup></a>
+<a href="/dcdcr/QUDA.html">Quda<sup>4</sup></a>
+<a href="/dcdcr/RELI.html">Reliance<sup>1</sup></a>
+<a href="/dcdcr/SAGE.html">Sagem<sup>34</sup></a>
+<a href="/dcdcr/SRVM.html">Servicemate<sup>1</sup></a>
+<a href="/dcdcr/SEVC.html">Sevcon<sup>117</sup></a>
+<a href="/dcdcr/SIEM.html">Siemens<sup>28</sup></a>
+<a href="/dcdcr/SOCC.html">Solar car corp<sup>2</sup></a>
+<a href="/dcdcr/SOLQ.html">Soleq<sup>2</sup></a>
+<a href="/dcdcr/SRE.html">Sre<sup>2</sup></a>
+<a href="/dcdcr/STAT.html">Statronics<sup>2</sup></a>
+<a href="/dcdcr/SURE.html">Sure power industries, inc<sup>21</sup></a>
+<a href="/dcdcr/SWAP.html">Swap<sup>1</sup></a>
+<a href="/dcdcr/TDK.html">Tdk<sup>8</sup></a>
+<a href="/dcdcr/TELE.html">Telecom<sup>1</sup></a>
+<a href="/dcdcr/THET.html">Thermaltake<sup>5</sup></a>
+<a href="/dcdcr/TODD.html">Todd<sup>71</sup></a>
+<a href="/dcdcr/VICO.html">Vicor<sup>104</sup></a>
+<a href="/dcdcr/WASA.html">Wasalina<sup>1</sup></a>
+<a href="/dcdcr/WAVE.html">Wavedriver<sup>1</sup></a>
+<a href="/dcdcr/ZIVA.html">Zivan<sup>68</sup></a>
+</p><div style="clear:both;">&nbsp;</div></div>
+  <br style="clear:both;" />
+</div>
+
+
+
+
+<div id="navigation">
+ <div class="prev" style="width:25%;"> </div>
+ <div class="next" style="width:25%;"> </div>
+ <div class="spacer"></div>
+</div>
+
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey</div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,275 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>John Santini&#x27;s Project</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/2543.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/2545.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>Custom Electric Vehicle<br /><em>&#8220;The Project&#8221;</em></h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/2544/2544c.jpg" alt="The Finished Car" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption">The Finished Car</div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 11-15-2015</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/2544/2544a.jpg" alt="New Rear Suspension" title="New Rear Suspension" onclick="selectPhoto(0)" />
+<img src="/img/2544/2544b.jpg" alt="skyhook in the shop" title="skyhook in the shop" onclick="selectPhoto(1)" />
+<img src="/img/2544/2544c.jpg" alt="The Finished Car" title="The Finished Car" onclick="selectPhoto(2)" />
+<img src="/img/2544/2544d.jpg" alt="Passenger compartment with gullwing door" title="Passenger compartment with gullwing door" onclick="selectPhoto(3)" />
+<img src="/img/2544/2544e.jpg" alt="Gull Wing Doors" title="Gull Wing Doors" onclick="selectPhoto(4)" />
+<img src="/img/2544/2544f.jpg" alt="View of the passenger compartment" title="View of the passenger compartment" onclick="selectPhoto(5)" />
+<img src="/img/2544/2544g.jpg" alt="original 3 wheel drive setup" title="original 3 wheel drive setup" onclick="selectPhoto(6)" />
+<img src="/img/2544/2544h.jpg" alt="Under the hood" title="Under the hood" onclick="selectPhoto(7)" />
+<img src="/img/2544/2544i.jpg" alt="Lithium Ion Batteries" title="Lithium Ion Batteries" onclick="selectPhoto(8)" />
+<img src="/img/2544/2544j.jpg" alt="New tail with 4 wheels and a differentia" title="New tail with 4 wheels and a differentia" onclick="selectPhoto(9)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>John Santini</td></tr>
+<tr><th>Location</th><td>Columbia, New Jersey United States <sup><a href="https://www.openstreetmap.org/#map=8/40.9203/-75.0873" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Webpage</th><td><a href="http://johnjsantini.com" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Vehicle</th><td>1988 Pontiac Fiero <br/>OK, so there&#x27;s not much original from the 1988 Fiero.  All that remains are the seats, the steering column and most of the front suspension. This is a ground-up EV project which may eventually become a plug-in hybrid.  The concept is essentially the same as the Chevy Volt.  However, since I decided I MUST use lithium Ion batteries, and they&#x27;re so expensive, I&#x27;m also focusing on low weight and high efficiency. UPDATE: the prices of lithium ion batteries have come down dramatically.  so the first step will be a straight EV.  A range extending motor-generator will be a future option.</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td>ABM 4DGF132Md4 3-Phase AC<br />This is a specially wound low voltage 3 phase AC motor</td></tr>
+<tr><th>Drivetrain</th><td>My first attempt was a single speed gearbelt 6:1 direct drive to a tandem rear wheel assembly.  The 3 wheel concept was problematic in wet or snowy weather, so I converted it to a conventional rear differential with an independent trailing arm suspension.  The motor is direct coupled to the Toyota Supra 5.71 differential.  Works great now.</td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td><a href="http://evalbum.com/curtis">Curtis</a> 1238<br />3 phase AC Motor Controller. Set for maximum regen capability. Best in the business, IMHO.</td></tr>
+<tr><th>Batteries</th><td>30 Thunder Sky LPH200, 3.3 Volt,  Lithium Iron Phosphate<br />I finally gott a set of 200AH lithium ion cells.  I&#x27;m very pleased with them.  Internal impedance is very low, and the cells seem to stay in balance within a few millivolts.  I&#x27;ve got almost three years and over 10K miles on them now and they have stayed in balance without external balancing circuitry.  I monitor each cell with an Agilent data logger. UPDATE: still good as new at the 24K mile mark.</td></tr>
+<tr><th>System Voltage</th><td>100 Volts</td></tr>
+<tr><th>Charger</th><td> MER43WRB-N54D00  (TDI Power)<br />These are telecom/industrial chargers made by TDI Power.  Lightweight and high efficiency.  110 or 220VAC input, 54V/80A (2, one on each half of the pack)I could recharge a fully discharged pack in under 3 hours, although I only need 30 minutes for a full charge when I get to work.</td></tr>
+<tr><th>Heater</th><td>pair of hair dryers (series/parallel for low/high speed)doubles as defroster.  Works very well.</td></tr>
+<tr><th><a href="/dcdc.html">DC/DC Converter</a></th><td> modified BC-1 built by EHV Systems in the &#x27;70&#x27;s<br />The original Vicor brick lasted about 6 months, and a Syncor block lasted even less. I had an old BC-1 DC/DC converter from an SCT Rabbit conversion.  I modified it with some modern FETs and Schottky diodes and it&#x27;s been running fine for 2 years now.</td></tr>
+<tr><th>Instrumentation</th><td>digital panel meters for volts and amps.  More to come.</td></tr>
+<tr><th>Top Speed</th><td>75 MPH <em>(120 KPH)</em><br />Geared and plenty of power for the top end of 75MPH.  The new differential gives me a slightly higher top end which is nice when driving on Rt 80, even though the speed limit is 65...</td></tr>
+<tr><th>Acceleration</th><td>0-60 in 12 seconds </td></tr>
+<tr><th>Range</th><td>90 Miles <em>(144 Kilometers)</em><br />90 miles by calculation but I actually tried it a few months ago and I got an actual 83 miles averaging around 50MPH in hilly NJ driving. This is a pure electric with the new lithium ion batteries.  I originally planned to add a gas engine and alternator to generate 13KW continuous, allowing for continuous cruising on gasoline.  I have the 250CC Honda motorcycle engine on a test stand and a permanent magnet modified GM alternator.  One of these days I&#x27;ll make it a hybrid....</td></tr>
+<tr><th>Watt Hours/Mile</th><td>280 Wh/Mile <br />This is based on rough road testing. Looks like its 187Wh/mi at around 45mph.  I still haven&#x27;t taken the time to fully characterize the car.</td></tr>
+<tr><th>EV Miles</th><td><table><tbody id="odo"><tr><th>Start:</th><td>0 Miles <em>(0 Kilometers)</em></td></tr><tr><th>Current:</th><td>31,622 Miles <em>(50,879 Kilometers)</em></td></tr><tr><th>Total:</th><td>31,622 Miles <em>(50,879 Kilometers)</em></td></tr></tbody></table></td></tr>
+<tr><th>Seating Capacity</th><td>2 adults</td></tr>
+<tr><th>Curb Weight</th><td>2,100 Pounds <em>(954 Kilograms)</em><br />This is my current weight for the finished car with lithium ion batteries and the 4 wheel configuration.</td></tr>
+<tr><th>Tires</th><td>General Altimax 185/65R14</td></tr>
+<tr><th>Conversion Time</th><td>3 years</td></tr>
+<tr><th>Conversion Cost</th><td>$23K</td></tr>
+<tr><th>Additional Features</th><td>The motor controller has Regenerative braking which works extremely well.  I&#x27;ve tweaked the parameters for regenerative braking.  The way I have it set up, it feels as though you&#x27;re driving a car with a manual transmission in second gear.  I can drive it to work (18.5 miles/30 minutes) without ever touching the brake pedal.<br />
+<br />
+Had to add motorized struts to raise and lower the gull wing doors. Eliminated the door latches and associated alignment problems.  Also added a driver to activate the brake lights whenever the regen current is above 60 amps.  I was almost rear-ended a few times before I installed it.</td></tr>
+<tr><td colspan="2" id="comments">This is my daily driver to work. Check out my website for the running build diary. The project started as a 3 wheel hybrid.  Although it handled great on dry pavement, I had too many issues with the 3 wheel configuration (you can&#x27;t straddle road kill and your drive wheels are on the dreaded center strip of the road.  So I converted it to a conventional 4 wheel with rear trailing arm configuration.  The single differential in the rear is chassis mounted with half shafts going out to the wheels.  It&#x27;s from a Toyota Supra which was available with 5.71 gears. I have a 250CC Honda Motorcycle engine and an alternator on a test stand.  One of these days it&#x27;ll become a Hybrid.<br />
+Reliability has been excellent.  I drive it every day to work, and haven&#x27;t had any breakdowns since my rear axle snapped in the 3 wheel configuration.<br />
+UPDATE:  31K miles / November 2015:  Car has been running great in my daily commute.  5 years on the Lithium Ion Batteries, and I haven&#x27;t noticed a decrease in range.  I&#x27;m a believer in Lithium Ion, definitely worth the money.  I think the car will die from rust before the batteries give out.<br />
+<br />
+<a href="http://www.johnjsantini.com" target="_blank" rel="noopener">WebPage</a>.</td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/2543.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/2545.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=2544&title=Custom%20Electric%20Vehicle">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/2544/2544a.jpg", "caption": "New Rear Suspension"}, {"src": "/img/2544/2544b.jpg", "caption": "skyhook in the shop"}, {"src": "/img/2544/2544c.jpg", "caption": "The Finished Car"}, {"src": "/img/2544/2544d.jpg", "caption": "Passenger compartment with gullwing door"}, {"src": "/img/2544/2544e.jpg", "caption": "Gull Wing Doors"}, {"src": "/img/2544/2544f.jpg", "caption": "View of the passenger compartment"}, {"src": "/img/2544/2544g.jpg", "caption": "original 3 wheel drive setup"}, {"src": "/img/2544/2544h.jpg", "caption": "Under the hood"}, {"src": "/img/2544/2544i.jpg", "caption": "Lithium Ion Batteries"}, {"src": "/img/2544/2544j.jpg", "caption": "New tail with 4 wheels and a differentia"}];
+  var currentIdx = 2;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

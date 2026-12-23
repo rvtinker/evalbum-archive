@@ -1,0 +1,450 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>Warren&#x27;s 350 MAC mid-drive recumbent hybrid</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/4524.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/4526.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>Electric assist recumbent pedal bike</h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/4525/4525a.jpg" alt="Left side view" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption">Left side view</div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 07-18-2018</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/4525/4525a.jpg" alt="Left side view" title="Left side view" onclick="selectPhoto(0)" />
+<img src="/img/4525/4525b.jpg" alt="Battery rack-back" title="Battery rack-back" onclick="selectPhoto(1)" />
+<img src="/img/4525/4525c.jpg" alt="elliptical 52T chainring" title="elliptical 52T chainring" onclick="selectPhoto(2)" />
+<img src="/img/4525/4525d.jpg" alt="Battery rack-front" title="Battery rack-front" onclick="selectPhoto(3)" />
+<img src="/img/4525/4525e.jpg" alt="charged up" title="charged up" onclick="selectPhoto(4)" />
+<img src="/img/4525/4525f.jpg" alt="Opened motor" title="Opened motor" onclick="selectPhoto(5)" />
+<img src="/img/4525/4525g.jpg" alt="New battery rack" title="New battery rack" onclick="selectPhoto(6)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>Warren Berger</td></tr>
+<tr><th>Owner's Other EVs</th><td><a href="/5173.html">Pedal assist electric recumbent cargo bike</a><br /><a href="/5309.html">2017 Chevy Bolt LT</a></td></tr>
+<tr><th>Location</th><td>Virginia United States <sup><a href="https://www.openstreetmap.org/#map=8/37.5/-79.0" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Webpage</th><td><a href="http://endless-sphere.com/forums/viewtopic.php?f=28&amp;t=23259" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Vehicle</th><td> Late model (1991-2001) &quot;Iowa built&quot; Linear LWB  <br/>Started life as a 622/406, USS, LWB recumbent.  Has been rebuilt as many things, including a rowbike.  Now a dual<br />
+26&quot; wheel, above-seat-steered, mid-drive, human/electric hybrid.</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td> MAC 350 watt, front motor, w/disc mount Brushless DC<br /><a href="http://em3ev.com/" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+Emissions Free is no longer offering the 350 watt MAC front motor as a bare motor, only in a kit.  A great motor, it has worked flawlessly for over 7K miles at its rated power.</td></tr>
+<tr><th>Drivetrain</th><td>350 watt continuous, 500 watt peak, MAC <br />
+geared front hub motor, mounted as a <br />
+mid-drive. A 52T oval chainring drives <br />
+the hub shell, acting as a passive <br />
+jackshaft, from the left side, until <br />
+the throttle is opened, and the motor <br />
+and 5:1 planetary gear engage the <br />
+roller bearing clutch.  There is a 15T <br />
+fixed sprocket bolted on either side of <br />
+the hub shell.  The rear chain, on the <br />
+right, goes to a 12-34, 8 speed <br />
+cassette.<br />
+<br />
+There is no freewheel between the <br />
+cranks, and the motor, by design.  I am <br />
+a 160 pound, 65 year old, life-time <br />
+bicyclist.  No motor-only riding <br />
+needed, or desired.</td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td> 6 fet 4110, 36-72V Infineon sensorless controller<br /><a href="http://em3ev.com/" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+Run WOT, except from a stop.  Pulling 5-15 amps, it remains barely warm.</td></tr>
+<tr><th>Batteries</th><td>0 Ping 36V 30AH V2.5 LiFePO4 Battery Pack, 36.0 Volt,  Lithium Iron Phosphate<br /><a href="http://www.pingbattery.com" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+shrink wrapped rectangular twin-pack, 25# weighed<br />
+40.4v at BMS red LED cut-off (where I normally stop)<br />
+44.4v max. charge w/charger, and LED&#x27;s cycling on-off (this &quot;surface charge&quot;<br />
+will get me an extra 4 miles with this super-efficient system)<br />
+39.5v-38.5v, under load, down to 80% DOD</td></tr>
+<tr><th>System Voltage</th><td>36 Volts</td></tr>
+<tr><th>Charger</th><td> Satiator<br />Running two, at 5 amps each, in parallel.<br />
+Best chargers made!<br />
+<br />
+<a href="http://www.ebikes.ca/" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Heater</th><td>70 and above...shorts and tee shirt<br />
+65-70...shorts, tee, windbreaker<br />
+50-65...long pants, sweatshirt, <br />
+earmuffs,light gloves, windbreaker<br />
+45-50...long johns, long pants, plastic <br />
+bags over socks, sweatshirt, fiberfill <br />
+vest, windbreaker, balaclava, ski <br />
+gloves<br />
+below 45...ride my roadbike, way less <br />
+windchill </td></tr>
+<tr><th>Instrumentation</th><td><a href="http://ebikes.ca/" target="_blank" rel="noopener">WebPage</a>    <br />
+<br />
+Cycle Analyst, stand-alone, earlier <br />
+small screen version<br />
+<br />
+Can&#x27;t imagine an e-bike without one.</td></tr>
+<tr><th>Top Speed</th><td>28 MPH <em>(45 KPH)</em><br />In top gear, level ground, no wind, at my preferred cadence, about 90 rpm.<br />
+<br />
+Above about 32 mph, down hill and WOT, my motor is no longer keeping up with the drivetrain.  The roller clutch drops out, and the motor and planetary gear set are spinning for nothing.  At this point the freewheeling motor is pulling about 50 watts.  When I am going down a long hill, and see the watts dropping to 100, I close the throttle.  At that point half of the energy is going just to turn the motor and gears.  Why bother?<br />
+<br />
+Single digit downhills and tailwinds, reduce my load, and allow spinning comfortably to 120 rpm, about 38 mph.<br />
+Above that speed I coast and watch for deer, and wild turkeys.</td></tr>
+<tr><th>Acceleration</th><td>At a stoplight, keeping the CA readout <br />
+between 350-500 watts, shifting every few <br />
+pedal revolutions, I can give dump trucks <br />
+a run for their money, across the <br />
+intersection. </td></tr>
+<tr><th>Range</th><td>100 Miles <em>(160 Kilometers)</em><br />80-100 miles<br />
+<br />
+There are a number of variables with this system.  For example, charging until the charger and BMS LED&#x27;s are cycling on-off adds 4 miles, but I typically don&#x27;t charge that high to extend battery life.  I can run out a full 30 amp hours, after 18 months riding, but typically stop at 24 amp hours, to extend battery life.<br />
+Temperature, wind, how peppy I am feeling, and how hard I push the motor, all effect range.  It is mostly smooth, rolling, single-digit grade, asphalt here, with some short 10-15% grades thrown in.  I range between 9-12<br />
+Wh/mile.  In our rolling terrain, the motor runs about two thirds of the time.  My average speed for a ride is between 18-25 mph.</td></tr>
+<tr><th>Watt Hours/Mile</th><td>11 Wh/Mile <br />Over 7,500 miles, my overall average has been 11 Wh/mile, and 20 mph.</td></tr>
+<tr><th>EV Miles</th><td><table><tbody id="odo"><tr><th>Start:</th><td>0 Miles <em>(0 Kilometers)</em></td></tr><tr><th>Current:</th><td>30,135 Miles <em>(48,487 Kilometers)</em></td></tr><tr><th>Total:</th><td>30,135 Miles <em>(48,487 Kilometers)</em></td></tr><tr><th>&nbsp;</th><td><div class="note"> &nbsp; &nbsp; As of 7/18/2018</div></td></tr></tbody></table></td></tr>
+<tr><th>Seating Capacity</th><td>1 adult</td></tr>
+<tr><th>Curb Weight</th><td>72 Pounds <em>(32 Kilograms)</em><br />Started out at 73.5 pounds, but lost 2 pounds going from bottom bracket drive to mid-drive configuration.</td></tr>
+<tr><th>Tires</th><td>26 x 1.125 (599-28 ISO) high pressure <br />
+slicks</td></tr>
+<tr><th>Conversion Time</th><td>Several weeks initially.  Spent about a year making refinements.</td></tr>
+<tr><th>Conversion Cost</th><td>About $1,800, including $500, years earlier, for the used bike.  Another, approximately, $200 was spent on &quot;learning experience.&quot;</td></tr>
+<tr><th>Additional Features</th><td>The 15 tooth fixed cogs, from VeloSolo, made this design possible with a normal size chainring.<br />
+<br />
+<a href="http://www.velosolo.co.uk/" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+Love the PP45 AMP connectors.<br />
+<br />
+<a href="http://www.powerwerx.com/" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+My battery resides in one of my 40 year old (REI?)<br />
+panniers.  It fit like it was made for it!<br />
+<br />
+Stan&#x27;s Tire Sealant works.  I run it in the Schrader valve tubes on this bike.  They go soft (~40 psi)when punctured, but don&#x27;t deflate.<br />
+<br />
+<a href="http://www.notubes.com/Stans-Tire-Sealant-" target="_blank" rel="noopener">WebPage</a> Quart-P51.aspx</td></tr>
+<tr><td colspan="2" id="comments">07-18-18  Rear wheel freehub seized up at 30,125 miles.<br />
+<br />
+01-01-18  Cold December hurt mileage.<br />
+<br />
+12-12-15<br />
+62 mile lunch ride, 75 degrees today.<br />
+Heard Bing Crosby singing, &quot;I&#x27;m dreaming of a white Christmas&quot; on the patio of the cafe.<br />
+<br />
+07-14-15<br />
+46 months, 20,000 miles, three inner tubes, four shifter cables, six sets of tires, six sets of chains, 255 kWh from the wall.<br />
+<br />
+$10 tubes<br />
+$12 cables<br />
+$34 electricity<br />
+$210 tires<br />
+$210 chains<br />
+$476 total=$0.0238 per mile<br />
+<br />
+07-07-15<br />
+Replaced fourth shifter cable.  This one lasted 7365 miles.<br />
+<br />
+05-22-15<br />
+Found broken throttle wire.  Flexed cable.<br />
+Works fine over<br />
+800 miles so far.<br />
+<br />
+04-25-15<br />
+1,416 miles since getting back on the bike.  Throttle died on yesterday&#x27;s ride at mid-point of 89 mile ride.  Jumped throttle connector with metal twist-tie, and used brake kill switch to cut throttle.  Worked fine for low power e-bike.<br />
+<br />
+12-31-14<br />
+First ride since I broke my collarbone, and shoulder blade in a dog encounter on my pedal roadbike in mid-October.  Lost at least a thousand miles for the year.  :-(<br />
+<br />
+09-07-14<br />
+Three years on the road, as of today.<br />
+Still going strong.<br />
+<br />
+08-16-14<br />
+Just back from a great three day ride.<br />
+See page 8.<br />
+<a href="http://endless-" target="_blank" rel="noopener">WebPage</a><br />
+sphere.com/forums/viewtopic.php?<br />
+f=28&amp;t=23259<br />
+<br />
+06-30-14<br />
+Was off the bike for a month.  Good to be back.  Loving my new GrinTech Satiator charger.  Combines the functions of the<br />
+Kill-A-Watt, and two old paralleled chargers into one water resistant, vibration resistant, carry along unit!<br />
+<br />
+05-21-14<br />
+Repacked wheel bearings.  Used synthetic moly/lithium grease.<br />
+<br />
+04-05-14<br />
+Overcast, cold winter.  Only rode 19 times, 1047 miles from the first day of winter to the first day of spring.  Will be installing my 5th set of tires and chains, in another 330 miles.<br />
+<br />
+12-31-13<br />
+Lost 7 weeks waiting for sheet metal shop to shear and bend up new battery box.  Old one was cracked for six months, finally failed.  This one much sturdier design.<br />
+<br />
+09-13-13<br />
+Been getting in some longer rides since gaining the security of the sensorless controller. Longest so far was 114.8 miles.<br />
+<br />
+08-21-13<br />
+103 miles on my new sensorless controller.<br />
+No more worries about fragile hall sensors.<br />
+<br />
+07-19-13<br />
+Opened it up.  No condensation.<br />
+Everything appears like new.<br />
+Thinking of going to a sensorless controller.<br />
+<br />
+07-04-13<br />
+Turns out the short in the Hall sensor was caused by condensation.  Back to running fine, without replacing anything.<br />
+<br />
+05-25-13<br />
+Down for repairs.  A motor Hall sensor finally failed.<br />
+<br />
+04-09-13<br />
+It appears we have gone to binary seasons in Virginia...the cold/damp/windy season, and the hot/dry/windy season.<br />
+<br />
+03-24-13<br />
+Took the first ride of spring yesterday.<br />
+Appears it will be the last for over a week.  The scientists were right.<br />
+<br />
+<a href="http://www.scientificamerican.com/article" target="_blank" rel="noopener">WebPage</a>.<br />
+cfm?id=extended-<br />
+<br />
+forecast-next-winter-extreme<br />
+<br />
+02-28-13<br />
+January, February were pretty bad for riding...cold, rainy, windy.  Only 254 miles.  Replaced<br />
+52T elliptical chainring with 50 T round.<br />
+<br />
+I had to re-tension the spokes several times in the first 100 miles, as I would do on any other bike.  I have always been a very cautious rider, avoiding potholes, and slowing to a walk over railroad crossings.<br />
+And I run good quality components (at least 105, or Deore level, butted DT spokes, brass nipples, eyeleted double wall rims).  But I am impressed at how well the wheels have held up, given the weight and speed of this rig.<br />
+<br />
+I have settled into replacing tires, and chains about ever 3,500 miles.  They could probably go<br />
+50% further, but that would incur wear on other costly parts, and lead to possible breakdowns along the road.<br />
+<br />
+I am often 50 miles from home, and as a mechanically inclined guy, I don&#x27;t want to have to call my wife to pick me up.<br />
+<br />
+So far I have replaced a derailleur cable, several chain quick-links, and fixed three flats out on rides with this bike.<br />
+<br />
+The cable fatigued because, initially, I was shifting more than I normally would on a bike, trying to keep it right at 350 watts.  As I gained more confidence in the system, I went back to my normal riding style.<br />
+<br />
+The quick-links broke because I was downshifting at WOT.<br />
+I now close the throttle while I downshift.  I still upshift at WOT, as dropping the chain onto smaller sprockets is much less stressful on the chain.<br />
+<br />
+The three flats were all on the same rear tire.  It should have been one flat, but I didn&#x27;t boot the tire, after the first flint put a big hole in the casing.  Of course, other stuff found their way into that hole.<br />
+After the third flat, I put in the boot, which I carry with me for just such flats...Duh!  The tire went 2000 more miles with no further problems.<br />
+<br />
+I fully expect this rig to run 5-10 years without major repairs...if I don&#x27;t get run over first.<br />
+<br />
+I want to say that Li Ping at Ping<br />
+Battery, Paul at<br />
+Emissions Free, and Justin Lemore of Grin Technologies, are all great guys to deal with.  They made a scary, first time venture into e-bikes a real pleasure.</td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/4524.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/4526.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=4525&title=Electric%20assist%20recumbent%20pedal%20bike">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/4525/4525a.jpg", "caption": "Left side view"}, {"src": "/img/4525/4525b.jpg", "caption": "Battery rack-back"}, {"src": "/img/4525/4525c.jpg", "caption": "elliptical 52T chainring"}, {"src": "/img/4525/4525d.jpg", "caption": "Battery rack-front"}, {"src": "/img/4525/4525e.jpg", "caption": "charged up"}, {"src": "/img/4525/4525f.jpg", "caption": "Opened motor"}, {"src": "/img/4525/4525g.jpg", "caption": "New battery rack"}];
+  var currentIdx = 0;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

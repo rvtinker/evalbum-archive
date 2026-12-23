@@ -1,0 +1,34 @@
+<!doctype html public "-//w3c//dtd html 4.0 transitional//en">
+<html>
+<head>
+   <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+   <meta name="Author" content="Mike Chancey">
+   <meta name="GENERATOR" content="Mozilla/4.8 [en] (Windows NT 5.0; U) [Netscape]">
+   <title>A Simple Two Color LED Battery Monitor</title>
+</head>
+<body text="#000099" bgcolor="#FFFFFF" link="#0000EE" vlink="#551A8B" alink="#FF0000">
+
+<center>&nbsp;<b><font size=+1>A Simple Two Color LED Battery Monitor</font></b>
+<br><b><font size=+1></font></b>&nbsp;<b><font size=+1></font></b>
+<p><img SRC="volt_led.gif" BORDER=2 height=167 width=352></center>
+
+<p>&nbsp;The key here is to use a red/green LED that comes in one package.
+At first we were fiddling with simple resistor ladders, but they were too
+boring and sensitive.
+<br>&nbsp;At 12.4 volts, the voltages across the diodes are a perfect zero
+since the current between R1-D1 matches R2-D2. Now when the voltage goes
+above 12.4, current starts to flow thru the diode on the green side. When
+the voltage hits 14.7, the green LED is lit and you know you're overcharging.&nbsp;
+Likewise, when the voltage rops below 12.4, current starts to flow "backwards"
+thru the red LED. When the voltage hits 10.9 volts, the red LED lights
+on, and you know you're running low.&nbsp; It's really a simple circuit,
+but very clever. Normally all lights are off, and you know things are good.
+When you see a flicker of red, your eye picks up on it fast and you know
+something's wrong (ie: batteries are going low). See one RED led without
+the two others, and you have a battery imbalance issue to address with
+a hard overcharge. Likewise if you see two greens and one dark while charging
+you know something's up there as well.
+<p>Chris Zach,
+<p>ASCII art by Lee Hart
+</body>
+</html>

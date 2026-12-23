@@ -1,0 +1,291 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>Paul\&#x27;s Steele Slammer</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/1695.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/1697.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>Steele Slammer</h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/1696/1696b.jpg" alt="" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption"></div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 08-24-2008</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/1696/1696a.jpg" alt="Rear drive wheel" title="Rear drive wheel" onclick="selectPhoto(0)" />
+<img src="/img/1696/1696b.jpg" alt="" title="" onclick="selectPhoto(1)" />
+<img src="/img/1696/1696c.jpg" alt="" title="" onclick="selectPhoto(2)" />
+<img src="/img/1696/1696d.jpg" alt="" title="" onclick="selectPhoto(3)" />
+<img src="/img/1696/1696e.jpg" alt="" title="" onclick="selectPhoto(4)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>Paul</td></tr>
+<tr><th>Owner's Other EV</th><td><a href="/886.html">Stealth Sprinter</a></td></tr>
+<tr><th>Location</th><td>Teesside, England United Kingdom <sup><a href="https://www.openstreetmap.org/#map=8/54.57/-1.18" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Vehicle</th><td>2008  Originally a frame similar to the Bladez series <br/>A steel frame stand-up scooter enhanced for high performance capability</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td>Unite Motor MY1020 750 Watt 36 Volt Permanent Magnet DC<br />Strong motor imported from USA (TNC Scooters). 2800RPM rated speed at 36Volts, however, motor has been over-volted to 48Volts using a new controller.<br />
+<br />
+I was considering upgrading the original 500 watt motor to a 1000W version, but the 750W My1020 is exactly the same size so no frame modifications would be required. The 1000W motor is half an inch longer.</td></tr>
+<tr><th>Drivetrain</th><td>MY1020 750 Watt motor with 13 tooth sprocket driving a 54 tooth sprocket on the rear wheel.</td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td> 48V Controller LB37<br />48V Controller LB37  from TNC Scooters capable of 50 Amp output. This is to replace the original 36V controller and to supply the new motor with 48 Volts.</td></tr>
+<tr><th>Batteries</th><td>40, 1.2 Volt,  Nickel-Metal Hydride<br />40 tabbed cells soldered into four 12V packs, then connected in series onboard the scooter. These Ni-Mh cells were chosen for their high capacity (14Ah per cell!), their ease of charging (with no memory effect) and their light weight. Total weight of 48V pack is less than 9kgs. This pack can run for almost twice as long at constant current output than an equivalent capacity lead acid pack due to the linear nature of SLA discharge.<br />
+<br />
+SPECIFICATIONS:<br />
+<br />
+Tenergy Ultra high capacity 14,000mAh. e.g. 14 Ah NiMH F size battery (Sometimes called Long D). The highest Capacity of NiMH cell in the market<br />
+1.2 V working voltage.<br />
+Standard discharging rate: 14Amp ( Recommended and warranted)<br />
+Highest Discharging rate for continuous running: 45Amp Max. Discharging capability for short time: 65Amp<br />
+Dimension: 33 mm Dia. x 91 mm H ( 1.3\&quot; Dx 3.5\&quot; H )<br />
+Weight: 246 g<br />
+Can be rapidly charged at 1 C (13A current) rate with auto cut off device, or standard charging at 1.2 A current for 12 Hrs.<br />
+Can be recharge from up to 1000 times at standard charging and discharging conditions.<br />
+Memory free operation means you can charge batteries without discharging.<br />
+<br />
+TOTAL: 0.672Kw/H</td></tr>
+<tr><th>System Voltage</th><td>48 Volts</td></tr>
+<tr><th>Charger</th><td> 2 UNIVERSAL SMART CHARGERS<br />Each charger charges up a 12V set of batteries at a time, at a rate of 1.8A.<br />
+Once finished, the chargers work on the remaining 2 sets of batteries. These batteries can handle a 1C charge current making it possible to upgrade in the future for a 1 hour charge-up system.</td></tr>
+<tr><th>Heater</th><td>er yeh</td></tr>
+<tr><th>Instrumentation</th><td>None yet. Might get an RC power meter or a bike cycle computer</td></tr>
+<tr><th>Top Speed</th><td>27 MPH <em>(43 KPH)</em><br />Top speed is between 25 and 30mph. The advantage over minibikes is the accessibility of this power. You should be able to maintain top speed for half an hour at least.</td></tr>
+<tr><th>Acceleration</th><td>Very good. Lots of power to play with and excellent current supply from batteries. Top speed in less than 10 seconds.</td></tr>
+<tr><th>Range</th><td>30 Miles <em>(48 Kilometers)</em><br />Ni-Mh batteries are so good that they can be taken far beyond the point where lead acid batteries are dead.</td></tr>
+<tr><th>EV Miles</th><td><table><tbody id="odo"><tr><th>Start:</th><td>0 Miles <em>(0 Kilometers)</em></td></tr><tr><th>Current:</th><td>0 Miles <em>(0 Kilometers)</em></td></tr><tr><th>Total:</th><td>0 Miles <em>(0 Kilometers)</em></td></tr></tbody></table></td></tr>
+<tr><th>Seating Capacity</th><td>1 to stand up. could pull 2 as long as 1 isnt a fatty. Could tie a rope on the back and pull a line of skaters. Toque is very impressive.</td></tr>
+<tr><th>Curb Weight</th><td>50 Pounds <em>(22 Kilograms)</em><br />Batteries less than 9Kgs....<br />
+This is the main issue with EVs, the battery weight. Li-ion seem the best at the moment, but if charged/discharged incorrectly they can explode. Ni-Mh cells are much easier and safer to use for a project like this. I would not reccomment lead acid. I have built a previous scooter with three 18Ah Lead acid batteries onboard. The weight wrecks performance!</td></tr>
+<tr><th>Tires</th><td>Minimoto racing pneumatic tyres. Very good and grippy. The rear valve is a nightmare 2 get at. Need to remove the wheel, chain and disk brake!</td></tr>
+<tr><th>Conversion Time</th><td>few months</td></tr>
+<tr><th>Additional Features</th><td>The scooter has disc brakes all around. Very strong cable controlled brakes on the front and rear wheels can stop the scooter dead! Also, they cut out the motor power to the wheel.<br />
+Rear wheel has free wheeling ability.<br />
+I bought the frame on ebay. The seller didn\&#x27;t promote the scooter very technically, so i ended up with a 500 watt 36V beast for 20 quid. The speed controller was included but I fit another 1 i had which brought it back to life. Then the modifications began.<br />
+This scooter could whoop minibike ass. 12V 12Ah lead acid batteries last for about 15 minutes before they\&#x27;re useless!<br />
+Scooter folds in half!</td></tr>
+<tr><td colspan="2" id="comments">There is no suspension so i can imagine riding this thing is gonna b scary and dangerous.<br />
+<br />
+When batts are charged each cell is 1.4V. So on full charge the motor is over volted from 36V rated to 56V!<br />
+<br />
+Video ....<br />
+<br />
+<a href="http://www.youtube.com/watch?v=NfzJDkJgDfI" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+Upgrade to an RC 2.8kW motor coming soon...</td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/1695.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/1697.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=1696&title=Steele%20Slammer">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/1696/1696a.jpg", "caption": "Rear drive wheel"}, {"src": "/img/1696/1696b.jpg", "caption": ""}, {"src": "/img/1696/1696c.jpg", "caption": ""}, {"src": "/img/1696/1696d.jpg", "caption": ""}, {"src": "/img/1696/1696e.jpg", "caption": ""}];
+  var currentIdx = 1;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

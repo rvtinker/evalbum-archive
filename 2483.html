@@ -1,0 +1,284 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>Joe Lorenzi&#x27;s Electric Lawn Tractor</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/2481.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/2484.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>Battery Powered LA115 Lawn Tractor<br /><em>&#8220;John Deere LA115 Lawn Tractor&#8221;</em></h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/2483/2483j.jpg" alt="New John Deere TY27379A Deep Cycle Batte" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption">New John Deere TY27379A Deep Cycle Batte</div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 07-27-2015</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/2483/2483a.jpg" alt="LA115 Lawn Tractor" title="LA115 Lawn Tractor" onclick="selectPhoto(0)" />
+<img src="/img/2483/2483b.jpg" alt="Batteries" title="Batteries" onclick="selectPhoto(1)" />
+<img src="/img/2483/2483c.jpg" alt="Etek Motor, Mars Controller and Deep Cyc" title="Etek Motor, Mars Controller and Deep Cyc" onclick="selectPhoto(2)" />
+<img src="/img/2483/2483d.jpg" alt="Etck Motor and Deep Cycle Batteries" title="Etck Motor and Deep Cycle Batteries" onclick="selectPhoto(3)" />
+<img src="/img/2483/2483e.jpg" alt="Solar Powered Trickle Charger" title="Solar Powered Trickle Charger" onclick="selectPhoto(4)" />
+<img src="/img/2483/2483f.jpg" alt="Solar Trickle Charger" title="Solar Trickle Charger" onclick="selectPhoto(5)" />
+<img src="/img/2483/2483g.jpg" alt="Etek Motor Mounting Plate" title="Etek Motor Mounting Plate" onclick="selectPhoto(6)" />
+<img src="/img/2483/2483h.jpg" alt="John Deere TY26877 4 Bank Battery Charge" title="John Deere TY26877 4 Bank Battery Charge" onclick="selectPhoto(7)" />
+<img src="/img/2483/2483i.jpg" alt="Etek Motor Placement" title="Etek Motor Placement" onclick="selectPhoto(8)" />
+<img src="/img/2483/2483j.jpg" alt="New John Deere TY27379A Deep Cycle Batte" title="New John Deere TY27379A Deep Cycle Batte" onclick="selectPhoto(9)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>Joe Lorenzi</td></tr>
+<tr><th>Owner's Other EV</th><td><a href="/3628.html"> Battery Powered 726E Snow Blower</a></td></tr>
+<tr><th>Location</th><td>Raleigh, North Carolina United States <sup><a href="https://www.openstreetmap.org/#map=8/35.7855/-78.6427" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Webpage</th><td><a href="http://www.youtube.com/watch?v=z83yjhf3yeg" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Vehicle</th><td>2010 John Deere Lawn Tractor <br/>4 new AGM deep cycle batteries<br />
+<br />
+I replaced the original wet cell batteries with four new John Deere TY27379A AGM Deep Cycle Batteries in May 2015.<br />
+<br />
+19 Horsepower Lawn Tractor</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td>  <br />Motenergy ME1004 Brush-Type DC Motor <a href="http://www.motenergy.com/me1004.html" target="_blank" rel="noopener">WebPage</a> I used this motor due in large part to the fact that its shaft (2-3/4 inch by 1 inch) matched the shaft on the original gas motor exactly so I could reuse the old pulley without having to modify it.  I even reused the bolt from the original gas engine.  The length and thread size matched exactly.<br />
+<br />
+Same physical mounting format as the brushed Etek Weight: 22 lb.<br />
+Shipping weight: 26 lb.<br />
+<a href="http://www.motenergy.com/me1004.html" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Drivetrain</th><td>Hydrostatic</td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td> Mars Fixed Speed Control ME0501<br />I used this controller because of its low cost and relative simplicity.  This is a simple on/off controller.  You can vary the speed but not on the go.  This works fine because I control the ground speed with the hydrostatic transmission and the mower deck blades should always be turning at a constant speed.<br />
+<br />
+This Motor Control is designed for 36 VDC battery systems. Provides 90 amps continuous, 140 amps peak. Output is 3.5 HP continuous, with constant speed independent of load and battery voltage. This is a fixed speed control with settings from 1500 to 2500 rpm in 100 rpm increments. True sine wave excitation from 3 hall cell input. The control is similar to the ME0502B control except the motor must be stopped (not rotating) for the control to start-up.</td></tr>
+<tr><th>Batteries</th><td>4 Exide John Deere TY27379A , 12.0 Volt,  Lead-Acid, AGM<br />Replaced the original wet cell deep cycle batteries with four new John Deere TY27379A AGM Deep Cycle Batteries in 2015.</td></tr>
+<tr><th>System Voltage</th><td>48 Volts</td></tr>
+<tr><th>Charger</th><td> TY26877<br />John Deere 4 bank battery charger.  Charges four 12v batteries at once.</td></tr>
+<tr><th>Heater</th><td>None</td></tr>
+<tr><th><a href="/dcdc.html">DC/DC Converter</a></th><td> <br />None</td></tr>
+<tr><th>Instrumentation</th><td>Hour Meter</td></tr>
+<tr><th>Top Speed</th><td>3 to 5 MPH</td></tr>
+<tr><th>Range</th><td>1/4 to 1/2 Acre</td></tr>
+<tr><th>Watt Hours/Mile</th><td>Not sure</td></tr>
+<tr><th>Seating Capacity</th><td>1 adult</td></tr>
+<tr><th>Curb Weight</th><td>750 Pounds <em>(340 Kilograms)</em></td></tr>
+<tr><th>Tires</th><td>4</td></tr>
+<tr><th>Conversion Time</th><td>I started thinking about this in January 2009.  It took about three months to locate and purchase the motor, controller, batteries, etc., a month to plan and test and about three full weekends to do the actual conversion.  I have tweaked it a lot since then including getting all of the safety interlocks working. Replacing the motor and removing the controller.</td></tr>
+<tr><th>Conversion Cost</th><td>I spent about $1,600 on the lawn tractor plus about $1,000 for the motor, controller and batteries. I took out about $750 worth of stuff including the gas engine, muffler and fuel tank.  I spent an additional $250 or so on “odds and ends”, mistakes and tools.</td></tr>
+<tr><th>Additional Features</th><td>See it in motion on YouTube. <a href="http://www.youtube.com/watch?v=z83yjhf3yeg" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><td colspan="2" id="comments">These pictures show the original 36v, three battery, controller setup.  I have since changed this to a 48v, four battery, no controller setup.<br />
+<br />
+I replaced the original wet cell deep cycle batteries with four new John Deere TY27379A AGM Deep Cycle Batteries in 2015.<br />
+<br />
+It is quiet and smooth.  It does not have the power or the runtime that the old gas version had but it cuts my yard.  Many thanks to Carl and Gary for their input on the electrical system.  See it in motion on YouTube. <a href="http://www.youtube.com/watch?v=z83yjhf3yeg" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+I am not trying to sell anything or suggesting that you try this on your own.  Electricity can cause serious injury or death.  The same goes for lawn tractors.  Never work on either without the proper expertise, tools and safety equipment.</td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/2481.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/2484.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=2483&title=Battery%20Powered%20LA115%20Lawn%20Tractor">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/2483/2483a.jpg", "caption": "LA115 Lawn Tractor"}, {"src": "/img/2483/2483b.jpg", "caption": "Batteries"}, {"src": "/img/2483/2483c.jpg", "caption": "Etek Motor, Mars Controller and Deep Cyc"}, {"src": "/img/2483/2483d.jpg", "caption": "Etck Motor and Deep Cycle Batteries"}, {"src": "/img/2483/2483e.jpg", "caption": "Solar Powered Trickle Charger"}, {"src": "/img/2483/2483f.jpg", "caption": "Solar Trickle Charger"}, {"src": "/img/2483/2483g.jpg", "caption": "Etek Motor Mounting Plate"}, {"src": "/img/2483/2483h.jpg", "caption": "John Deere TY26877 4 Bank Battery Charge"}, {"src": "/img/2483/2483i.jpg", "caption": "Etek Motor Placement"}, {"src": "/img/2483/2483j.jpg", "caption": "New John Deere TY27379A Deep Cycle Batte"}];
+  var currentIdx = 9;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

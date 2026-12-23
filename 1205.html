@@ -1,0 +1,313 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>Gabriel\&#x27;s Gokart</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/1204.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/1206.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>Gabrielsgokart<br /><em>&#8220;DRAG ME&#8221;</em></h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/1205/1205h.jpg" alt="Final setup" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption">Final setup</div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 09-30-2009</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/1205/1205a.jpg" alt="Back view" title="Back view" onclick="selectPhoto(0)" />
+<img src="/img/1205/1205b.jpg" alt="Half cut" title="Half cut" onclick="selectPhoto(1)" />
+<img src="/img/1205/1205c.jpg" alt="Babies on recharge" title="Babies on recharge" onclick="selectPhoto(2)" />
+<img src="/img/1205/1205d.jpg" alt="Allis chalmer" title="Allis chalmer" onclick="selectPhoto(3)" />
+<img src="/img/1205/1205e.jpg" alt="Go kart team" title="Go kart team" onclick="selectPhoto(4)" />
+<img src="/img/1205/1205f.jpg" alt="Monster controller" title="Monster controller" onclick="selectPhoto(5)" />
+<img src="/img/1205/1205g.jpg" alt="Thank\&#x27;s Dewalt" title="Thank\&#x27;s Dewalt" onclick="selectPhoto(6)" />
+<img src="/img/1205/1205h.jpg" alt="Final setup" title="Final setup" onclick="selectPhoto(7)" />
+<img src="/img/1205/1205i.jpg" alt="Red button" title="Red button" onclick="selectPhoto(8)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>Gabriel &amp; Alex</td></tr>
+<tr><th>Location</th><td>Montreal, Quebec Canada <sup><a href="https://www.openstreetmap.org/#map=8/45.5123/-73.5544" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Webpage</th><td><a href="http://www.youtube.com/watch?v=YxUlJjjREZE&amp;feature=channel_page" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Vehicle</th><td> Go-kart <br/>Built from a Go-Kart frame I had for gift</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td> Hydraulic pump 5000lbs forklift motor Series Wound DC<br />6.7 inches diameter<br />
+14 inches lenght<br />
+<br />
+100can$</td></tr>
+<tr><th>Drivetrain</th><td>Sprocket, 1:2 Ratio- front14,rear-28<br />
+The first belt has torn apart du to high torque.<br />
+New one is made with Kevlar.<br />
+Kevlar strap has torn apart<br />
+New drivetrain is sprocket and chain no60</td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td><a href="http://www.cafeelectric.com/">Cafe Electric</a> Z1K-HV 300v 1000amps<br />This is a powerfull controller for the price and light weight.<br />
+Limited to 100v 850amps</td></tr>
+<tr><th>Batteries</th><td>400 A123 Systems ANR26650M1, 3.3 Volt,  Lithium-Ion<br />Custom made battery pack 20s 10p in each box 140v 23ah weight 70 pounds for 400 cells</td></tr>
+<tr><th>System Voltage</th><td>133 Volts</td></tr>
+<tr><th>Charger</th><td>Dewalt DC9000<br />4 Stock Dewalt chargers for battery management: 10 hours charging<br />
+<br />
+Custom charger for 15 min fast charging</td></tr>
+<tr><th>Heater</th><td>Disk brake<br />
+4/0 gage wire become warm between motor and controller</td></tr>
+<tr><th><a href="/dcdc.html">DC/DC Converter</a></th><td> A123 system<br />Cpu power supply 130vdc to 14vdc</td></tr>
+<tr><th>Instrumentation</th><td>Tach to measure amps with zilla</td></tr>
+<tr><th>Top Speed</th><td>100 MPH <em>(160 KPH)</em><br />Test a 1/4 mile</td></tr>
+<tr><th>Acceleration</th><td>Very fast! The acceleration is much bigger than I expected. This is a donuts machine.<br />
+0-60 less than 4 sec (tested)<br />
+Standing 1/4 mile 99.58mph @ 12.32s</td></tr>
+<tr><th>Range</th><td>About 30 mins racing</td></tr>
+<tr><th>Seating Capacity</th><td>1 shaking adult</td></tr>
+<tr><th>Curb Weight</th><td>400 Pounds <em>(181 Kilograms)</em><br />without driver</td></tr>
+<tr><th>Tires</th><td>Racing slik</td></tr>
+<tr><th>Conversion Time</th><td>2 years part time</td></tr>
+<tr><th>Conversion Cost</th><td>Gift damaged go-kart frame<br />
+200can$ frame pieces and reparation<br />
+3400can$ controller<br />
+4200can$ for 400 M1 cell<br />
+100can Allis chalmer 6.7 inches motor about 9k$ for the whole project</td></tr>
+<tr><th>Additional Features</th><td>With Lithium-ion batteries, we will be abble to try it on a race track.<br />
+<br />
+When the others batteries packs will be assembled.<br />
+We\&#x27;ll try it with 400 M1 cell at 144v 1000amps with my brother\&#x27;s zilla controller. (It\&#x27;s already done)<br />
+<br />
+June 26 Try at the Napierville dragway with new gearing and 850 amps<br />
+<br />
+E.T. 12.32 @ 99.5 mph<br />
+TTTOOOOOO FFUUNNNN</td></tr>
+<tr><td colspan="2" id="comments">7 September 2007<br />
+<br />
+Try the go-kart on streets at 11h30 in the night.<br />
+The motor broke 10 min later. I think that this is the same problem as neurotikart. I will rebuild this motor and try again.<br />
+<br />
+28 Fév 2008<br />
+<br />
+Trying new A123 systems battery pack this weekend.<br />
+<br />
+24 june 2008<br />
+Replace the perm motor for a huge serie-wound forklift motor The perm motor has been rebuilt 6 times.<br />
+We have too much power for a such small motor.<br />
+<br />
+20 july 2008<br />
+The kevlar strap torn apart after 5 min riding.  : (((( We have to use sproket<br />
+<br />
+Oct 2008<br />
+Forklift motor blown at 140v and 900amps during 6sec (ouch!!!!)<br />
+This is primary a drag racing go kart built for fun and express passion 4 hi performance electric vehicule<br />
+<br />
+April 2009<br />
+New run with new motor and improved assembly quality of cell.Really happy with this set-up.Completely insane.<br />
+<a href="http://www.youtube.com/watch?v=YxUlJjjREZE&amp;feature=channel_page" target="_blank" rel="noopener">WebPage</a></td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/1204.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/1206.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=1205&title=Gabrielsgokart">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/1205/1205a.jpg", "caption": "Back view"}, {"src": "/img/1205/1205b.jpg", "caption": "Half cut"}, {"src": "/img/1205/1205c.jpg", "caption": "Babies on recharge"}, {"src": "/img/1205/1205d.jpg", "caption": "Allis chalmer"}, {"src": "/img/1205/1205e.jpg", "caption": "Go kart team"}, {"src": "/img/1205/1205f.jpg", "caption": "Monster controller"}, {"src": "/img/1205/1205g.jpg", "caption": "Thank\\'s Dewalt"}, {"src": "/img/1205/1205h.jpg", "caption": "Final setup"}, {"src": "/img/1205/1205i.jpg", "caption": "Red button"}];
+  var currentIdx = 7;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

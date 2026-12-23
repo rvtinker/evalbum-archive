@@ -1,0 +1,408 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>Kraig&#x27;s Schultz Engineering Delta-11</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/3847.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/3849.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>Schultz Engineering Delta-11<br /><em>&#8220;Delta-11&#8221;</em></h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/3848/3848j.jpg" alt="Trailer and Cargo Bike Options" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption">Trailer and Cargo Bike Options</div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 02-11-2018</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/3848/3848a.jpg" alt="Delta-11 Bobber" title="Delta-11 Bobber" onclick="selectPhoto(0)" />
+<img src="/img/3848/3848b.jpg" alt="Plots Range vs. KW and estimated range a" title="Plots Range vs. KW and estimated range a" onclick="selectPhoto(1)" />
+<img src="/img/3848/3848c.jpg" alt="Chargers Mounted on Board 2" title="Chargers Mounted on Board 2" onclick="selectPhoto(2)" />
+<img src="/img/3848/3848d.jpg" alt="Lower Riding Position" title="Lower Riding Position" onclick="selectPhoto(3)" />
+<img src="/img/3848/3848e.jpg" alt="Velocity Vs. Watt Hours Per Mile Scatter" title="Velocity Vs. Watt Hours Per Mile Scatter" onclick="selectPhoto(4)" />
+<img src="/img/3848/3848f.jpg" alt="Charger Setup" title="Charger Setup" onclick="selectPhoto(5)" />
+<img src="/img/3848/3848g.jpg" alt="Upper Riding Position" title="Upper Riding Position" onclick="selectPhoto(6)" />
+<img src="/img/3848/3848h.jpg" alt="Delta-11 Streamliner" title="Delta-11 Streamliner" onclick="selectPhoto(7)" />
+<img src="/img/3848/3848i.jpg" alt="2012 Riding Season Wh/Mile" title="2012 Riding Season Wh/Mile" onclick="selectPhoto(8)" />
+<img src="/img/3848/3848j.jpg" alt="Trailer and Cargo Bike Options" title="Trailer and Cargo Bike Options" onclick="selectPhoto(9)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>Kraig Schultz</td></tr>
+<tr><th>Owner's Other EVs</th><td><a href="/1170.html">1975 Honda CB-125S</a><br /><a href="/1378.html">Human-Electric Hybrid</a><br /><a href="/1379.html">Sail Trike</a><br /><a href="/2067.html">2008 Custom BugE</a><br /><a href="/3066.html">Tilting Delta Trike</a><br /><a href="/4526.html">Motorized Mtn Bike 2 - Schwinn</a><br /><a href="/4527.html">Motorized Mtn Bike 1 - Hummer</a><br /><a href="/4665.html">1987 Kann Linear LWB</a><br /><a href="/4920.html">1990 Ford Festiva</a><br /><a href="/5345.html">2015 Nissan Leaf SV</a></td></tr>
+<tr><th>Location</th><td>Grand Haven, Michigan United States <sup><a href="https://www.openstreetmap.org/#map=8/43.0622/-86.2283" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Webpage</th><td><a href="http://www.schultzengineering.us/delta-11.htm" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Vehicle</th><td>2011  Delta-11 <br/>Proto-type, 2 Wheeled, Electric Motorcycle</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td>EnerTrac 604 Hi Speed Winding Brushless DC<br />30kW HUB Motor - I highly recommend.  This is a nice motor.</td></tr>
+<tr><th>Drivetrain</th><td>Enertrac Hub Motor</td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td><a href="http://www.Kellycontroller.com/">Kelly</a> KHB12401<br />Controller #3: July 2015 Kelly KHB12401,24- 120V,400A,Opto BLDC Controller/With Regen.<br />
+Set at 150A maximum (16kW to protect against my EGO). Installed at 12,900 miles on<br />
+Odometer.<br />
+<br />
+Controller #2:  After 9,000 miles Kelly KBL09401B burned out in July 2015 after applied too much voltage from new Chevy Volt<br />
+Battieres.  Specs were:  Waterproof, 400A, 24- 96V - Set at 120 amp max. to protect batteries<br />
+<br />
+Controller #1:  Kelly KBL12271, 24-120V, 270A, Burned out by riding it over two &quot;5 mile hills&quot; in a row after 3,900 miles in the bike.<br />
+Was programmed at 120A Max.</td></tr>
+<tr><th>Batteries</th><td>28  Chevy Volt, 4.05 Volt,  Lithium-Ion<br />www.schultzengineering.us/delta-11-<br />
+12.htm<br />
+<br />
+Chevy Volt Batteries custom reconfigured to have 28 Cells (100V-112V operating range).<br />
+<br />
+Carry 1 or 2 45AH packs of 106V Nominal.<br />
+<br />
+Original Batteries were Enginer Real-Force:<br />
+a7.6 kw-hr.  80 amp hour @ 96 volt<br />
+<br />
+Recommended 1C discharge max.  But, I programmed controller to take 1.5C (12kW) max and batteries have been taking it OK.<br />
+<br />
+I recharge normally at .2C, but sometimes at .4C.<br />
+<br />
+In practice, I&#x27;ve never taken more than 5.2 kw-hour out of it during ride.  That is to say, that is all this pack has ever been capable of giving in this application.</td></tr>
+<tr><th>System Voltage</th><td>112 Volts</td></tr>
+<tr><th>Charger</th><td> Enginer<br />(4) Four, 15 Amp, 55 Volt Chargers<br />
+<br />
+Recharge rate is 38 miles per hour (when ridden at commuter speeds).<br />
+<br />
+Recharge time is typically 1:15.  Can recharge at J1772, any four 120VAC outlets, RV30 and<br />
+RV50 outlets.<br />
+<br />
+2 of my chargers are 110/220 so I can charge at chargepoints with those.<br />
+<br />
+2 of my chargers are 110 only, so I have to find chargepoints that have level 1 and Level<br />
+2 to take advantage of faster charging.<br />
+<br />
+Sometimes will charge using two Chargepoint stations.  I&#x27;ll plug into the J1772 with two of my chargers at Level 2.  Then plug into<br />
+Level 1 outlet on one Chargepoint, and a Level 1 outlet on the second Chargepoint station.<br />
+<br />
+For 110V charging I either plug into a different circuit outlet for each charger (each charger draws 10A at 110V).<br />
+<br />
+At home, I&#x27;ve rigged an RV50 Plug that has a pigtail with 4 110V outlets coming out of it so it&#x27;s easy to run all four chargers at once.<br />
+<br />
+I have each charger on a timer so that I can drop out 2 of the chargers early and not come in hard and fast to top off the batteries.<br />
+<br />
+Note:  Fast charging does seem to put the batteries out of balance much more quickly than slow charging.  Normally, I only have to balance my batteries once per 3,000 miles.</td></tr>
+<tr><th>Heater</th><td>Only ride when above 32 degrees F (to avoid <br />
+ice), so with warm clothing it is fine.  <br />
+Bodywork keeps you out of the wind.</td></tr>
+<tr><th><a href="/dcdc.html">DC/DC Converter</a></th><td>Sevcon <br />48 Volt -&gt; 12Volt. Tapped from 1/2 of battery pack</td></tr>
+<tr><th>Instrumentation</th><td>Cycle Analyst - I Love it!<br />
+Volt, Amp Meter, Voltage logging with <br />
+Enginer BMS, Cell Log 8s<br />
+<br />
+KillAWatt EZ meters used for monitoring FROM <br />
+THE WALL recharge energy<br />
+<br />
+Also, get data from Chargepoint Charge <br />
+stations when charge there. </td></tr>
+<tr><th>Top Speed</th><td>74 MPH <em>(119 KPH)</em><br />On Flat road, no wind, with front fairing on, black max toolbox on rear, 76 deg. F.</td></tr>
+<tr><th>Acceleration</th><td>Good at 12kW setting.  Keeps up with commuter <br />
+traffic acceleration.<br />
+</td></tr>
+<tr><th>Range</th><td>60 Miles <em>(96 Kilometers)</em><br />60+ miles at 55mph<br />
+100+ miles at 35mph<br />
+<br />
+My average trip distance is 39.5 miles.<br />
+<br />
+See power to speed chart for more information on energy usage.</td></tr>
+<tr><th>Watt Hours/Mile</th><td>99 Wh/Mile <br />Cycle Analyst:<br />
+57 WH/Mile @ 35 mph (100 mile ride)<br />
+80 WH/Mile @ 45-50 mph (55 mile ride)<br />
+<br />
+96 Wh/Mile Average from the wall for first 12,000 miles.<br />
+<br />
+From the wall, Fuel Log for Lifetime:<br />
+www.ecomodder.com/forum/em-fuel-log.php?<br />
+vehicleid=6947<br />
+<br />
+Kill-A-Watt EZ FROM THE WALL:<br />
+100 WH/Mile Average FROM WALL for 3,200 miles ridden in 2012 at normal commuting speeds and acceleration.<br />
+Average Trip distance = 41 miles, Average Trip Speed = 38 mph<br />
+<br />
+85 WH/Mile overall average for 1,975 miles ridden in 2011 season with nose on.  Average trip distance 39.5 miles.<br />
+<br />
+FROM THE WALL Determined by dividing watts used to charge with Kill-A-Watt meter divided by miles traveled.</td></tr>
+<tr><th>EV Miles</th><td><table><tbody id="odo"><tr><th>Start:</th><td>0 Miles <em>(0 Kilometers)</em></td></tr><tr><th>Current:</th><td>21,240 Miles <em>(34,175 Kilometers)</em></td></tr><tr><th>Total:</th><td>21,240 Miles <em>(34,175 Kilometers)</em></td></tr></tbody></table></td></tr>
+<tr><th>Seating Capacity</th><td>1 or 2 based on optional body work.</td></tr>
+<tr><th>Curb Weight</th><td>490 Pounds <em>(222 Kilograms)</em><br />200lbs just in batteries!</td></tr>
+<tr><th>Tires</th><td>Dunlop<br />
+<br />
+Ninja Front Wheel 16&quot; tire<br />
+<br />
+Enertrac Rear Wheel - 18&quot; tire</td></tr>
+<tr><th>Conversion Time</th><td>2 months design<br />
+2 months build</td></tr>
+<tr><th>Conversion Cost</th><td>Original Build $10K<br />
+Mod&#x27;s in 2012 +$2K<br />
+2015: Chevy Volt Battery pack $2300 for 16kWH, only use 9kWH.  New controller $1,000.</td></tr>
+<tr><th>Additional Features</th><td>Designed to be built without any welding.  Frame is waterjet flat stock and machined billet aluminum.  Center frame completely bolted together.  Ninja 250 front forks, Yamaha<br />
+Seca2 Rear shock and swing arm.<br />
+<br />
+2-position seating improves comfort and aerodynamics.<br />
+<br />
+Can charge from 110VAC, RV30, RV50, J1772.<br />
+<br />
+Designed to accept full aerodynamic body.<br />
+<br />
+Modular design.  Can be Bobber, Street fighter, streamliner or conventional 2 person motorcycle via bolt ons.</td></tr>
+<tr><td colspan="2" id="comments">Video in Action:  <a href="http://www.youtube.com/watch?v=5lMOS-Gr03A" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+Fuel Log for Lifetime:<br />
+<a href="http://ecomodder.com/forum/em-fuel-log.php?vehicleid=6947" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+I highly recommend Enertrac for their powerful hub motor and excellent service.<br />
+<br />
+7-27-11:  Updated max. speed, miles ridden, range and pictures.<br />
+<br />
+8-9-11: Updated max. speed, miles ridden, range.<br />
+<br />
+8-13-11:  Updated miles ridden, weight<br />
+<br />
+8-18-11: Updated miles ridden, max speed, Accel., range, watt/hrs per mile, cost, removed chart from pictures<br />
+<br />
+9-1-11:  Add data chart showing trip miles, KW-Hrs used, etc. and update total ridden to date.<br />
+<br />
+October 6, 2011:  Update mile ridden.<br />
+<br />
+October 16, 2011:  End of riding season updated miles ridden and average range and Watt hr per mile.<br />
+<br />
+May 9, 2012:  Added charts to images of KW vs. Velocity and Range vs. Velocity, added Cycle Analyst to<br />
+Instrumentation.<br />
+<br />
+August 30, 2012:  Updated total miles.  Bike now has single speed Enertrac motor.  Averages 99 Wh/Mile from wall for normal commuting in 55mph zones.<br />
+<br />
+November 3, 2012:  Updated Total Miles, Controller and motor updates, Charts and Pictures with 2012 riding season data.<br />
+<br />
+Updates in 2012 included:  Added Cycle Analyst, Upgraded to 400A controller (from 270A), Single speed hub motor installed, upgraded suspension and steering to raise bike, mounted chargers on board, hooked up BMS units to automatically shut down charging.<br />
+<br />
+6-13-13 Update:  Updated Odometer.  I turned over 7,000 miles total so far last weekend.  I love the bike.<br />
+<br />
+7/23/13:  Updated miles ridden.  Charger information.<br />
+<br />
+9-2-2013:  Updated Miles ridden, 9002 so far.<br />
+<br />
+12-27-2014:  Updated Miles Ridden, 12,300 so far.<br />
+<br />
+9-4-15:  Updated miles ridden to 14,800.  Notes on Chevy Volt Batteries.  <a href="http://www.schultzengineering.us/delta-11-12.htm" target="_blank" rel="noopener">WebPage</a><br />
+<br />
+11-3-15:  Updated miles ridden to 16,082  Added picture of bike with trailer and cargo racking added in summer of 2015.<br />
+<br />
+9-3-16: Updated miles ridden to 17,500.<br />
+<br />
+10-18-16:  Updated total miles ridden to 18,737 1-14-18:  UPdated total miles ridden to 21,240<br />
+<br />
+2-11-18:  Updated controller history</td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/3847.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/3849.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=3848&title=Schultz%20Engineering%20Delta-11">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/3848/3848a.jpg", "caption": "Delta-11 Bobber"}, {"src": "/img/3848/3848b.jpg", "caption": "Plots Range vs. KW and estimated range a"}, {"src": "/img/3848/3848c.jpg", "caption": "Chargers Mounted on Board 2"}, {"src": "/img/3848/3848d.jpg", "caption": "Lower Riding Position"}, {"src": "/img/3848/3848e.jpg", "caption": "Velocity Vs. Watt Hours Per Mile Scatter"}, {"src": "/img/3848/3848f.jpg", "caption": "Charger Setup"}, {"src": "/img/3848/3848g.jpg", "caption": "Upper Riding Position"}, {"src": "/img/3848/3848h.jpg", "caption": "Delta-11 Streamliner"}, {"src": "/img/3848/3848i.jpg", "caption": "2012 Riding Season Wh/Mile"}, {"src": "/img/3848/3848j.jpg", "caption": "Trailer and Cargo Bike Options"}];
+  var currentIdx = 9;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

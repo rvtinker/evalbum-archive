@@ -1,0 +1,408 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>David&#x27;s 2011 SSR E-Bike</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/5072.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/5074.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>2009 SSR E-Bike<br /><em>&#8220;Luck-E&#8221;</em></h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/5073/5073b.jpg" alt="Luck-E" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption">Luck-E</div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 05-19-2016</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/5073/5073a.jpg" alt="Front View" title="Front View" onclick="selectPhoto(0)" />
+<img src="/img/5073/5073b.jpg" alt="Luck-E" title="Luck-E" onclick="selectPhoto(1)" />
+<img src="/img/5073/5073c.jpg" alt="Rear View" title="Rear View" onclick="selectPhoto(2)" />
+<img src="/img/5073/5073d.jpg" alt="500Watt Motor" title="500Watt Motor" onclick="selectPhoto(3)" />
+<img src="/img/5073/5073e.jpg" alt="Instruments" title="Instruments" onclick="selectPhoto(4)" />
+<img src="/img/5073/5073f.jpg" alt="Cargo Space" title="Cargo Space" onclick="selectPhoto(5)" />
+<img src="/img/5073/5073g.jpg" alt="SSR" title="SSR" onclick="selectPhoto(6)" />
+<img src="/img/5073/5073h.jpg" alt="Boost Cable" title="Boost Cable" onclick="selectPhoto(7)" />
+<img src="/img/5073/5073i.jpg" alt="Boost Cable in Action" title="Boost Cable in Action" onclick="selectPhoto(8)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>David Bramhall</td></tr>
+<tr><th>Owner's Other EV</th><td><a href="/5056.html">2011 TDR 1572 (E-Bike)</a></td></tr>
+<tr><th>Location</th><td>Hamilton, Ontario Canada <sup><a href="https://www.openstreetmap.org/#map=8/43.25/-79.8667" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Vehicle</th><td>2009  SSR Run <br/>NOTE = This page is very messy due to quick additions to the page. I will eventually tidy it.<br />
+---<br />
+Probably one of the fanciest E-bikes I have ever seen. Couldn&#x27;t pass up the deal. For $650 I got the bike in mint condition with the possibly? original 6?<br />
+year old batteries plus a 2 year old pack that is almost like new besides one dud. It also came with an extra charger and a good quality motorcycle helmet.<br />
+For a 6 year old bike, it doesn&#x27;t seem like it has aged one bit. No rust on the frame either.<br />
+<br />
+(Purchased on June 5, 2015)</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td> 500Watt Brushless DC<br />Unlabeled motor.<br />
+350/500Watt support. Gets hot too easily up hills.</td></tr>
+<tr><th>Drivetrain</th><td>hub-motor</td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td> <br />Unlabelled feeling of the torque I am estimating a 25Amp controller. Modded to about 29Amps<br />
+<br />
+16Mosfet Controller (4Mosfets per phase)<br />
+(120N06N Mosfets)<br />
+Pre-Charge Caps<br />
+2x 63volt 470Microfarad<br />
++<br />
+63Volt 1000Microfarad<br />
+<br />
+E-Bike tester claims that it&#x27;s a 60degree phase controller.</td></tr>
+<tr><th>Batteries</th><td>5  Mixed, 12.0 Volt,  Lead-Acid, AGM<br />March 2016 - 60Volt/20Amps - 1.2KWh<br />
+-----------------------------------<br />
+Upgraded bike to support a hybrid voltage.<br />
+Can run on the stock 48Volt setup, but with an added plug-in I made up, the bike can run on 60Volts resulting in a higher top speed.<br />
+Still using the old batteries in the mix.<br />
+<br />
+3 Yimatzu (6-DZM-20) - 3Yr. Age<br />
++<br />
+1 Universal Batteries (UB12220) - 5Yr. Age?<br />
++<br />
+1 Changxing Chisen (6-DZM-20) - 5Yr. Age =============================================<br />
+Summer 2015 - 48Volt/20Amps - 0.96KWh<br />
+------------------------------------- 3 Yimatzu (6-DZM-20)<br />
++<br />
+1 Universal Batteries (UB12220)<br />
+<br />
+Although I was given 4 newer Yimatzu batteries, one was shorted so I had to mix the best leftover one from the old pack to compensate.<br />
+<br />
+Didn&#x27;t use the batteries from my old Ebike because they were shot.<br />
+<br />
+The Yimatzu&#x27;s were 2 Year&#x27;s old at time of purchase and the UB was at least over 4 Year&#x27;s old.</td></tr>
+<tr><th>System Voltage</th><td>60 Volts</td></tr>
+<tr><th>Charger</th><td> Chinese<br />60Volt Chinese Charger<br />
+<br />
+Charge Rate: 2.5Amps<br />
+Charge Time: 8Hours<br />
+<br />
+Old Stock Charger:<br />
+48Volt EA-H-48 Charger.<br />
+<br />
+Charge Rate: 3Amps<br />
+Charge Time: &lt;7Hours</td></tr>
+<tr><th>Heater</th><td>Thick Clothes/Gear</td></tr>
+<tr><th>Instrumentation</th><td>Analog Speedometer<br />
+Analog Battery Gauge<br />
+<br />
+*Adding voltmeter soon for 60Volt setup as the battery gauge and motor controller can no longer determine low battery*</td></tr>
+<tr><th>Top Speed</th><td>26 MPH <em>(41 KPH)</em><br />Have hit a top-speed of 42km/h on the flats, although it ideally sticks around 40km/h after putting in some range.<br />
+<br />
+Can still disconnect the 5th battery and revert to 48Volts at anytime if I am more concerned about range.<br />
+<br />
+*Downhill &amp; Uphill Test Pending*</td></tr>
+<tr><th>Acceleration</th><td>60Volt tests<br />
+------------<br />
+STOCK RATINGS<br />
+0-32km/h (20mph) @7Secs<br />
+0-40km/h (25mph) @13Secs<br />
+SHUNT MOD RATINGS<br />
+0-32km/h (20mph) @5.84Secs<br />
+0-40km/h (25mph) @10.54Secs<br />
+(Used a stopwatch)<br />
+<br />
+Can&#x27;t quite keep up with traffic from a stop, but <br />
+it&#x27;s enough.<br />
+<br />
+Capable of climbing the Jolley Cut without pedals. That&#x27;s a 20 - 25 degree incline. Not recommended due to motor heat...</td></tr>
+<tr><th>Range</th><td>16 Miles <em>(25 Kilometers)</em><br />March 2016 60v (Boost Battery) (20-25% Lifespan)<br />
+- 9.32Mi(15km)Tested<br />
+<br />
+The boost battery hits 30% SOC after 15km. The bike then drops down to stock voltage. Although I do unplug the fifth battery so it doesn&#x27;t run down the other batteries. I forgot about this the one day and had to walk it home.<br />
+<br />
+I would also suggest not leaving good batteries mixed with bad batteries to sit overnight. They take away the good battery charge and then when you leave in the morning, you have an unexpected loss of range.<br />
+<br />
+---------------------------------------------<br />
+<br />
+March 2016 48v (47% Lifespan)<br />
+- 16Mi(26km)Tested + 2-3km limp mode @20km/h<br />
+<br />
+Estimated acceleration of battery pack death due to mixed batteries, especially the very old UB battery. It was also only 8DegC out when in the summer it&#x27;s over 20.<br />
+<br />
+---------------------------------------------<br />
+<br />
+Summer 2015 48v(80% Lifespan Remain)<br />
+- 28Mi(45km)Est./19Mi(30km)Tested<br />
+<br />
+=============================================<br />
+<br />
+I put about 100cycles on the batteries a year.<br />
+Lead-acids usually take about 300 before losing original capacity.<br />
+<br />
+For lifespan, I plan to keep the batteries above 50% at all times except when absolutely necessary.<br />
+<br />
+Note: After calculating the light draw, even with an incandescent taillight, it only makes 1-2km of range difference with them off.</td></tr>
+<tr><th>Watt Hours/Mile</th><td>31 Wh/Mile <br />(50Whr/Km)<br />
+Rating from current battery pack condition. e.g. using aprx 1/3 of 1.2KWh pack at 8km.<br />
+<br />
+These numbers should be halved with brand new batteries. (Double the efficiency).<br />
+<br />
+This is based on a lot of stop and go during the day and in subdivisions with stop signs.<br />
+<br />
+Additional Specs (Worn batteries can vary)<br />
+13.33Miles/Kwh<br />
+449MPGe?</td></tr>
+<tr><th>EV Miles</th><td><table><tbody id="odo"><tr><th>Start:</th><td>0 Miles <em>(0 Kilometers)</em></td></tr><tr><th>Current:</th><td>436 Miles <em>(701 Kilometers)</em></td></tr><tr><th>Total:</th><td>436 Miles <em>(701 Kilometers)</em></td></tr><tr><th>&nbsp;</th><td><div class="note"> &nbsp; &nbsp; As of 5/19/2016</div></td></tr></tbody></table></td></tr>
+<tr><th>Seating Capacity</th><td>2 adults</td></tr>
+<tr><th>Curb Weight</th><td>Soon to be calculated with a scale...somehow I can lift each end of the bike at a time when batteries removed. Feels as if it is 40pounds on each side...<br />
+<br />
+Battery Weight<br />
+48Volt = 62 pounds<br />
+60Volt = 78 pounds</td></tr>
+<tr><th>Tires</th><td>Cheng Shin Tire - e BIKE PRO (Front and Back)<br />
+16 x 3.0<br />
+35psi - 45psi<br />
+<br />
+Filled to 46psi</td></tr>
+<tr><th>Conversion Time</th><td>3.5Hours<br />
+<br />
+3Hours - Ride testing all of my spare batteries for the best pack.<br />
+<br />
+20min - Taking apart the dashboard so I could calibrate the overconfident speedometer with a<br />
+GPS.<br />
+<br />
+10min - Simple maintenance. Oiled chain, filled tires.</td></tr>
+<tr><th>Conversion Cost</th><td>Summer 2015<br />
+-----------<br />
+Factory Built Electric.<br />
+Payed $650 for everything.</td></tr>
+<tr><th>Additional Features</th><td>Factory alarm - E209-LB15W (125db)<br />
+Factory sticker-bombing.<br />
+*Will install LED strip for extra visibility to other drivers - early 2016*<br />
+*May add a &quot;Real&quot; headlight for proper visibility in darker areas - Undecided*</td></tr>
+<tr><td colspan="2" id="comments">EV Miles Explanation: Even with no odometer, I estimated my average commuting around town via Google Maps. I just re-look or plan ahead my route and make sure to add it to my mileage after the ride, or write it down for later.<br />
+<br />
+Things Done:<br />
+- Did a simple shunt mod. Squeezed the shunts together and added a spot of solder to keep the two shunts touching. Showed a 15-19% gain in acceleration, most improvement notable at top-end. Still has room for more. No fuse upgrade was necessary. Only added about 4Amps. (March 16, 2016)<br />
+<br />
+- Made a boost pack. Re-using the wires connecting to the broken winter disconnect switch, I wired in a female 120outlet to act as a disconnect terminator as well as a way to add another 12volt battery in series. Bike is now 60Volts and can exceed 40km/h. See photos. (March 7-8, 2016)<br />
+<br />
+- Found the VIN number and verified the year. Turns out it was manufactured in 2009, not 2011. It also told me that I own the 25th bike made, so I am assuming the company didn&#x27;t sell that many, so it may be somewhat rare. (July 21, 2015)<br />
+<br />
+- Fixed brakes by adjusting the sensitivity and re-calibrating the regen-braking. Much better and safer now. (July 12, 2015)<br />
+<br />
+- Re-calibrated speedometer to read correctly. It now matches the GPS. (June 7, 2015)<br />
+<br />
+List of things to do:<br />
+<br />
+-Replace the two older batteries or buy a new good set of five.<br />
+- Change signal lights and taillights with LEDs for reduced battery drain.<br />
+- Range Pack/Reserve Pack! (NiMH/Lead in series plugs into charge port)<br />
+- Add cooling fins to motor...somehow, or vent holes. On a hot day, the motor is generally warm but if you go up the Jolley Cut, it gets hot enough to burn you and I don&#x27;t want to destroy the motor.<br />
+<br />
+After I am finished everything I wish to do with this bike a may buy another one for more fun. They are affordable enough to come by used.</td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/5072.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/5074.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=5073&title=2009%20SSR%20E-Bike">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/5073/5073a.jpg", "caption": "Front View"}, {"src": "/img/5073/5073b.jpg", "caption": "Luck-E"}, {"src": "/img/5073/5073c.jpg", "caption": "Rear View"}, {"src": "/img/5073/5073d.jpg", "caption": "500Watt Motor"}, {"src": "/img/5073/5073e.jpg", "caption": "Instruments"}, {"src": "/img/5073/5073f.jpg", "caption": "Cargo Space"}, {"src": "/img/5073/5073g.jpg", "caption": "SSR"}, {"src": "/img/5073/5073h.jpg", "caption": "Boost Cable"}, {"src": "/img/5073/5073i.jpg", "caption": "Boost Cable in Action"}];
+  var currentIdx = 1;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,656 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <!--<base href="http://www.austinev.org/evalbum/" />-->
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <link rel="alternate" type="application/rss+xml" title="RSS" href="/latest/rss" />
+   <meta name="Author" content="Mike Chancey" />
+   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   
+   <title>EVAlbum: Search Results</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body >
+
+<div id="frame" >
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"></div>
+ <div class="next"></div>
+ <div class="spacer"></div>
+ <h1>EVs Across the World</h1>
+</div>
+
+<div id="listBody">
+  <div class="listings"><h3>Vietnam</h3><p>
+  <a href="/geo/Ho%20Chi%20Minh%20City%20Metropolitan%20Area.html">Ho Chi Minh City Metropolitan Area<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Uruguay</h3><p>
+  <a href="/geo/Montevideo.html">Montevideo<sup>6</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>United States</h3><p>
+  <a href="/geo/Alabama.html">Alabama<sup>13</sup></a>
+  <a href="/geo/Alaska.html">Alaska<sup>13</sup></a>
+  <a href="/geo/Arizona.html">Arizona<sup>99</sup></a>
+  <a href="/geo/Arkansas.html">Arkansas<sup>11</sup></a>
+  <a href="/geo/California.html">California<sup>528</sup></a>
+  <a href="/geo/Colorado.html">Colorado<sup>71</sup></a>
+  <a href="/geo/Connecticut.html">Connecticut<sup>18</sup></a>
+  <a href="/geo/Delaware.html">Delaware<sup>5</sup></a>
+  <a href="/geo/District%20of%20Columbia.html">District of Columbia<sup>4</sup></a>
+  <a href="/geo/Florida.html">Florida<sup>121</sup></a>
+  <a href="/geo/Georgia.html">Georgia<sup>43</sup></a>
+  <a href="/geo/Hawaii.html">Hawaii<sup>13</sup></a>
+  <a href="/geo/Idaho.html">Idaho<sup>20</sup></a>
+  <a href="/geo/Illinois.html">Illinois<sup>56</sup></a>
+  <a href="/geo/Indiana.html">Indiana<sup>39</sup></a>
+  <a href="/geo/Iowa.html">Iowa<sup>10</sup></a>
+  <a href="/geo/Kansas.html">Kansas<sup>31</sup></a>
+  <a href="/geo/Kentucky.html">Kentucky<sup>9</sup></a>
+  <a href="/geo/Louisiana.html">Louisiana<sup>14</sup></a>
+  <a href="/geo/Maine.html">Maine<sup>22</sup></a>
+  <a href="/geo/Maryland.html">Maryland<sup>32</sup></a>
+  <a href="/geo/Massachusetts.html">Massachusetts<sup>57</sup></a>
+  <a href="/geo/Michigan.html">Michigan<sup>72</sup></a>
+  <a href="/geo/Minnesota.html">Minnesota<sup>26</sup></a>
+  <a href="/geo/Mississippi.html">Mississippi<sup>13</sup></a>
+  <a href="/geo/Missouri.html">Missouri<sup>54</sup></a>
+  <a href="/geo/Montana.html">Montana<sup>7</sup></a>
+  <a href="/geo/Nebraska.html">Nebraska<sup>7</sup></a>
+  <a href="/geo/Nevada.html">Nevada<sup>45</sup></a>
+  <a href="/geo/New%20Hampshire.html">New Hampshire<sup>14</sup></a>
+  <a href="/geo/New%20Jersey.html">New Jersey<sup>35</sup></a>
+  <a href="/geo/New%20Mexico.html">New Mexico<sup>33</sup></a>
+  <a href="/geo/New%20York.html">New York<sup>53</sup></a>
+  <a href="/geo/North%20Carolina.html">North Carolina<sup>81</sup></a>
+  <a href="/geo/North%20Dakota.html">North Dakota<sup>3</sup></a>
+  <a href="/geo/Ohio.html">Ohio<sup>66</sup></a>
+  <a href="/geo/Oklahoma.html">Oklahoma<sup>15</sup></a>
+  <a href="/geo/Oregon.html">Oregon<sup>142</sup></a>
+  <a href="/geo/Pennsylvania.html">Pennsylvania<sup>32</sup></a>
+  <a href="/geo/Puerto%20Rico.html">Puerto Rico<sup>1</sup></a>
+  <a href="/geo/Rhode%20Island.html">Rhode Island<sup>8</sup></a>
+  <a href="/geo/South%20Carolina.html">South Carolina<sup>39</sup></a>
+  <a href="/geo/South%20Dakota.html">South Dakota<sup>4</sup></a>
+  <a href="/geo/Tennessee.html">Tennessee<sup>26</sup></a>
+  <a href="/geo/Texas.html">Texas<sup>147</sup></a>
+  <a href="/geo/Utah.html">Utah<sup>42</sup></a>
+  <a href="/geo/Vermont.html">Vermont<sup>3</sup></a>
+  <a href="/geo/Virginia.html">Virginia<sup>38</sup></a>
+  <a href="/geo/WASHINGTON.html">WASHINGTON<sup>1</sup></a>
+  <a href="/geo/Washington.html">Washington<sup>167</sup></a>
+  <a href="/geo/West%20Virginia.html">West Virginia<sup>4</sup></a>
+  <a href="/geo/Wisconsin.html">Wisconsin<sup>37</sup></a>
+  <a href="/geo/Wyoming.html">Wyoming<sup>6</sup></a>
+  <a href="/geo/somewhere%20in.html">somewhere in<sup>9</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>United Kingdom</h3><p>
+  <a href="/geo/England.html">England<sup>90</sup></a>
+  <a href="/geo/Isle%20of%20Wight.html">Isle of Wight<sup>3</sup></a>
+  <a href="/geo/Scotland.html">Scotland<sup>23</sup></a>
+  <a href="/geo/Wales.html">Wales<sup>9</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Ukraine</h3><p>
+  <a href="/geo/Dniprovskaya.html">Dniprovskaya<sup>1</sup></a>
+  <a href="/geo/Kiev%20City%20Municipality.html">Kiev City Municipality<sup>4</sup></a>
+  <a href="/geo/Vinnytsia.html">Vinnytsia<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Turkey</h3><p>
+  <a href="/geo/Ankara%20/Ostim.html">Ankara /Ostim<sup>1</sup></a>
+  <a href="/geo/Antalya.html">Antalya<sup>2</sup></a>
+  <a href="/geo/Istanbul%20Province.html">Istanbul Province<sup>1</sup></a>
+  <a href="/geo/Merkez.html">Merkez<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Thailand</h3><p>
+  <a href="/geo/Bangkok.html">Bangkok<sup>2</sup></a>
+  <a href="/geo/Krung%20Thep.html">Krung Thep<sup>1</sup></a>
+  <a href="/geo/Nakornrachasima.html">Nakornrachasima<sup>2</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Switzerland</h3><p>
+  <a href="/geo/Aargau.html">Aargau<sup>1</sup></a>
+  <a href="/geo/Bern.html">Bern<sup>1</sup></a>
+  <a href="/geo/Eglisau.html">Eglisau<sup>2</sup></a>
+  <a href="/geo/Geneva.html">Geneva<sup>1</sup></a>
+  <a href="/geo/Lucerne.html">Lucerne<sup>5</sup></a>
+  <a href="/geo/Solothurn.html">Solothurn<sup>2</sup></a>
+  <a href="/geo/St.Gallen.html">St.Gallen<sup>1</sup></a>
+  <a href="/geo/Thurgau.html">Thurgau<sup>1</sup></a>
+  <a href="/geo/Uzwil.html">Uzwil<sup>1</sup></a>
+  <a href="/geo/Vaud.html">Vaud<sup>3</sup></a>
+  <a href="/geo/Zug.html">Zug<sup>1</sup></a>
+  <a href="/geo/Zurich.html">Zurich<sup>5</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Sweden</h3><p>
+  <a href="/geo/Boras%20Municipality.html">Boras Municipality<sup>1</sup></a>
+  <a href="/geo/Gothenburg.html">Gothenburg<sup>3</sup></a>
+  <a href="/geo/Gotland.html">Gotland<sup>1</sup></a>
+  <a href="/geo/Jonkpoing.html">Jonkpoing<sup>1</sup></a>
+  <a href="/geo/Kalmar%20Municipality.html">Kalmar Municipality<sup>1</sup></a>
+  <a href="/geo/Lappland.html">Lappland<sup>1</sup></a>
+  <a href="/geo/Lidkoping.html">Lidkoping<sup>1</sup></a>
+  <a href="/geo/Medelpad.html">Medelpad<sup>1</sup></a>
+  <a href="/geo/Orebro.html">Orebro<sup>11</sup></a>
+  <a href="/geo/Ostergotlands%20lan.html">Ostergotlands lan<sup>1</sup></a>
+  <a href="/geo/Skane.html">Skane<sup>2</sup></a>
+  <a href="/geo/Smaland.html">Smaland<sup>3</sup></a>
+  <a href="/geo/Sodermanland.html">Sodermanland<sup>1</sup></a>
+  <a href="/geo/Sodermanland%20and%20Uppland.html">Sodermanland and Uppland<sup>1</sup></a>
+  <a href="/geo/Stockholm.html">Stockholm<sup>2</sup></a>
+  <a href="/geo/Sweden.html">Sweden<sup>1</sup></a>
+  <a href="/geo/Uppland.html">Uppland<sup>3</sup></a>
+  <a href="/geo/Varmdo.html">Varmdo<sup>1</sup></a>
+  <a href="/geo/Vastergotland%20and%20Bohuslan.html">Vastergotland and Bohuslan<sup>1</sup></a>
+  <a href="/geo/Vastragotaland%2C%20Gardhems-Lunden.html">Vastragotaland, Gardhems-Lunden<sup>3</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Spain</h3><p>
+  <a href="/geo/A%20Coruna.html">A Coruna<sup>1</sup></a>
+  <a href="/geo/Alicante.html">Alicante<sup>2</sup></a>
+  <a href="/geo/Aragon.html">Aragon<sup>3</sup></a>
+  <a href="/geo/Baleares.html">Baleares<sup>3</sup></a>
+  <a href="/geo/Catalunya.html">Catalunya<sup>4</sup></a>
+  <a href="/geo/Community%20of%20Madrid.html">Community of Madrid<sup>3</sup></a>
+  <a href="/geo/Comunidad%20Valenciana.html">Comunidad Valenciana<sup>2</sup></a>
+  <a href="/geo/Madrid.html">Madrid<sup>3</sup></a>
+  <a href="/geo/Navarre.html">Navarre<sup>1</sup></a>
+  <a href="/geo/Pontevedra.html">Pontevedra<sup>1</sup></a>
+  <a href="/geo/Valencia.html">Valencia<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>South Africa</h3><p>
+  <a href="/geo/Freestate.html">Freestate<sup>2</sup></a>
+  <a href="/geo/Gauteng.html">Gauteng<sup>10</sup></a>
+  <a href="/geo/Kwazulunatal.html">Kwazulunatal<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Slovenija</h3><p>
+  <a href="/geo/Notranjska.html">Notranjska<sup>4</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Slovenia</h3><p>
+  <a href="/geo/Brezovica.html">Brezovica<sup>1</sup></a>
+  <a href="/geo/Geoss.html">Geoss<sup>3</sup></a>
+  <a href="/geo/Gorenjska.html">Gorenjska<sup>14</sup></a>
+  <a href="/geo/Lower%20Carniola.html">Lower Carniola<sup>1</sup></a>
+  <a href="/geo/Lower%20Styria.html">Lower Styria<sup>1</sup></a>
+  <a href="/geo/Notranjska.html">Notranjska<sup>4</sup></a>
+  <a href="/geo/Primorska.html">Primorska<sup>2</sup></a>
+  <a href="/geo/Slovenia.html">Slovenia<sup>2</sup></a>
+  <a href="/geo/Stajerska.html">Stajerska<sup>2</sup></a>
+  <a href="/geo/Upper%20Carniola.html">Upper Carniola<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Slovakia (Slovak Republic)</h3><p>
+  <a href="/geo/Skalica.html">Skalica<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Singapore</h3><p>
+  <a href="/geo/Singapore.html">Singapore<sup>2</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Serbia</h3><p>
+  <a href="/geo/Serbia.html">Serbia<sup>3</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Russian Federation</h3><p>
+  <a href="/geo/Belgorod%20region.html">Belgorod region<sup>6</sup></a>
+  <a href="/geo/Central.html">Central<sup>1</sup></a>
+  <a href="/geo/Chelyabinsk.html">Chelyabinsk<sup>1</sup></a>
+  <a href="/geo/Moscow.html">Moscow<sup>3</sup></a>
+  <a href="/geo/Russia.html">Russia<sup>1</sup></a>
+  <a href="/geo/Yaroslavskaya%20oblast.html">Yaroslavskaya oblast<sup>1</sup></a>
+  <a href="/geo/somewhere%20in.html">somewhere in<sup>9</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Romania</h3><p>
+  <a href="/geo/Arad.html">Arad<sup>2</sup></a>
+  <a href="/geo/Arges.html">Arges<sup>1</sup></a>
+  <a href="/geo/Braila.html">Braila<sup>1</sup></a>
+  <a href="/geo/Bucuresti.html">Bucuresti<sup>1</sup></a>
+  <a href="/geo/Cluj.html">Cluj<sup>1</sup></a>
+  <a href="/geo/Constanta.html">Constanta<sup>1</sup></a>
+  <a href="/geo/Hunedoara.html">Hunedoara<sup>1</sup></a>
+  <a href="/geo/Olt.html">Olt<sup>1</sup></a>
+  <a href="/geo/Teleorman.html">Teleorman<sup>1</sup></a>
+  <a href="/geo/Valcea.html">Valcea<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Portugal</h3><p>
+  <a href="/geo/Amadora.html">Amadora<sup>1</sup></a>
+  <a href="/geo/Aveiro.html">Aveiro<sup>2</sup></a>
+  <a href="/geo/Centro.html">Centro<sup>3</sup></a>
+  <a href="/geo/Lisbon.html">Lisbon<sup>1</sup></a>
+  <a href="/geo/Portalegre.html">Portalegre<sup>2</sup></a>
+  <a href="/geo/Porto.html">Porto<sup>2</sup></a>
+  <a href="/geo/Quinta%20Conde.html">Quinta Conde<sup>1</sup></a>
+  <a href="/geo/Viana%20do%20Castelo.html">Viana do Castelo<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Poland</h3><p>
+  <a href="/geo/Lower%20Silesia.html">Lower Silesia<sup>6</sup></a>
+  <a href="/geo/Lubelskie.html">Lubelskie<sup>6</sup></a>
+  <a href="/geo/Lubuskie.html">Lubuskie<sup>1</sup></a>
+  <a href="/geo/Malopolska.html">Malopolska<sup>1</sup></a>
+  <a href="/geo/Masovia.html">Masovia<sup>1</sup></a>
+  <a href="/geo/Mazowiecke.html">Mazowiecke<sup>1</sup></a>
+  <a href="/geo/Mazowieckie.html">Mazowieckie<sup>2</sup></a>
+  <a href="/geo/Pomorskie.html">Pomorskie<sup>2</sup></a>
+  <a href="/geo/Silesia.html">Silesia<sup>2</sup></a>
+  <a href="/geo/Slaskie.html">Slaskie<sup>1</sup></a>
+  <a href="/geo/Swietokrzyskie.html">Swietokrzyskie<sup>3</sup></a>
+  <a href="/geo/Zachodniopomorskie.html">Zachodniopomorskie<sup>4</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Norway</h3><p>
+  <a href="/geo/Akershus.html">Akershus<sup>7</sup></a>
+  <a href="/geo/Hordaland.html">Hordaland<sup>3</sup></a>
+  <a href="/geo/More%20og%20Romsdal.html">More og Romsdal<sup>2</sup></a>
+  <a href="/geo/Nord-Trondelag.html">Nord-Trondelag<sup>3</sup></a>
+  <a href="/geo/Oppland.html">Oppland<sup>1</sup></a>
+  <a href="/geo/Oslo.html">Oslo<sup>11</sup></a>
+  <a href="/geo/Rogaland.html">Rogaland<sup>1</sup></a>
+  <a href="/geo/Sagvag.html">Sagvag<sup>1</sup></a>
+  <a href="/geo/Sor-Trondelag.html">Sor-Trondelag<sup>2</sup></a>
+  <a href="/geo/Trondelag.html">Trondelag<sup>2</sup></a>
+  <a href="/geo/Vestfold.html">Vestfold<sup>4</sup></a>
+  <a href="/geo/Viken.html">Viken<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>North Macedonia</h3><p>
+  <a href="/geo/Pelagonia.html">Pelagonia<sup>2</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>New Zealand</h3><p>
+  <a href="/geo/Auckland.html">Auckland<sup>5</sup></a>
+  <a href="/geo/Bay%20of%20Plenty.html">Bay of Plenty<sup>1</sup></a>
+  <a href="/geo/Canterbury.html">Canterbury<sup>9</sup></a>
+  <a href="/geo/Christchurch.html">Christchurch<sup>7</sup></a>
+  <a href="/geo/Coromandel.html">Coromandel<sup>1</sup></a>
+  <a href="/geo/Gore.html">Gore<sup>1</sup></a>
+  <a href="/geo/North%20Island.html">North Island<sup>2</sup></a>
+  <a href="/geo/Northland.html">Northland<sup>2</sup></a>
+  <a href="/geo/Otago.html">Otago<sup>3</sup></a>
+  <a href="/geo/Rodney.html">Rodney<sup>1</sup></a>
+  <a href="/geo/South%20Island.html">South Island<sup>2</sup></a>
+  <a href="/geo/Taranaki.html">Taranaki<sup>1</sup></a>
+  <a href="/geo/Wanganui.html">Wanganui<sup>1</sup></a>
+  <a href="/geo/Wellington.html">Wellington<sup>4</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Netherlands Antilles</h3><p>
+  <a href="/geo/Sint%20Maarten.html">Sint Maarten<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Netherlands</h3><p>
+  <a href="/geo/Brabant.html">Brabant<sup>2</sup></a>
+  <a href="/geo/Drenthe.html">Drenthe<sup>1</sup></a>
+  <a href="/geo/Flevoland.html">Flevoland<sup>1</sup></a>
+  <a href="/geo/Gelderland.html">Gelderland<sup>4</sup></a>
+  <a href="/geo/Groningen.html">Groningen<sup>2</sup></a>
+  <a href="/geo/Limburg.html">Limburg<sup>3</sup></a>
+  <a href="/geo/Noord%20Brabant.html">Noord Brabant<sup>2</sup></a>
+  <a href="/geo/Noord-Brabant.html">Noord-Brabant<sup>4</sup></a>
+  <a href="/geo/North%20Holland.html">North Holland<sup>4</sup></a>
+  <a href="/geo/Overijssel.html">Overijssel<sup>4</sup></a>
+  <a href="/geo/South%20Holland.html">South Holland<sup>1</sup></a>
+  <a href="/geo/Utrecht.html">Utrecht<sup>7</sup></a>
+  <a href="/geo/Zeeland.html">Zeeland<sup>3</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Mozambique</h3><p>
+  <a href="/geo/Maputo.html">Maputo<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Montenegro</h3><p>
+  <a href="/geo/Montenegro.html">Montenegro<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Mexico</h3><p>
+  <a href="/geo/Chiapas.html">Chiapas<sup>2</sup></a>
+  <a href="/geo/Guanajuato.html">Guanajuato<sup>1</sup></a>
+  <a href="/geo/Mexico.html">Mexico<sup>3</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Malta</h3><p>
+  <a href="/geo/Malta.html">Malta<sup>3</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Malaysia</h3><p>
+  <a href="/geo/Kuala%20Lumpur.html">Kuala Lumpur<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Luxembourg</h3><p>
+  <a href="/geo/Luxembourg.html">Luxembourg<sup>1</sup></a>
+  <a href="/geo/Mersch.html">Mersch<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Lithuania</h3><p>
+  <a href="/geo/Kaunas%20County.html">Kaunas County<sup>3</sup></a>
+  <a href="/geo/Utenos%20apskritis.html">Utenos apskritis<sup>1</sup></a>
+  <a href="/geo/Vilnius.html">Vilnius<sup>4</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Lebanon</h3><p>
+  <a href="/geo/Lebanon.html">Lebanon<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Kuwait</h3><p>
+  <a href="/geo/Kuwait.html">Kuwait<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Japan</h3><p>
+  <a href="/geo/Hyogo.html">Hyogo<sup>1</sup></a>
+  <a href="/geo/Kanagawa.html">Kanagawa<sup>1</sup></a>
+  <a href="/geo/Kyoto.html">Kyoto<sup>1</sup></a>
+  <a href="/geo/Nagano.html">Nagano<sup>2</sup></a>
+  <a href="/geo/Tokyo.html">Tokyo<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Italy</h3><p>
+  <a href="/geo/Brescia.html">Brescia<sup>1</sup></a>
+  <a href="/geo/Catania.html">Catania<sup>1</sup></a>
+  <a href="/geo/Emilia%20Romagna.html">Emilia Romagna<sup>4</sup></a>
+  <a href="/geo/Genova.html">Genova<sup>1</sup></a>
+  <a href="/geo/Imola.html">Imola<sup>1</sup></a>
+  <a href="/geo/Lombardy.html">Lombardy<sup>4</sup></a>
+  <a href="/geo/Milan.html">Milan<sup>5</sup></a>
+  <a href="/geo/Modena.html">Modena<sup>1</sup></a>
+  <a href="/geo/Napoli.html">Napoli<sup>1</sup></a>
+  <a href="/geo/Padova.html">Padova<sup>1</sup></a>
+  <a href="/geo/Pordenone.html">Pordenone<sup>1</sup></a>
+  <a href="/geo/Rome.html">Rome<sup>4</sup></a>
+  <a href="/geo/Salerno.html">Salerno<sup>36</sup></a>
+  <a href="/geo/Sardinia.html">Sardinia<sup>1</sup></a>
+  <a href="/geo/Tuscany.html">Tuscany<sup>1</sup></a>
+  <a href="/geo/Umbria.html">Umbria<sup>2</sup></a>
+  <a href="/geo/Viterbo.html">Viterbo<sup>5</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Israel</h3><p>
+  <a href="/geo/Israel.html">Israel<sup>2</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Ireland</h3><p>
+  <a href="/geo/County%20Cork.html">County Cork<sup>1</sup></a>
+  <a href="/geo/County%20Limerick.html">County Limerick<sup>1</sup></a>
+  <a href="/geo/County%20Wicklow.html">County Wicklow<sup>2</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Indonesia</h3><p>
+  <a href="/geo/Central%20Java.html">Central Java<sup>1</sup></a>
+  <a href="/geo/East%20Java.html">East Java<sup>1</sup></a>
+  <a href="/geo/Jakarta.html">Jakarta<sup>1</sup></a>
+  <a href="/geo/West%20Java.html">West Java<sup>2</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>India</h3><p>
+  <a href="/geo/Bali.html">Bali<sup>1</sup></a>
+  <a href="/geo/Delhi.html">Delhi<sup>1</sup></a>
+  <a href="/geo/Gujarat.html">Gujarat<sup>13</sup></a>
+  <a href="/geo/Haryana.html">Haryana<sup>1</sup></a>
+  <a href="/geo/Maharashtra.html">Maharashtra<sup>1</sup></a>
+  <a href="/geo/Punjab.html">Punjab<sup>1</sup></a>
+  <a href="/geo/Tamil%20Nadu.html">Tamil Nadu<sup>2</sup></a>
+  <a href="/geo/Uttar%20Pradesh.html">Uttar Pradesh<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Iceland</h3><p>
+  <a href="/geo/Gullbringusysla.html">Gullbringusysla<sup>3</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Hungary</h3><p>
+  <a href="/geo/Bacs-Kiskun.html">Bacs-Kiskun<sup>1</sup></a>
+  <a href="/geo/Baranya.html">Baranya<sup>3</sup></a>
+  <a href="/geo/Budapest.html">Budapest<sup>2</sup></a>
+  <a href="/geo/Central%20Hungary.html">Central Hungary<sup>9</sup></a>
+  <a href="/geo/Csongrad.html">Csongrad<sup>1</sup></a>
+  <a href="/geo/Fejer.html">Fejer<sup>1</sup></a>
+  <a href="/geo/Hajdu-Bihar.html">Hajdu-Bihar<sup>1</sup></a>
+  <a href="/geo/Heves.html">Heves<sup>2</sup></a>
+  <a href="/geo/Hungary.html">Hungary<sup>1</sup></a>
+  <a href="/geo/Pest.html">Pest<sup>1</sup></a>
+  <a href="/geo/Pest%20megye.html">Pest megye<sup>6</sup></a>
+  <a href="/geo/Szabolcs-Szatmar-Bereg%20Megye.html">Szabolcs-Szatmar-Bereg Megye<sup>1</sup></a>
+  <a href="/geo/Tolna.html">Tolna<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Honduras</h3><p>
+  <a href="/geo/Choluteca.html">Choluteca<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Greece</h3><p>
+  <a href="/geo/Attica.html">Attica<sup>1</sup></a>
+  <a href="/geo/Central%20Macedonia.html">Central Macedonia<sup>1</sup></a>
+  <a href="/geo/Lakonia.html">Lakonia<sup>1</sup></a>
+  <a href="/geo/Magnesia.html">Magnesia<sup>1</sup></a>
+  <a href="/geo/Makedonia.html">Makedonia<sup>1</sup></a>
+  <a href="/geo/Peloponnese.html">Peloponnese<sup>1</sup></a>
+  <a href="/geo/Pieria.html">Pieria<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Germany</h3><p>
+  <a href="/geo/Baden-Wurttemberg.html">Baden-Wurttemberg<sup>7</sup></a>
+  <a href="/geo/Bavaria.html">Bavaria<sup>23</sup></a>
+  <a href="/geo/Berlin-Brandenburg.html">Berlin-Brandenburg<sup>2</sup></a>
+  <a href="/geo/Berlin-Brandenburg%20Metropolitan%20Region.html">Berlin-Brandenburg Metropolitan Region<sup>1</sup></a>
+  <a href="/geo/Brandenburg.html">Brandenburg<sup>1</sup></a>
+  <a href="/geo/Bremen.html">Bremen<sup>1</sup></a>
+  <a href="/geo/Hessen.html">Hessen<sup>7</sup></a>
+  <a href="/geo/Lower%20Saxony.html">Lower Saxony<sup>1</sup></a>
+  <a href="/geo/Niedersachsen.html">Niedersachsen<sup>3</sup></a>
+  <a href="/geo/North%20Rhine-Westphalia.html">North Rhine-Westphalia<sup>47</sup></a>
+  <a href="/geo/Rhineland-Palatinate.html">Rhineland-Palatinate<sup>4</sup></a>
+  <a href="/geo/Rottal-Inn.html">Rottal-Inn<sup>5</sup></a>
+  <a href="/geo/Saarland.html">Saarland<sup>1</sup></a>
+  <a href="/geo/Sachsen.html">Sachsen<sup>1</sup></a>
+  <a href="/geo/Saxony.html">Saxony<sup>3</sup></a>
+  <a href="/geo/Schleswig-Holstein.html">Schleswig-Holstein<sup>3</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>France</h3><p>
+  <a href="/geo/Ain.html">Ain<sup>1</sup></a>
+  <a href="/geo/Aisne.html">Aisne<sup>4</sup></a>
+  <a href="/geo/Doubs.html">Doubs<sup>9</sup></a>
+  <a href="/geo/Gironde.html">Gironde<sup>1</sup></a>
+  <a href="/geo/Haut-Rhin.html">Haut-Rhin<sup>2</sup></a>
+  <a href="/geo/Haute%20savoie.html">Haute savoie<sup>1</sup></a>
+  <a href="/geo/Ile-de-France.html">Ile-de-France<sup>8</sup></a>
+  <a href="/geo/Ile-de-france.html">Ile-de-france<sup>1</sup></a>
+  <a href="/geo/Isere.html">Isere<sup>2</sup></a>
+  <a href="/geo/Languedoc-Roussillon.html">Languedoc-Roussillon<sup>2</sup></a>
+  <a href="/geo/Normandie.html">Normandie<sup>1</sup></a>
+  <a href="/geo/Picardie.html">Picardie<sup>1</sup></a>
+  <a href="/geo/Provence-Alpes-Cote%20d%27Azur.html">Provence-Alpes-Cote d&#x27;Azur<sup>6</sup></a>
+  <a href="/geo/Rhone.html">Rhone<sup>1</sup></a>
+  <a href="/geo/Rhone%20alpes.html">Rhone alpes<sup>3</sup></a>
+  <a href="/geo/Rhone-Alpes.html">Rhone-Alpes<sup>2</sup></a>
+  <a href="/geo/Savoie.html">Savoie<sup>1</sup></a>
+  <a href="/geo/Var.html">Var<sup>1</sup></a>
+  <a href="/geo/Vosges.html">Vosges<sup>3</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Finland</h3><p>
+  <a href="/geo/Central%20Finland.html">Central Finland<sup>1</sup></a>
+  <a href="/geo/Etelas.html">Etelas<sup>1</sup></a>
+  <a href="/geo/Hame.html">Hame<sup>1</sup></a>
+  <a href="/geo/Jyvaskyla.html">Jyvaskyla<sup>1</sup></a>
+  <a href="/geo/Korsholm.html">Korsholm<sup>1</sup></a>
+  <a href="/geo/Northern%20Savonia.html">Northern Savonia<sup>1</sup></a>
+  <a href="/geo/Ostrobothnia.html">Ostrobothnia<sup>1</sup></a>
+  <a href="/geo/Ostrobotnia.html">Ostrobotnia<sup>1</sup></a>
+  <a href="/geo/Oulu.html">Oulu<sup>1</sup></a>
+  <a href="/geo/Pirkanmaa.html">Pirkanmaa<sup>5</sup></a>
+  <a href="/geo/Salo.html">Salo<sup>1</sup></a>
+  <a href="/geo/Satakunta.html">Satakunta<sup>1</sup></a>
+  <a href="/geo/South%20Karelia.html">South Karelia<sup>1</sup></a>
+  <a href="/geo/Southern%20Finland.html">Southern Finland<sup>7</sup></a>
+  <a href="/geo/Uusimaa.html">Uusimaa<sup>7</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Estonia</h3><p>
+  <a href="/geo/Harjumaa.html">Harjumaa<sup>9</sup></a>
+  <a href="/geo/somewhere%20in.html">somewhere in<sup>9</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Egypt</h3><p>
+  <a href="/geo/Cairo.html">Cairo<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Ecuador</h3><p>
+  <a href="/geo/Pichincha.html">Pichincha<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Denmark</h3><p>
+  <a href="/geo/Denmark.html">Denmark<sup>1</sup></a>
+  <a href="/geo/Fyn.html">Fyn<sup>1</sup></a>
+  <a href="/geo/Herning.html">Herning<sup>1</sup></a>
+  <a href="/geo/Hovedstaden.html">Hovedstaden<sup>1</sup></a>
+  <a href="/geo/Midtjylland.html">Midtjylland<sup>2</sup></a>
+  <a href="/geo/North%20Denmark.html">North Denmark<sup>1</sup></a>
+  <a href="/geo/Staden%20Kobenhavn.html">Staden Kobenhavn<sup>1</sup></a>
+  <a href="/geo/Wadden%20Sea%20Islands.html">Wadden Sea Islands<sup>1</sup></a>
+  <a href="/geo/somewhere%20in.html">somewhere in<sup>9</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Czech Republic</h3><p>
+  <a href="/geo/Bohemia.html">Bohemia<sup>2</sup></a>
+  <a href="/geo/Drazka.html">Drazka<sup>3</sup></a>
+  <a href="/geo/Ostrava.html">Ostrava<sup>1</sup></a>
+  <a href="/geo/Plzen.html">Plzen<sup>1</sup></a>
+  <a href="/geo/Prague.html">Prague<sup>1</sup></a>
+  <a href="/geo/Vysoeina%20Region.html">Vysoeina Region<sup>1</sup></a>
+  <a href="/geo/Zlin.html">Zlin<sup>6</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Croatia (Hrvatska)</h3><p>
+  <a href="/geo/---.html">---<sup>2</sup></a>
+  <a href="/geo/City%20of%20Zagreb.html">City of Zagreb<sup>4</sup></a>
+  <a href="/geo/Croatia.html">Croatia<sup>4</sup></a>
+  <a href="/geo/Istria%20County.html">Istria County<sup>1</sup></a>
+  <a href="/geo/Slavonija.html">Slavonija<sup>2</sup></a>
+  <a href="/geo/Sveti%20Ilija.html">Sveti Ilija<sup>1</sup></a>
+  <a href="/geo/Zagreb.html">Zagreb<sup>9</sup></a>
+  <a href="/geo/Zagreb%20County.html">Zagreb County<sup>2</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Colombia</h3><p>
+  <a href="/geo/Cundinamarca.html">Cundinamarca<sup>4</sup></a>
+  <a href="/geo/Cund%C3%ADnamarca.html">Cundínamarca<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>China</h3><p>
+  <a href="/geo/Guangdong.html">Guangdong<sup>2</sup></a>
+  <a href="/geo/Jiangsu.html">Jiangsu<sup>2</sup></a>
+  <a href="/geo/Shandong.html">Shandong<sup>3</sup></a>
+  <a href="/geo/Zhejiang.html">Zhejiang<sup>2</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Chile</h3><p>
+  <a href="/geo/Bio%20Bio.html">Bio Bio<sup>1</sup></a>
+  <a href="/geo/Concepcion%20Province.html">Concepcion Province<sup>1</sup></a>
+  <a href="/geo/Las%20Condes.html">Las Condes<sup>2</sup></a>
+  <a href="/geo/Los%20Lagos.html">Los Lagos<sup>1</sup></a>
+  <a href="/geo/Region%20Metropolitana.html">Region Metropolitana<sup>2</sup></a>
+  <a href="/geo/Valparaiso.html">Valparaiso<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Cayman Islands</h3><p>
+  <a href="/geo/Grand%20Cayman.html">Grand Cayman<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Canada</h3><p>
+  <a href="/geo/Alberta.html">Alberta<sup>26</sup></a>
+  <a href="/geo/British%20Columbia.html">British Columbia<sup>56</sup></a>
+  <a href="/geo/Manitoba.html">Manitoba<sup>1</sup></a>
+  <a href="/geo/New%20Brunswick.html">New Brunswick<sup>4</sup></a>
+  <a href="/geo/Nova%20Scotia.html">Nova Scotia<sup>9</sup></a>
+  <a href="/geo/Ontario.html">Ontario<sup>79</sup></a>
+  <a href="/geo/Quebec.html">Quebec<sup>82</sup></a>
+  <a href="/geo/Qu%C3%A9bec.html">Québec<sup>1</sup></a>
+  <a href="/geo/Qu%C3%AF%C2%BF%C2%BDbec.html">Quï¿½bec<sup>2</sup></a>
+  <a href="/geo/Saskatchewan.html">Saskatchewan<sup>2</sup></a>
+  <a href="/geo/somewhere%20in.html">somewhere in<sup>9</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Cambodia</h3><p>
+  <a href="/geo/Siem%20Reap.html">Siem Reap<sup>2</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Bulgaria</h3><p>
+  <a href="/geo/Burgas.html">Burgas<sup>1</sup></a>
+  <a href="/geo/Haskovo.html">Haskovo<sup>3</sup></a>
+  <a href="/geo/Pazardzhik.html">Pazardzhik<sup>1</sup></a>
+  <a href="/geo/Plovdiv.html">Plovdiv<sup>1</sup></a>
+  <a href="/geo/Sofia.html">Sofia<sup>3</sup></a>
+  <a href="/geo/Varna.html">Varna<sup>4</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Brazil</h3><p>
+  <a href="/geo/Brazil.html">Brazil<sup>1</sup></a>
+  <a href="/geo/Distrito%20Federal.html">Distrito Federal<sup>1</sup></a>
+  <a href="/geo/Espirito%20Santo.html">Espirito Santo<sup>1</sup></a>
+  <a href="/geo/Minas%20Gerais.html">Minas Gerais<sup>2</sup></a>
+  <a href="/geo/Rio%20Grande%20do%20Sul.html">Rio Grande do Sul<sup>9</sup></a>
+  <a href="/geo/Rio%20de%20Janeiro.html">Rio de Janeiro<sup>1</sup></a>
+  <a href="/geo/Sao%20Paulo.html">Sao Paulo<sup>2</sup></a>
+  <a href="/geo/S%C3%A3o%20Paulo.html">São Paulo<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Bosnia and Herzegovina</h3><p>
+  <a href="/geo/Republika%20Srpska.html">Republika Srpska<sup>2</sup></a>
+  <a href="/geo/Sarajevo%20Canton.html">Sarajevo Canton<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Belgium</h3><p>
+  <a href="/geo/Antwerp.html">Antwerp<sup>6</sup></a>
+  <a href="/geo/Brabant.html">Brabant<sup>2</sup></a>
+  <a href="/geo/Brussels-Capital%20Region.html">Brussels-Capital Region<sup>3</sup></a>
+  <a href="/geo/East-Flanders.html">East-Flanders<sup>1</sup></a>
+  <a href="/geo/Flanders.html">Flanders<sup>37</sup></a>
+  <a href="/geo/Leuven.html">Leuven<sup>1</sup></a>
+  <a href="/geo/Limburg.html">Limburg<sup>3</sup></a>
+  <a href="/geo/Oost-Vlaanderen.html">Oost-Vlaanderen<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Belarus</h3><p>
+  <a href="/geo/Belarus.html">Belarus<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Austria</h3><p>
+  <a href="/geo/Carinthia.html">Carinthia<sup>2</sup></a>
+  <a href="/geo/Lower%20Austria.html">Lower Austria<sup>11</sup></a>
+  <a href="/geo/Styria.html">Styria<sup>1</sup></a>
+  <a href="/geo/Tirol.html">Tirol<sup>1</sup></a>
+  <a href="/geo/Upper%20Austria.html">Upper Austria<sup>5</sup></a>
+  <a href="/geo/Vienna.html">Vienna<sup>2</sup></a>
+  <a href="/geo/Wien.html">Wien<sup>6</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Australia</h3><p>
+  <a href="/geo/Australian%20Capital%20Territory.html">Australian Capital Territory<sup>8</sup></a>
+  <a href="/geo/New%20South%20Wales.html">New South Wales<sup>44</sup></a>
+  <a href="/geo/North%20Queensland.html">North Queensland<sup>1</sup></a>
+  <a href="/geo/Northern%20Territory.html">Northern Territory<sup>5</sup></a>
+  <a href="/geo/Queensland.html">Queensland<sup>27</sup></a>
+  <a href="/geo/South%20Australia.html">South Australia<sup>26</sup></a>
+  <a href="/geo/Tasmania.html">Tasmania<sup>10</sup></a>
+  <a href="/geo/Victoria.html">Victoria<sup>38</sup></a>
+  <a href="/geo/Western%20Australia.html">Western Australia<sup>35</sup></a>
+  <a href="/geo/somewhere%20In.html">somewhere In<sup>1</sup></a>
+</p><br style="clear:left;" /><br /></div><div class="listings"><h3>Argentina</h3><p>
+  <a href="/geo/Buenos%20Aires.html">Buenos Aires<sup>7</sup></a>
+  <a href="/geo/Santa%20Fe.html">Santa Fe<sup>2</sup></a>
+</p><br style="clear:left;" /><br /></div>
+  <br style="clear:both;" />
+</div>
+
+
+
+
+<div id="navigation">
+ <div class="prev" style="width:25%;"> </div>
+ <div class="next" style="width:25%;"> </div>
+ <div class="spacer"></div>
+</div>
+
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey</div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+
+</div>
+</body>
+</html>

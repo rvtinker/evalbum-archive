@@ -1,0 +1,360 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>John&#x27;s 1992 Toyota Pickup</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/3954.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/3956.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>1992 Toyota Pickup - RETIRED<br /><em>&#8220;Latoya&#8221;</em></h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/3955/3955g.jpg" alt="White Rocket" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption">White Rocket</div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 11-27-2013</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/3955/3955a.jpg" alt="Home-made paint job" title="Home-made paint job" onclick="selectPhoto(0)" />
+<img src="/img/3955/3955b.jpg" alt="Full Undercarriage Cover" title="Full Undercarriage Cover" onclick="selectPhoto(1)" />
+<img src="/img/3955/3955c.jpg" alt="EV Truck and Solar Panels that power my" title="EV Truck and Solar Panels that power my" onclick="selectPhoto(2)" />
+<img src="/img/3955/3955d.jpg" alt="Battery Box" title="Battery Box" onclick="selectPhoto(3)" />
+<img src="/img/3955/3955e.jpg" alt="Christmas EV" title="Christmas EV" onclick="selectPhoto(4)" />
+<img src="/img/3955/3955f.jpg" alt="Pizza pan hub caps" title="Pizza pan hub caps" onclick="selectPhoto(5)" />
+<img src="/img/3955/3955g.jpg" alt="White Rocket" title="White Rocket" onclick="selectPhoto(6)" />
+<img src="/img/3955/3955h.jpg" alt="Volt and Amp gauges" title="Volt and Amp gauges" onclick="selectPhoto(7)" />
+<img src="/img/3955/3955i.jpg" alt="Front Grill Block" title="Front Grill Block" onclick="selectPhoto(8)" />
+<img src="/img/3955/3955j.jpg" alt="Re-arranged the engine compartment." title="Re-arranged the engine compartment." onclick="selectPhoto(9)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>John Loveless</td></tr>
+<tr><th>Owner's Other EVs</th><td><a href="/4382.html">2007 Black and Decker</a><br /><a href="/4466.html">1991 Geo Metro EV --RETIRED</a></td></tr>
+<tr><th>Location</th><td>Kaysville, Utah United States <sup><a href="https://www.openstreetmap.org/#map=8/41.0349/-111.9375" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Webpage</th><td><a href="http://www.johnsavesenergy.com" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Vehicle</th><td>1992 Toyota Pickup <br/>I have retired this vehicle. All parts have been sold off to make room in the garage for my wife&#x27;s Leaf and to fund my other experiments/projects.</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td>Kostov ET20/9.0/40 Series Wound DC<br />27 horsepower<br />
+96 Volt 260Amp<br />
+4000 rpm<br />
+178 lb motor<br />
+I am running it at 120 volts but it doesn&#x27;t seem to care.</td></tr>
+<tr><th>Drivetrain</th><td>Original manual transmission and flywheel <br />
+(removed the starter ring gear).  <br />
+I use all 5 gears and clutch still. <br />
+I use Royal Purple in transmission and <br />
+0W30 in differential. </td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td><a href="http://evalbum.com/curtis">Curtis</a> 1221<br />Only 400Amp max.  It&#x27;s a little sluggish starting my truck from a stand still so I start in 1st gear on hills.<br />
+With a super massive 17 lb aluminum heat-sink, it no longer has overheating issues.</td></tr>
+<tr><th>Batteries</th><td>20 Costco/Kirkland Golf Cart, 6.0 Volt,  Lead-Acid, Flooded<br />Costco sells these 225Ahr golf cart batteries for $79 each.  After core charge and taxes that works out to $94 each.</td></tr>
+<tr><th>System Voltage</th><td>120 Volts</td></tr>
+<tr><th>Charger</th><td> Home made<br />Home made capacitive charger and bridge rectifier.  Charges battery in 5-7 hrs at 240 volts or 12-14 hours at 120 volts.<br />
+I monitor energy consumption with a kill-a-watt meter and TED5000.<br />
+Overcharging the batteries every couple weeks equalized all the cells.</td></tr>
+<tr><th>Heater</th><td>I bought a ceramic space heater element <br />
+but never installed it.  <br />
+I insulated my garage and I survived <br />
+the <br />
+winter quite comfortably w/o a heater. <br />
+9/25/2012:  Failed safety inspection <br />
+for no heater.  Lame!  Remedied by <br />
+installing space heater element into <br />
+the heater core.  Works great but sucks <br />
+amps.   </td></tr>
+<tr><th><a href="/dcdc.html">DC/DC Converter</a></th><td> Modified ATX power supply<br />I opened up an ATX 400 watt computer power supply.  Connect the 120 volt battery voltage to where the +&amp;-<br />
+terminals of the bridge rectifier meet.<br />
+Works great to run all 12 volt systems.<br />
+Only cost me $39.  Brilliant!</td></tr>
+<tr><th>Instrumentation</th><td>Analog volt meter, amp meter (volt meter <br />
+reading shunt voltage drop). They are <br />
+installed in the cluster where the gas and <br />
+temperature gauges used to be.  <br />
+All LED lights (less headlamps). </td></tr>
+<tr><th>Top Speed</th><td>87 MPH <em>(139 KPH)</em><br />After getting low rolling resistance tires, top speed went from 70 to 85.<br />
+Cool.<br />
+After aeromods, I got it up to 87mph quite easily. The truck doesn&#x27;t handle well driving at these speeds.<br />
+I keep it at 55-60 mph just to maximize range.</td></tr>
+<tr><th>Acceleration</th><td>Slow.  0-60mph in maybe 25 seconds.  By <br />
+the time I leave the on-ramp and get on <br />
+the freeway I can get it up to 65mph so <br />
+I&#x27;m happy with it. <br />
+Passing someone on the freeway going <br />
+75mph is a sluggish affair.  </td></tr>
+<tr><th>Range</th><td>67 Miles <em>(107 Kilometers)</em><br />Thanks to aeromods max range is now<br />
+67miles (45 highway miles followed by 22 city miles as battery weakened)<br />
+Max range of continuous freeway 55mph driving is 50+ miles.<br />
+Winter driving range is 40 miles.<br />
+5/2012:  max freeway range is now only 35 miles as my batteries have degraded)<br />
+Driving faster (65mph) kills the range and I can only go about 22 miles in the winter time.<br />
+6/26/2012  I can drive about 22 miles continuous and battery is getting low.<br />
+Max freeway range is approx 30 miles.<br />
+7/20/2012  Weird!  Batteries are doing much better now.  All the extra charge<br />
+I have been giving them with my capacitive charger must be doing some good de-sulfating.  Max freeway range is probably 35 miles now.<br />
+8/22/2012:  Found 4 bad batteries and a heat-damaged wire.  I resurrected 2 of them by de-sulfating them separately and range has improved significantly.<br />
+The other 2 batteries need more time coming back to life on the de-sulfating machine.  Range on the now 108V pack is about 30 miles freeway.<br />
+9/25/2012:  Range is crappy especially on Tuesdays.  I don&#x27;t know why.  Every other day it does just fine.  Tuesdays 18-<br />
+freeway miles.  Every other day 25-freeway miles. Luckily I can plug in at work so<br />
+I can make it 20 miles back home.</td></tr>
+<tr><th>Watt Hours/Mile</th><td>295 Wh/Mile <br />Energy consumption is based off of a kill-a-watt meter reading after a full battery charge.<br />
+I get all my electricity from the grid- tied solar panels on the house roof.<br />
+It was 325 Whr/Mile but after adding the full undercarriage cover, it dropped another 35 Whrs/mile.  Wow!<br />
+5/12/2012:  For some reason, it takes more energy to charge my batteries all the way now.  I think they are over the hill.<br />
+6/26/2012 In the past I only gave my batteries a bulk charge on the capacitive charger.  Lead acid batteries are nearly 100% efficient during the bulk charge.  Lately, I have had to leave them longer in the top-off charge stage (only 50% efficient) and charge them more to get sufficient range.  Whr/mile is about 350.  Yuck.<br />
+Peurkert effect has gotten worse too.<br />
+8/22/2012:  After de-sulfating bad batteries separately, the energy consumption has gone back down.  To my surprise, my 20-mi commute on a 96V pack (down 4 batteries) only took<br />
+250Wh/mi.  I&#x27;m guessing that being<br />
+250lbs lighter at the time and driving 50-55mph the whole way helped.<br />
+9/25/2012: Battery pack takes lots more energy to charge it.  It used to only take<br />
+5.8kWh to drive 20 miles.  Now it takes almost 8kWh.</td></tr>
+<tr><th>EV Miles</th><td><table><tbody id="odo"><tr><th>Start:</th><td>231,623 Miles <em>(372,681 Kilometers)</em></td></tr><tr><th>Current:</th><td>244,105 Miles <em>(392,764 Kilometers)</em></td></tr><tr><th>Total:</th><td>12,482 Miles <em>(20,083 Kilometers)</em></td></tr><tr><th>&nbsp;</th><td><div class="note"> &nbsp; &nbsp; As of 3/12/2022</div></td></tr></tbody></table></td></tr>
+<tr><th>Seating Capacity</th><td>3 adults uncomfortably</td></tr>
+<tr><th>Curb Weight</th><td>3,600 Pounds <em>(1,636 Kilograms)</em><br />2700 lb truck less 500 ICE components.<br />
+Add 1240 lbs of lead, 180 lb motor, and about 120 lbs of electronics and angle iron. Removed tailgate, bumper and spare tire (4/12/2012 removed flywheel and clutch).  I myself lost 15 lbs converting this truck.</td></tr>
+<tr><th>Tires</th><td>P185/75R14  Hankook Optimo H724&#x27;a.  <br />
+Had these installed and they made a huge <br />
+difference in range over the original ones <br />
+that came with the truck.  </td></tr>
+<tr><th>Conversion Time</th><td>3 months</td></tr>
+<tr><th>Conversion Cost</th><td>$7944 including cost of donor vehicle.</td></tr>
+<tr><th>Additional Features</th><td>Lead foot breaks and arm-strong steering.<br />
+The nice new paint job is my handiwork.<br />
+I have never painted a car before.<br />
+It was really easy and turned out much better than I would have imagined.<br />
+<br />
+The Peurkert Effect is my enemy.  For extended range, I made aerodynamic improvements.  Smooth pizza pan hubcaps, rear wheel skirts, front grill block and added a full undercarriage cover.<br />
+The tail fins are for awesomeness only.<br />
+Update:  5/2012.  I ripped out the flywheel and clutch.<br />
+Now without 42 extra lbs of spinning mass, it has better acceleration.<br />
+Shifting gears takes about 1 second without a clutch.<br />
+6/26/2012  My motor is making a funny squeaky sound at certain throttle levels and another squeaky sound when coasting.<br />
+How annoying.  I&#x27;m assuming my shaft coupler has slipped and is rubbing against the motor shaft.  I may have to tear into it to see what is going on.<br />
+Still drives great except for (in the dead heat of summer) all my aero-mods are causing slight overheating after<br />
+18 miles of strait freeway driving.<br />
+A small fan on the controller heat-sink helps a lot.<br />
+8/22/2012:  I accidentally tore up my motor-transmission coupler.  Luckily it didn&#x27;t damage the transmission shaft spline. I put the flywheel and clutch back in for the time being, until I can build another coupler.<br />
+It&#x27;s drivable but now I have a loud vibration at certain RPM, caused by the flywheel on an unbalanced shaft.<br />
+9/25/2012:  Fixed driveshaft issues.<br />
+I also desulfated the bad batteries and am back to running on 120V again.  Range is still only 30 miles and getting worse as time goes on.  I hope I can keep it going until I finish my next EV (a Geo<br />
+Metro 60% complete).  20 freeway miles (each way) is a long way to drive on an old pack.<br />
+12/15/2013:  Vehicle has been retired.<br />
+I now exclusively drive the Geo Metro EV.<br />
+5/23/2013:  My wife drives a Nissan Leaf.<br />
+we are a solar powered EV family.</td></tr>
+<tr><td colspan="2" id="comments">I love driving fast and only hearing the sound of the wind.<br />
+<br />
+Rule#1: Save energy and money without sacrificing convenience and luxury.<br />
+<br />
+<a href="http://www.johnsavesenergy.com" target="_blank" rel="noopener">WebPage</a></td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/3954.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/3956.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=3955&title=1992%20Toyota%20Pickup%20-%20RETIRED">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/3955/3955a.jpg", "caption": "Home-made paint job"}, {"src": "/img/3955/3955b.jpg", "caption": "Full Undercarriage Cover"}, {"src": "/img/3955/3955c.jpg", "caption": "EV Truck and Solar Panels that power my"}, {"src": "/img/3955/3955d.jpg", "caption": "Battery Box"}, {"src": "/img/3955/3955e.jpg", "caption": "Christmas EV"}, {"src": "/img/3955/3955f.jpg", "caption": "Pizza pan hub caps"}, {"src": "/img/3955/3955g.jpg", "caption": "White Rocket"}, {"src": "/img/3955/3955h.jpg", "caption": "Volt and Amp gauges"}, {"src": "/img/3955/3955i.jpg", "caption": "Front Grill Block"}, {"src": "/img/3955/3955j.jpg", "caption": "Re-arranged the engine compartment."}];
+  var currentIdx = 6;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

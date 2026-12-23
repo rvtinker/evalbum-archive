@@ -1,0 +1,313 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+   <meta http-equiv="content-type" content="text/html; charset=utf-8" />
+   <meta name="Author" content="Mike Chancey" />
+   <meta name="KeyWords" content="electric car, electric vehicle, EV, electric truck, electric car conversion, homebuilt electric car, homemade electric car, convert your car to electric, plugin hybrid, build you own electric car, home built electric car, electric motorcycle, electric auto, electric automobile, battery power car" />   <style type="text/css" media="all">@import "/ui/evstyle.css";</style>
+   <script type="text/javascript" src="/ui/ev.js"></script>
+   <title>Andrew\&#x27;s X-900</title>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style type="text/css">
+  img.prevnext { width: 76px !important; height: 31px !important; border: none; }
+  .imgthumb { width: 133px; height: 100px; margin: 4px auto; overflow: hidden; }
+  .userlist img.cimg { width: 133px !important; height: 100px !important; object-fit: cover; margin: 0 auto; }
+  #bigImg { position: relative; padding: 15px 10px 10px 10px; }
+  #bigImg img { max-width: 100%; max-height: 320px; width: auto; height: auto; cursor: zoom-in; border: 1px solid #C00; }
+  #bigImgCaption { color: #FFF; font: bold 13px Arial, Helvetica, sans-serif; margin-top: 6px; }
+  .enlarge-btn {
+    display: inline-block; margin-top: 7px; padding: 4px 12px;
+    background-color: #002378; color: #dada00; border: 1px solid #4a75e6;
+    border-radius: 3px; font: bold 12px Arial, Helvetica, sans-serif; cursor: pointer;
+  }
+  .enlarge-btn:hover { background-color: #0035b3; color: #FFF; }
+  #rightImgs img {
+    display: block; width: 133px; height: auto; margin: 0 auto 6px auto;
+    cursor: pointer; border: 1px solid #C00; transition: transform 0.12s ease;
+  }
+  #rightImgs img:hover { transform: scale(1.03); border-color: #000099; }
+  .archive-banner {
+    background: #fff8dc; border: 1px solid #d4b106; color: #333;
+    padding: 8px 12px; margin: 8px 12px; font: 13px/1.4 Arial, Helvetica, sans-serif;
+    text-align: left; border-radius: 3px;
+  }
+  .owner-edit-bar {
+    margin: 10px 12px 4px 12px; padding: 6px; background: #f4f6fa;
+    border: 1px solid #ccd6eb; font: 12px Arial, Helvetica, sans-serif; color: #333;
+  }
+  #nav li ul li.menu-search {
+    background: #002378; border: 1px solid blue; padding: 4px; width: 136px; box-sizing: border-box;
+  }
+  #nav li ul li.menu-search input[type="text"] {
+    width: 92px; font-size: 11px; padding: 2px; border: 1px solid #888;
+  }
+  #nav li ul li.menu-search button {
+    font-size: 11px; padding: 2px 4px; background: #dada00; color: #002378; border: none; font-weight: bold; cursor: pointer;
+  }
+  #evLightbox {
+    display: none; position: fixed; inset: 0; z-index: 9999;
+    background: rgba(10, 14, 28, 0.94); color: #FFF;
+    flex-direction: column; align-items: center; justify-content: center;
+    padding: 16px; box-sizing: border-box; font-family: Arial, Helvetica, sans-serif;
+  }
+  #evLightbox.open { display: flex; }
+  #lbToolbar { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: center; margin-bottom: 12px; }
+  .lb-btn {
+    background: #002378; color: #dada00; border: 1px solid #5c85f2;
+    padding: 6px 14px; font-size: 13px; font-weight: bold; border-radius: 4px; cursor: pointer;
+  }
+  .lb-btn:hover { background: #0038bd; color: #FFF; }
+  .lb-btn.active-scale { background: #dada00; color: #002378; }
+  #lbImgWrap {
+    max-width: 94vw; max-height: 74vh; overflow: auto;
+    display: flex; align-items: center; justify-content: center;
+    border: 2px solid #444; background: #000;
+  }
+  #lbImg { display: block; width: min(90vw, 960px); height: auto; max-height: 72vh; object-fit: contain; }
+  #lbImg.native-1x { width: auto; max-width: none; max-height: none; }
+  #lbCaption { margin-top: 10px; font-size: 15px; font-weight: bold; text-align: center; color: #fdee00; }
+  #lbCounter { font-size: 12px; color: #ccc; margin-top: 3px; }
+  @media (max-width: 768px) {
+    #frame { width: 100% !important; border-left: none; border-right: none; box-sizing: border-box; }
+    #topheader, #staticContent, #navlist { width: 100% !important; padding: 0 10px; box-sizing: border-box; }
+    #topheader img, #frame > a > img { max-width: 100%; height: auto; }
+    #menu { height: auto; padding: 4px; }
+    #nav li { float: none; display: inline-block; width: 48%; margin: 2px 0.5%; vertical-align: top; }
+    #nav a, #nav span, #nav li ul li.menu-search { width: 100%; box-sizing: border-box; }
+    #nav li ul { position: static; width: 100%; display: none; }
+    #nav li:hover ul, #nav li.sfhover ul { display: block; }
+    h1 { font-size: 1.35em; padding: 0 10px; }
+    #rightImgs {
+      float: none !important; width: 100% !important; display: flex; flex-wrap: nowrap;
+      overflow-x: auto; gap: 8px; padding: 8px; box-sizing: border-box;
+      background: #f4f4f4; border-bottom: 1px solid #ccc;
+    }
+    #rightImgs img { height: 75px; width: auto; flex: 0 0 auto; margin: 0; }
+    #mainBody { width: 100% !important; padding: 0 6px 20px 6px; box-sizing: border-box; }
+    #maintable th { width: 110px; font-size: 13px; }
+    #maintable td { font-size: 14px; word-break: break-word; }
+    .userlist { width: 48% !important; height: 195px; }
+    .listings a, .searchres a, .resultlist, .resultlist3 { width: 48% !important; }
+    #navlist dt, #navlist dd { float: none; width: 100%; margin-left: 0; }
+    #map { width: 96% !important; }
+  }
+</style>
+
+</head>
+<body>
+
+<div id="frame">
+<div id="menu"><ul id="nav">
+<li><a href="/index.html">EV&nbsp;Album</a></li>
+<li><a href="#">Search</a>
+  <ul>
+    <li><a href="/latest.html"> &rarr; Most Recent</a></li>
+    <li><a href="/type.html"> &rarr; By Type/Make</a></li>
+    <li><a href="/components.html"> &rarr; By Components</a></li>
+    <li><a href="/geo.html"> &rarr; By Location</a></li>
+    <li><a href="/wip.html"> &rarr; EVs In Progress</a></li>
+    <li class="menu-search">
+      <form action="https://google.com" method="get" target="_blank" style="margin:0;">
+        <input type="hidden" name="sitesearch" value="evalbum.com" />
+        <input type="text" name="q" placeholder="Search EVs..." />
+        <button type="submit">Go</button>
+      </form>
+    </li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Your&nbsp;EV</a></li>
+<li><a href="#">EV&nbsp;Resources</a>
+  <ul>
+    <li><a href="/build.html"> &rarr; Building An EV</a></li>
+    <li><a href="/tech/"> &rarr; Tech Files</a></li>
+    <li><a href="/events.html"> &rarr; EVents</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL</a></li>
+    <li><a href="http://evdl.org"> &rarr; EVDL Archives</a></li>
+  </ul>
+</li>
+<li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+</ul><br style="clear:left" /></div>
+<div id="header">
+ <div class="prev"><a href="/812.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="next"><a href="/815.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+ <h1>X-900<br /><em>&#8220;junk scoot&#8221;</em></h1>
+ 
+ <div id="bigImg">
+ <img id="mainPhoto" src="/img/813/813a.jpg" alt="June 22" onclick="openLightbox(currentIdx)" />
+<div id="bigImgCaption">June 22</div>
+<button type="button" class="enlarge-btn" onclick="openLightbox(currentIdx)">&#128269; + Enlarge Photo (Gallery)</button>
+ <div id="lastupdate">Last Updated 06-25-2006</div>
+ </div>
+ </div>
+
+<div id="rightImgs"><img src="/img/813/813a.jpg" alt="June 22" title="June 22" onclick="selectPhoto(0)" />
+
+
+</div>
+
+<div id="mainBody">
+<table id="maintable" cellspacing="0">
+ <tr><th>Owner</th><td>Andrew</td></tr>
+<tr><th>Location</th><td>Albuquerque, New Mexico United States <sup><a href="https://www.openstreetmap.org/#map=8/35.0842/-106.6492" target="_blank" rel="noopener">map</a></sup></td></tr>
+<tr><th>Webpage</th><td><a href="http://www.visforvoltage.com/forums/index.php?act=ST&amp;f=20&amp;t=3179&amp;s=30edb0a1db27aaa2ae124d4119b03ca7" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Vehicle</th><td>2006  X-900</td></tr>
+<tr><th><a href="/motor.html">Motor</a></th><td>JX Motor Co., LTD MY1080 Permanent Magnet DC<br />Shaft is 8 mm with dual D bore. Sprockets are hard to find for this motor.<br />
+<br />
+This is a chinese motor similar to the MY1020 motors you can buy off ebay from TNC Scooters. Its internal resistance has been measured (not by me) to be .14 ohms. The nameplate rating reads:<br />
+Voltage: 36VDC Rated Speed: 2600 rpm Rated Current: 33A Output: 900W<br />
+<br />
+The calculated max output is about 2300 watts (@ 50% eff) with a 0 ohm power source at 36V. If run at 48V this would go up to about 4100(@ 50% eff)! The nameplate efficiency is about 76% efficient. Since I draw an avg. of about 12 amps the avg. efficiency for my application should be about 86%.<br />
+<br />
+I\&#x27;ve disassembled this motor to find the brushes with a taper cut, for what reason I do not know. This means they need to wear in about .1 inches from new to get full contact.<br />
+<br />
+The no-load current has been measured to be about 1.2 amps. It drops to about .85 amps after the motor warms up.</td></tr>
+<tr><th>Drivetrain</th><td>13T motor sprocket w/8mm pitch chain driving a 54T sprocket. The 54T sprocket is secured to a freewheeling mechanism which makes for great coasting.</td></tr>
+<tr><th><a href="/ctroller.html">Controller</a></th><td>Navitas TSP100-36<br />This is the replacement for the stock junk controller that could not handle enough power and cut back due to overheating.<br />
+<br />
+Very rugged and beefy scooter controller. I\&#x27;ve measured it to pull 140 battery amps max (for about .25 sec). Very imperssive given its rated for 100 amps peak. I\&#x27;ve only had it cut out once on my scooter when I was trying to tow a 1,000 pound golf cart. It seems to work fine with a 35 amp fuse. I\&#x27;ve heard of it blowing a 30 amp fuse.<br />
+<br />
+This controller doesn\&#x27;t have low voltage cut out, so be careful not to drain your batteries dead as this can reverse a cell.<br />
+<br />
+I recommend mounting it thermally coupled somehow to your scooter frame if possible. Otherwise it might be a good idea to install a small fan to blow air across it if it will be mounted in an enclosure. It can be gotten from the ebay seller suncoastevo here: <a href="http://cgi.ebay.com/ws/eBayISAPI.dll?ViewItem&amp;item=7164339345&amp;rd=1&amp;sspagename=STRK%3AMEWN%3AIT&amp;rd=1" target="_blank" rel="noopener">WebPage</a> . Can also be found from <a href="http://www.cloudelectric.com" target="_blank" rel="noopener">WebPage</a></td></tr>
+<tr><th>Batteries</th><td>3 Enduring CB 12-12, 12.0 Volt,  Lead-Acid, AGM<br />I think the Schwinn and Currie 1000 watt models use this brand. The specs can be found here: <a href="http://www.bat.net.pl/english_version/index.php?nv=3&amp;b=15" target="_blank" rel="noopener">WebPage</a> I\&#x27;m impressed with these batteries. They maintain above 35V throughout my 6 mile commute with the scooter. They have been tested to drop to ~33v with &gt;100A load.</td></tr>
+<tr><th>System Voltage</th><td>36 Volts</td></tr>
+<tr><th>Charger</th><td> HG6S360160<br />Nameplate reads:<br />
+Class 2 Power Supply<br />
+INPUT: AC 100-240 V ~<br />
+50/60 Hz 1.2A<br />
+OUTPUT: DC 36V 1.6A<br />
+<br />
+CAUTION:<br />
+For 36V Lead-acid battery only<br />
+Indoor use only<br />
+<br />
+This charger is not very efficient and gets hot. The open circuit voltage is about 41.4 volts so it shouldn\&#x27;t damage the batteries if left on for longer than needed. The little indicator light is red when charging and turns green when done.<br />
+<br />
+I plan to replace this with a 36V Soneil Model 3610SRF for fast charging available from <a href="http://www.electricrider.com" target="_blank" rel="noopener">WebPage</a> . I figure this should reduce charging time to about 2 hours for a 0-100% charge.</td></tr>
+<tr><th>Heater</th><td>Pulling the curves tight at 20 mph gets the blood flowing!</td></tr>
+<tr><th>Instrumentation</th><td>0-500 amp Westach w/250 amp shunt (reads double the real amps)<br />
+<br />
+0-100 VDC Westach<br />
+<br />
+These are for my motorcycle project so are only temporary.</td></tr>
+<tr><th>Top Speed</th><td>20 MPH <em>(32 KPH)</em><br />I measured it to go 22 mph one way and 20 back the other way but this was not a very accurate check (w/motorcycle speedo).</td></tr>
+<tr><th>Acceleration</th><td>Around 3 seconds.</td></tr>
+<tr><th>Range</th><td>8 Miles <em>(12 Kilometers)</em><br />Average speed w/not too many stops is about 16 mph. I get about 30 minutes. A little longer if I go to completely dead. My weight is 140 lbs and I generally carry a small pack. I pull hard from stops and generally keep the throttle pinned especially up steep hills. More range could be gotten by conserving especially when hitting the hills.</td></tr>
+<tr><th>Watt Hours/Mile</th><td>27 Wh/Mile <br />This is a good guess. The batteries seem to retain about 12 ah at the 1/2 hour rate when drained to about 10 volts. This means I get about 36v * 12ah = 432 watts/2 = 216 whrs with an 8 mile range.</td></tr>
+<tr><th>EV Miles</th><td><table><tbody id="odo"><tr><th>Start:</th><td>0 Miles <em>(0 Kilometers)</em></td></tr><tr><th>Current:</th><td>50 Miles <em>(80 Kilometers)</em></td></tr><tr><th>Total:</th><td>50 Miles <em>(80 Kilometers)</em></td></tr><tr><th>&nbsp;</th><td><div class="note"> &nbsp; &nbsp; As of 6/25/2006</div></td></tr></tbody></table></td></tr>
+<tr><th>Seating Capacity</th><td>1 adult</td></tr>
+<tr><th>Curb Weight</th><td>70 Pounds <em>(31 Kilograms)</em><br />This is a little much for the junk aluminum wheels. The front wheel popped to pieces once and needed replacement, but to be fair I hit a depression hard and the tire was overinflated to 65 psi. It should not be above 40 psi.</td></tr>
+<tr><th>Tires</th><td>10\&quot; x 3.00\&quot;-4\&quot; Chinese, fairly thick and sturdy. Compound seems to wear quick, especially when spinning the rear tire ;)</td></tr>
+<tr><th>Conversion Time</th><td>About 50 hours to fix up.</td></tr>
+<tr><th>Conversion Cost</th><td>Base scooter w/shipping: $300<br />
+Replacement controller: $96<br />
+Tube liner (to prevent flatts): $20<br />
+Spare 35A fuses: $3<br />
+Wiring/connectors: $10<br />
+Spare tubes: $20<br />
+Rear view mirror: $5<br />
+Chrome valve stem caps: $2<br />
+Rear light: $10<br />
+Front light: $10<br />
+Replacement fork bearings: $20<br />
+3-pin inline plug for VM: $4<br />
+Spare wheel bearings: $6<br />
+Speedometer (waiting for arrival): $20<br />
+<br />
+Rough total: $526</td></tr>
+<tr><th>Additional Features</th><td>Plan to attach a bike rack to seat post. Might consider wiring up the lights for the instrumentation but I think I\&#x27;m getting ridiculous. The chain was lubed with chain wax and is nice and quiet now! The tires were almost flat proofed with tube liner. Unfortunately the stock F tube was so cheap it got a leak (didn\&#x27;t nead anything poking in). The tubes from <a href="http://www.electricscooterparts.com" target="_blank" rel="noopener">WebPage</a> are good quality replacements.<br />
+<br />
+Rear view mirror really helps a lot.<br />
+<br />
+Seat is adult sized, and has springs.</td></tr>
+<tr><td colspan="2" id="comments">This is a Chinese junk scooter that is similar to the X-500 scooter made by X-treme <a href="http://www.x-tremescooters.com/" target="_blank" rel="noopener">WebPage</a>. These scooters are of poor quality and have very poor quality control. If you read through my review you will find that I went through just about everything. The stock controller was junk and couldn\&#x27;t handle enough power. The stock wiring was very poor and the motor wires would of shorted to the frame. The manufacturer claims of speed/range are off as expected unless you weigh about 50 lbs.<br />
+<br />
+After a lot of elbow grease I\&#x27;ve got a decent commuter. It pulls up the hills decently. I have plans to possibly add 3 12v 7ah batteries for more range which would be mounted above the deck.<br />
+<br />
+I do not recommend buying a cheap scooter such as this. Most all the manufacturer claims are BS. I don\&#x27;t think any of the X-tremem or Chinese clones will meet the advertised claims of range or speed. In addition almost every part is junk and will break after about 2 hours of use. Okay maybe this is an exaggeration, make it right out of the box. A lot of work and fabrication is required to get a scooter like this worthy of providing reliable transportation. I recommend a Schwinn, Izip, Mongoose, Currie, or some other reputable brand that stores actually carry. What is worse is some parts don\&#x27;t have to break, they come pre-broken or unsuitable like my fork bearing bolts with the wrong thread.</td></tr>
+
+ </table>
+
+</div>
+
+<br style="clear:both;" />
+<div id="navigation">
+ <div class="prev" style="width:25%;"><a href="/812.html"><img src="/ui/prev.jpg" height="31" width="76" alt="Prev" class="prevnext" style="border:none; margin: 5px;" /></a> </div>
+ <div class="next" style="width:25%;"> <a href="/815.html"><img src="/ui/next.jpg" height="31" width="76" alt="Next" class="prevnext" style="border:none; margin: 5px;" /></a></div>
+ <div class="spacer"></div>
+</div>
+
+<div class="owner-edit-bar">Are you the owner of this EV? <a href="/edit_request.html?pageno=813&title=X-900">Request an update or add photos</a> (Archive update window open through June 30, 2027).</div>
+<div id="copyright">Copyright &copy; 1997-2027 by Mike Chancey </div>
+<div id="byJerry"><a href="http://www.evconvert.com/">code by jerry</a></div>
+</div>
+
+
+<div id="evLightbox" onclick="if(event.target===this) closeLightbox();">
+  <div id="lbToolbar">
+    <button type="button" class="lb-btn" onclick="stepLightbox(-1)">&larr; Prev</button>
+    <button type="button" class="lb-btn active-scale" id="btnScale15" onclick="setScale(false)">1.5x Enlarged</button>
+    <button type="button" class="lb-btn" id="btnScale10" onclick="setScale(true)">1x Original</button>
+    <button type="button" class="lb-btn" onclick="stepLightbox(1)">Next &rarr;</button>
+    <button type="button" class="lb-btn" onclick="closeLightbox()">Close [Esc]</button>
+  </div>
+  <div id="lbImgWrap"><img id="lbImg" src="" alt="" /></div>
+  <div id="lbCaption"></div>
+  <div id="lbCounter"></div>
+</div>
+<script type="text/javascript">
+  var photos = [{"src": "/img/813/813a.jpg", "caption": "June 22"}];
+  var currentIdx = 0;
+  function selectPhoto(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    var mp = document.getElementById("mainPhoto");
+    var mc = document.getElementById("bigImgCaption");
+    if (mp) { mp.src = photos[idx].src; mp.alt = photos[idx].caption; }
+    if (mc) { mc.textContent = photos[idx].caption; }
+  }
+  function openLightbox(idx) {
+    if (!photos.length) return;
+    currentIdx = idx;
+    updateLightbox();
+    document.getElementById("evLightbox").classList.add("open");
+  }
+  function closeLightbox() {
+    document.getElementById("evLightbox").classList.remove("open");
+  }
+  function stepLightbox(dir) {
+    if (!photos.length) return;
+    currentIdx = (currentIdx + dir + photos.length) % photos.length;
+    selectPhoto(currentIdx);
+    updateLightbox();
+  }
+  function updateLightbox() {
+    var img = document.getElementById("lbImg");
+    img.src = photos[currentIdx].src;
+    img.alt = photos[currentIdx].caption;
+    document.getElementById("lbCaption").textContent = photos[currentIdx].caption;
+    document.getElementById("lbCounter").textContent = "Photo " + (currentIdx + 1) + " of " + photos.length;
+  }
+  function setScale(isNative) {
+    var img = document.getElementById("lbImg");
+    var b15 = document.getElementById("btnScale15");
+    var b10 = document.getElementById("btnScale10");
+    if (isNative) {
+      img.classList.add("native-1x"); b10.classList.add("active-scale"); b15.classList.remove("active-scale");
+    } else {
+      img.classList.remove("native-1x"); b15.classList.add("active-scale"); b10.classList.remove("active-scale");
+    }
+  }
+  document.addEventListener("keydown", function(e) {
+    var lb = document.getElementById("evLightbox");
+    if (!lb || !lb.classList.contains("open")) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") stepLightbox(-1);
+    if (e.key === "ArrowRight") stepLightbox(1);
+  });
+</script>
+
+</body>
+</html>

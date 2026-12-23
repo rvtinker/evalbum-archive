@@ -1,0 +1,62 @@
+<!doctype html public "-//w3c//dtd html 4.0 transitional//en">
+<html>
+<head>
+   <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+   <meta name="Author" content="Mike Chancey">
+   <meta name="GENERATOR" content="Mozilla/4.8 [en] (Windows NT 5.0; U) [Netscape]">
+   <title>Modifed 12 Volt Car Charger for 96 Volt EVs</title>
+</head>
+<body text="#000099" bgcolor="#FFFFFF" link="#0000EE" vlink="#551A8B" alink="#FF0000">
+
+<center><b><font size=+1>A simple charger for 96 Volt EVs</font></b></center>
+
+<p>Lee Hart wrote:
+<p>I suggest getting an inexpensive 12v 10amp battery charger in a metal
+box. It shouldn't cost over $50 new, and you can probably find one used
+<br>for much less. You'll also need the following parts.
+<p>&nbsp;- 25amp 400v bridge rectifier (minimum)
+<br>&nbsp;- 12-hour timer (Intermatic, etc.) with 120vac 20amp contacts
+<br>&nbsp;- 10-amp circuit breaker (or to suit your AC outlet's rating)
+<br>&nbsp;- 2-position switch, 120vac 15amps
+<br>&nbsp;- GFCI (unless you already have one)
+<br>&nbsp;- 20amp 250v ceramic fuse &amp; fuseholder (Buss ABC, Littelfuse
+3AB)
+<p>The 12v charger will probably be nothing but a transformer with center-tapped
+secondary winding, two diode rectifiers, and an ammeter.
+<br>Rewire it like this:
+<p><img SRC="lee2.gif" BORDER=2 height=178 width=560>
+<p>The transformer's 12vac-0-12vac center-tapped secondary is used to buck
+(reduce) the 120vac input voltage, so you won't blow fuses charging a 96vdc
+pack. 120vac - 12vac = 108vac, which should give you a 'high' charge rate
+(high/low switch connects the bridge to the center-tap). If the full secondary
+winding is used (high/low switch connects the bridge to the whole secondary),
+it bucks the voltage down to 120vac - 24vac = 96vac, for a 'low' charging
+rate.
+<p>Before you connect it to your batteries, measure the AC voltage going
+into the bridge. If it is *higher* than the AC input voltage, the phase
+of the transformer is wrong (it is boosting, rather than bucking). Fix
+this by swapping the wires from each end of the secondary.
+<p>I know, it seems like a lot of parts. But there are good reasons for
+them!
+<p>&nbsp;- The 10-amp circuit breaker is there so it will trip before your
+main breaker (which is probaby in some inconvenient place).
+<p>&nbsp;- The 12-hour timer is there so it won't fry your batteries the
+first time you get distracted and leave it on.
+<p>&nbsp;- The transformer provides your voltage drop without excessive
+heating or connectors or cords melting.
+<p>&nbsp;- The high/low switch is there so you can compensate for high
+or low AC line voltage, and so deeply discharged batteries won't trip a
+breaker.
+<p>&nbsp;- The bridge needs to be at least double the current rating, because
+the peak current is at least double the average current you see on the
+meter. It needs to be at least 400v to survive transients on the AC line.
+<p>- The ammeter is there so you can see what you're doing.
+<p>&nbsp;- The output fuse is there in case the bridge rectifier shorts,
+or you accidentally connect it to the batteries backwards.
+<p>&nbsp;- The GFCI is included so you don't electrocute yourself. The
+output is *hot* to the AC line!
+<br>&nbsp;
+<p>--
+<br>Lee A. Hart
+</body>
+</html>

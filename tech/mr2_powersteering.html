@@ -1,0 +1,87 @@
+<!doctype html public "-//w3c//dtd html 4.0 transitional//en">
+<html>
+<head>
+   <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+   <meta name="GENERATOR" content="Mozilla/4.6 [en] (WinNT; I) [Netscape]">
+   <title>Toyota MR2 Power Steering System</title>
+</head>
+<body>
+
+<center><b><font color="#000099"><font size=+1>Toyota MR2 Power Steering
+System</font></font></b></center>
+
+<p><b><u><font color="#000099">Abstract</font></u></b>
+<br><b><font color="#000099">Everyone has wondered how to control the MR2
+Power steering pump so that it is not a noisy power hog because it’s always
+on full throttle.&nbsp; Designing some sort of motor controller or using
+a small off-the-shelf controller would not work for me.&nbsp; One, I’m
+not that great of a designer of controllers (I’ll leave this up to Otmar).
+Second, a small off-the-shelf controller would not work on high voltage
+systems.&nbsp; Plus, I would have to program some type of Micro or Basic
+Stamp to get all the functions I want.</font></b>
+<br><b><font color="#000099">So I decided to get the original motor controller
+from a MR2 at the junk yard and try to wire it up.&nbsp; Well, it works
+better than I anticipated.&nbsp; One of the modes of the MR2 controller
+is to slow the hydraulic pump to a stop when there is no movement of the
+steering wheel or vehicle road speed: saves power!&nbsp; I have also wired
+it to enable itself when the Zilla Contactor is engaged.&nbsp; I'm using
+the original steering wheel sensor from the MR2, so it senses how much
+steering I'm applying.&nbsp; It is also getting road speed info from the
+cruise control speed sensor to limit over-steer at high road speeds.&nbsp;
+It uses the sensors in the pump to tell you when the brushes are worn or
+overheated.</font></b>
+<p><b><u><font color="#000099">What you need:</font></u></b>
+<br><b><font color="#000099">The P.S. schematics provided are from a ’94
+and ‘95 MR2, so try and get all the parts from a Toyota close as possible
+to these years.&nbsp; There are a couple different versions of the schematics
+here, so use the one that best suits your needs.</font></b>
+<p><b><font color="#000099">1. Hydraulic Pump from an MR2</font></b>
+<br><b><font color="#000099">2. P.S. ECU (not the main engine ECU)</font></b>
+<br><b><font color="#000099">3. P.S. Driver (Main Relay is externally attached)</font></b>
+<br><b><font color="#000099">4. P.S. Sensor (inside the switch cluster
+from the steering column)</font></b>
+<br><b><font color="#000099">5. Wiring harnesses for all above</font></b>
+<br><b><font color="#000099">6. Micro-sized relay with N.C. contacts</font></b>
+<br><b><font color="#000099">7. 1K Ohm resister</font></b>
+<br><b><font color="#000099">8. Various multicolored automotive wire and
+loom to rebuild the Harness.</font></b>
+<br><b><font color="#000099">9. 80 Amp Fuse</font></b>
+<p><b><u><font color="#000099">The Hook up:</font></u></b>
+<br><b><font color="#000099">With the schematics provided you have to build
+a new wiring harness from the OEM harness cut out of the MR2.&nbsp;&nbsp;
+It’s a lot of work so get busy…</font></b>
+<p><b><i><font color="#000099">Notes:</font></i></b>
+<br><b><font color="#000099">1. I used the original cruise control speed
+sensor for my ’85 S10 to drive the ECU and it has worked with good results.&nbsp;
+Your results or pulse rates may vary.</font></b>
+<br><b><font color="#000099">2. The ICT (PSCT) is a control wire for the
+main engine ECU to enable the P.S. when the engine is running.&nbsp; The
+P.S. ECU is disabled when this wire is brought low (grounded).&nbsp; So
+I used a micro-sized relay and a 1K Ohm resister to keep this wire low
+until the main contactor is engaged.&nbsp; I hooked the small relay in
+parallel with main contactor.&nbsp; My Zilla has no problem with this...</font></b>
+<br><b><font color="#000099">3. My Hydraulic pump was from a slightly different
+year so it had only 3 sensor wires.&nbsp; After some testing I realized
+that it was missing the V-L or Violet/Light Stripe wire.&nbsp; Look at
+the schematic and you will see how easy this was fixed.</font></b>
+<br><b><font color="#000099">4. The TC (CHK) and IDUP wires I did not hook
+up; apparently they are not needed.</font></b>
+<p><b><u><font color="#000099">Optional:</font></u></b>
+<br><b><font color="#000099">1. Put a switch in your dash to disable the
+P.S. ECU via the ICT (PSCT) control wire.&nbsp; I call this Stealth Mode…</font></b>
+<br><b><font color="#000099">2. I used a self-resetting 80 amp breaker
+instead of a fuse.&nbsp; Your preference…</font></b>
+<p><b><font color="#000099"><a href="mr2ps1.jpg">Circuit Diagram 1</a></font></b>
+<p><b><font color="#000099"><a href="mr2ps2.jpg">Circuit Diagram 2</a></font></b>
+<p><b><font color="#000099"><a href="mr2ps3.jpg">Connector Layout</a></font></b>
+<p><b><font color="#000099"><a href="mr2ps4.jpg">System Outline</a></font></b>
+<p><b><font color="#000099"><a href="mr2ps5.jpg">Operation Diagram 1</a></font></b>
+<p><b><font color="#000099"><a href="mr2ps6.jpg">Operation Diagram 2</a></font></b>
+<p><b><font color="#000099">Courtesy of John Grigg</font></b>
+<br>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+<br>&nbsp;
+</body>
+</html>
