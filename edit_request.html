@@ -128,54 +128,57 @@
   </ul>
 </li>
 <li><a href="/your_ev.html">Archive&nbsp;Info</a></li>
+<li><a href="/contact.html">Contact</a></li>
 </ul><br style="clear:left" /></div>
 
 <div id="listBody">
 <div id="staticContent">
-<h2>Owner Archive Update Request</h2>
-<p>Use this helper to prepare a structured update email for your existing EVAlbum listing (archive update window open through <strong>June 30, 2027</strong>).</p>
-<p><strong>Vehicle Entry #:</strong> <input type="text" id="reqPageNo" size="8" /></p>
-<p><strong>Vehicle Title:</strong> <input type="text" id="reqTitle" size="42" /></p>
-<p><strong>Your Name:</strong> <input type="text" id="reqOwner" size="35" /></p>
-<p><strong>Verification (City/State or original email on file):</strong><br />
-<input type="text" id="reqVerify" size="45" /></p>
-<p><strong>Requested Text Changes (please be specific):</strong><br />
-<textarea id="reqChanges" rows="7" cols="55"></textarea></p>
-<p><strong>Adding or Replacing Photos?</strong> Simply attach your JPEG photos directly to the email sent to <strong>evtinker@gmail.com</strong> and note which photo(s) should be added or replaced.</p>
-<p>
-  <button type="button" onclick="launchMailto()">Open Pre-Filled Email in Mail App</button>
-  <button type="button" onclick="copyRequestText()">Copy Email Text for Webmail</button>
-</p>
-<script type="text/javascript">
-  var params = new URLSearchParams(window.location.search);
-  if (params.get('pageno')) document.getElementById('reqPageNo').value = params.get('pageno');
-  if (params.get('title')) document.getElementById('reqTitle').value = params.get('title');
-  function buildEmailParts() {
-    var pno = document.getElementById('reqPageNo').value.trim();
-    var ttl = document.getElementById('reqTitle').value.trim();
-    var own = document.getElementById('reqOwner').value.trim();
-    var ver = document.getElementById('reqVerify').value.trim();
-    var chg = document.getElementById('reqChanges').value.trim();
-    var subj = "EVAlbum Update Request - Entry #" + pno + (ttl ? " (" + ttl + ")" : "");
-    var body = "EVAlbum Archive Update Request\n----------------------------------------\n" +
-               "Entry #: " + pno + "\nVehicle: " + ttl + "\nOwner Name: " + own +
-               "\nVerification: " + ver + "\n\nRequested Changes:\n" + chg +
-               "\n\n(Attach any new/replacement photos to this email)\n";
-    return { subj: subj, body: body };
-  }
-  function launchMailto() {
-    var e = buildEmailParts();
-    window.location.href = "mailto:evtinker@gmail.com?subject=" + encodeURIComponent(e.subj) + "&body=" + encodeURIComponent(e.body);
-  }
-  function copyRequestText() {
-    var e = buildEmailParts();
-    var full = "To: evtinker@gmail.com\nSubject: " + e.subj + "\n\n" + e.body;
-    navigator.clipboard.writeText(full).then(function() {
-      alert("Copied! Paste into your webmail and send to evtinker@gmail.com");
-    });
-  }
-</script>
-</div>
+<h2>Owner Archive Update &amp; Photo Submission</h2>
+<p>Edit any fields below (update window open through <strong>June 30, 2027</strong>). Current specs load automatically.</p>
+<form id="updateForm" action="https://api.web3forms.com/submit" method="POST" enctype="multipart/form-data" style="max-width:640px;">
+  <input type="hidden" name="access_key" value="a04a38ad-d153-4832-b9ac-5d0c061be939" />
+  <input type="hidden" name="subject" id="hiddenSubject" value="EVAlbum Update Request" />
+  <p><strong>Entry #:</strong> <input type="text" name="entry_number" id="f_pageno" size="7" required="required" /> <button type="button" id="loadBtn">Load Current Data</button> <span id="loadSt" style="font-size:90%;"></span></p>
+  <p><strong>Your Current Email:</strong><br /><input type="email" name="email" required="required" style="width:95%;padding:4px;" /></p>
+  <p><strong>Old Email on File (if changed):</strong><br /><input type="text" name="old_email" style="width:95%;padding:4px;" /></p>
+  <p><strong>EVAlbum Password (if remembered):</strong><br /><input type="password" name="legacy_password" style="width:55%;padding:4px;" /></p>
+  <hr />
+  <p><strong>Owner Name:</strong><br /><input type="text" name="Owner" id="f_Owner" style="width:95%;padding:4px;" /></p>
+  <p><strong>City / State / Country:</strong><br />
+    <input type="text" name="City" id="f_City" size="22" placeholder="City" />
+    <input type="text" name="State" id="f_State" size="10" placeholder="State" />
+    <input type="text" name="Country" id="f_Country" size="18" placeholder="Country" /></p>
+  <p><strong>Webpage URL:</strong><br /><input type="text" name="Webpage" id="f_Webpage" style="width:95%;padding:4px;" /></p>
+  <p><strong>Year, Make &amp; Model:</strong><br /><input type="text" name="vehicle_name" id="f_vehicle_name" style="width:95%;padding:4px;" /></p>
+  <p><strong>Nickname:</strong> <input type="text" name="vehicle_nickname" id="f_vehicle_nickname" size="25" />
+    <strong>Status:</strong> <select name="owner_status" id="f_owner_status"><option value="C">Completed</option><option value="U">Under Construction</option><option value="S">Sold</option><option value="R">Retired</option></select></p>
+  <p><strong>Motor:</strong><br /><input type="text" name="motor_description" id="f_motor_description" style="width:95%;padding:4px;" /></p>
+  <p><strong>Controller:</strong><br /><input type="text" name="controller_description" id="f_controller_description" style="width:95%;padding:4px;" /></p>
+  <p><strong>Battery Pack:</strong><br /><input type="text" name="battery_description" id="f_battery_description" style="width:95%;padding:4px;" /></p>
+  <p><strong>Voltage (V):</strong> <input type="text" name="system_voltage" id="f_system_voltage" size="8" />
+    <strong>Top Speed (MPH):</strong> <input type="text" name="top_speed" id="f_top_speed" size="7" />
+    <strong>Range (Mi):</strong> <input type="text" name="range" id="f_range" size="7" /></p>
+  <p><strong>Weight (lbs):</strong> <input type="text" name="curb_weight" id="f_curb_weight" size="8" />
+    <strong>Seats:</strong> <input type="text" name="seating_capacity" id="f_seating_capacity" size="5" />
+    <strong>Odometer:</strong> <input type="text" name="odometer_current" id="f_odometer_current" size="10" /></p>
+  <p><strong>Charger:</strong><br /><input type="text" name="charger_description" id="f_charger_description" style="width:95%;padding:4px;" /></p>
+  <p><strong>DC/DC Converter:</strong><br /><input type="text" name="dcdc_description" id="f_dcdc_description" style="width:95%;padding:4px;" /></p>
+  <p><strong>Transmission:</strong> <input type="text" name="transmission" id="f_transmission" size="24" />
+    <strong>Tires:</strong> <input type="text" name="tires" id="f_tires" size="24" /></p>
+  <p><strong>Additional Features:</strong><br /><textarea name="additional_features" id="f_additional_features" rows="2" style="width:95%;padding:4px;"></textarea></p>
+  <p><strong>Vehicle Description / Story:</strong><br /><textarea name="comments" id="f_comments" rows="8" style="width:95%;padding:4px;"></textarea></p>
+  <p><strong>Attach New JPG Photo(s):</strong> <input type="file" name="attachment" accept="image/jpeg,image/png" multiple="multiple" /></p>
+  <p><strong>Photo Captions / Removal Notes:</strong><br /><textarea name="photo_notes" rows="2" style="width:95%;padding:4px;"></textarea></p>
+  <p><button type="submit" style="padding:7px 16px;font-weight:bold;">Submit Update</button> <button type="button" id="mailtoBtn" style="margin-left:8px;padding:7px 12px;">Open in Email App Instead</button></p>
+  <div id="upSt" style="font-weight:bold;"></div>
+</form>
+<script>
+function loadEV(id){id=(id||"").replace(/[^0-9]/g,"");if(!id)return;document.getElementById("f_pageno").value=id;document.getElementById("hiddenSubject").value="EVAlbum Update Request - Entry #"+id;var s=document.getElementById("loadSt");s.textContent="Loading...";fetch("/"+id+".html").then(r=>{if(!r.ok)throw 0;return r.text();}).then(h=>{var el=new DOMParser().parseFromString(h,"text/html").getElementById("ev-data");if(!el)throw 0;var d=JSON.parse(el.textContent);Object.keys(d).forEach(k=>{var f=document.getElementById("f_"+k);if(f&&d[k]&&d[k]!=="0")f.value=d[k];});s.style.color="green";s.textContent="Loaded #"+id+"!";}).catch(()=>{s.style.color="#b00";s.textContent="Could not auto-load #"+id;});}
+var q=new URLSearchParams(location.search).get("pageno");if(q)loadEV(q);
+document.getElementById("loadBtn").onclick=()=>loadEV(document.getElementById("f_pageno").value);
+document.getElementById("mailtoBtn").onclick=()=>{var L=[];new FormData(document.getElementById("updateForm")).forEach((v,k)=>{if(k!=="access_key"&&k!=="subject"&&!(v instanceof File)&&String(v).trim())L.push(k+": "+v);});location.href="mailto:evtinker@gmail.com?subject="+encodeURIComponent(document.getElementById("hiddenSubject").value)+"&body="+encodeURIComponent(L.join("\n"));};
+document.getElementById("updateForm").onsubmit=function(e){e.preventDefault();var f=this,s=document.getElementById("upSt");document.getElementById("hiddenSubject").value="EVAlbum Update Request - Entry #"+document.getElementById("f_pageno").value.trim();s.textContent="Submitting...";fetch(f.action,{method:"POST",body:new FormData(f)}).then(r=>r.json()).then(d=>{s.style.color=d.success?"green":"#b00";s.textContent=d.success?"Submitted! Thank you.":"Notice: "+(d.message||"error")+" — if attaching files, click 'Open in Email App Instead'.";}).catch(()=>{s.style.color="#b00";s.textContent="Network error — click 'Open in Email App Instead'.";});};
+</script></div>
 <br style="clear:both"/>
 </div>
 
