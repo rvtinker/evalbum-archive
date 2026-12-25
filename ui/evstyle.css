@@ -361,7 +361,7 @@ color: blue;
  padding: 3px 0;
  color: #dada00;
  display: block;
- width: 121px;
+ width: 119px;
  font: bold 12px helvetica, arial, sans-serif;
  text-decoration:none;
  border:1px solid blue;
@@ -371,7 +371,7 @@ color: blue;
 
 #nav li {
  float: left;
- width: 124px;
+ width: 122px;
  text-align:left;
 }
 
@@ -385,6 +385,7 @@ color: blue;
 
 #nav li ul li a {
  text-align:left;
+ width: 136px;
 }
 
 #nav li:hover ul, #nav li.sfhover ul {
