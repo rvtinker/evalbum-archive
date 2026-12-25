@@ -135,13 +135,13 @@
 <div id="staticContent">
 <h2>Owner Archive Update &amp; Photo Submission</h2>
 <p>Edit any fields below (update window open through <strong>June 30, 2027</strong>). Current specs load automatically.</p>
-<form id="updateForm" action="https://api.web3forms.com/submit" method="POST" enctype="multipart/form-data" style="max-width:640px;">
+<form id="updateForm" action="https://api.web3forms.com/submit" method="POST" style="max-width:640px;">
   <input type="hidden" name="access_key" value="a04a38ad-d153-4832-b9ac-5d0c061be939" />
   <input type="hidden" name="subject" id="hiddenSubject" value="EVAlbum Update Request" />
   <p><strong>Entry #:</strong> <input type="text" name="entry_number" id="f_pageno" size="7" required="required" /> <button type="button" id="loadBtn">Load Current Data</button> <span id="loadSt" style="font-size:90%;"></span></p>
   <p><strong>Your Current Email:</strong><br /><input type="email" name="email" required="required" style="width:95%;padding:4px;" /></p>
   <p><strong>Old Email on File (if changed):</strong><br /><input type="text" name="old_email" style="width:95%;padding:4px;" /></p>
-  <p><strong>EVAlbum Password (if remembered):</strong><br /><input type="password" name="legacy_password" style="width:55%;padding:4px;" /></p>
+  <p><strong>EVAlbum Password (if remembered):</strong><br /><input type="text" name="verification_hint" placeholder="e.g. old email or city when originally listed" style="width:80%;padding:4px;" /></p>
   <hr />
   <p><strong>Owner Name:</strong><br /><input type="text" name="Owner" id="f_Owner" style="width:95%;padding:4px;" /></p>
   <p><strong>City / State / Country:</strong><br />
@@ -167,7 +167,7 @@
     <strong>Tires:</strong> <input type="text" name="tires" id="f_tires" size="24" /></p>
   <p><strong>Additional Features:</strong><br /><textarea name="additional_features" id="f_additional_features" rows="2" style="width:95%;padding:4px;"></textarea></p>
   <p><strong>Vehicle Description / Story:</strong><br /><textarea name="comments" id="f_comments" rows="8" style="width:95%;padding:4px;"></textarea></p>
-  <p><strong>Attach New JPG Photo(s):</strong> <input type="file" name="attachment" accept="image/jpeg,image/png" multiple="multiple" /></p>
+  <p><em>Want to attach JPG photos? Fill out your changes below and click &ldquo;Open in Email App Instead&rdquo; to attach photos directly in your email client, or submit text updates here first.</em></p>
   <p><strong>Photo Captions / Removal Notes:</strong><br /><textarea name="photo_notes" rows="2" style="width:95%;padding:4px;"></textarea></p>
   <p><button type="submit" style="padding:7px 16px;font-weight:bold;">Submit Update</button> <button type="button" id="mailtoBtn" style="margin-left:8px;padding:7px 12px;">Open in Email App Instead</button></p>
   <div id="upSt" style="font-weight:bold;"></div>
